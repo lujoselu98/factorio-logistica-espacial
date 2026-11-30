@@ -25,8 +25,8 @@ Al pegar una nave, sus grupos de peticiones llegan desactivados: actívalos en e
 
 - Con un bloque de silos Science Rockets por ciencia, Vulcanus entrega 1000 frascos por minuto de cada ciencia; el techo de la nave es 1341.
 - La ciencia agrícola llega a unos 320 por minuto con 1000 por viaje, y hasta 1166 con 4000.
-- Una plataforma Space Science v2 da 250 por minuto. Es lo primero que se queda corto: hace falta una por Biolab Block.
-- Un Biolab Block en calidad normal gasta unos 200 por minuto de cada ciencia con tecnologías de 60 s.
+- Una plataforma Space Science v2 da 250 por minuto. Es lo primero que se queda corto. Recomendación: una por Biolab Block; probado con 2 plataformas y 3 bloques (95 % del tiempo trabajando).
+- Un Biolab Block en calidad normal gasta unos 200 por minuto de cada ciencia con tecnologías de 60 s, con la velocidad de investigación al máximo (+250 %). Sin esa investigación gastaría unos 58.
 - La nave compartida de Gleba y Fulgora atiende a los dos planetas con hasta tres Biolab Blocks.
 - Ninguna nave perdió piezas con asteroides y munición reales.
 
@@ -45,7 +45,7 @@ factorio --config cfg.ini --mod-directory pruebas/mods \
 
 3. El resultado queda en `script-output/` dentro de la carpeta de `write-data`.
 
-Diez horas de juego (2 160 000 ticks) tardan unos 20 minutos.
+Diez horas de juego (2 160 000 ticks) tardan de 20 a 27 minutos, y más si corren varias pruebas a la vez.
 
 ### Opciones del escenario `t7`
 
@@ -59,12 +59,21 @@ Se combinan en `--test-arg`, pegadas:
 | `tech` | 100 laboratorios normales que gastan hasta 1000 por minuto, en lugar de biolaboratorios |
 | `split` | Una nave de ciencia para Gleba y otra para Fulgora |
 | `ss2` a `ss4` | Número de plataformas Space Science v2 |
-| `a4`, `p4` | Sube la ciencia agrícola a 4000 en la nave y en Nauvis (los blueprints actuales ya la llevan) |
+| `a4` | Sube la ciencia agrícola a 4000 en la nave (los blueprints actuales ya la llevan) |
+| `p4` | Sube la ciencia agrícola a 4000 en la plataforma de aterrizaje de Nauvis (los blueprints actuales ya la llevan) |
 | `gf` | Cuenta las llegadas de la nave de ciencia a cada planeta |
+| `freespace` | El script da la ciencia espacial a los laboratorios, sin plataformas |
+| `labs` | Laboratorios que gastan todas las ciencias a la vez (modelo antiguo) |
+| `diag`, `snap` | Salida extra para buscar fallos |
+
+Los resultados `t7_naves_separadas_4espacial_*` y `t7_productividad_investigacion_espacial_sin_limite` salieron de una versión anterior del escenario, en la que `split` también daba la ciencia espacial gratis. Hoy eso se pide con `freespace`.
 
 ### Qué no simulan las pruebas
 
-- Las fábricas de cada planeta: son cofres y cintas que rellena el script.
+- Las fábricas de cada planeta: son cofres y cintas que rellena el script. El script también pone los ingredientes de las piezas en los silos.
+- Las cuatro plataformas de aterrizaje: el script les quita cada minuto el 20 % de lo que no es ciencia.
+- La Ammo Factory y el grupo Resupply v2: ninguna prueba los monta; cada nave usa la munición que fabrica ella misma.
+- La investigación: el script la hace toda al empezar. Eso da +250 % de velocidad de investigación, +10 % de productividad de laboratorio y, casi seguro, +10 % de productividad de piezas de cohete; las dos últimas son de Aquilo.
 - Aquilo y la nave de prometio.
 - El destino real de la cinta de retorno de los silos de ciencia agrícola: en la prueba vuelve a los silos y el script retira los desechos.
 

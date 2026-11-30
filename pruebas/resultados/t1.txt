@@ -1,4 +1,9 @@
-libro-cambios-sobre-nilaus.txt import=0 BOOK label=Logistica espacial 2.1 - cambios sobre Nilaus
+acopio-ciencia-vulcanus.txt import=0 BP Acopio de ciencia Vulcanus entities=447 setup=true
+aterrizaje-fulgora.txt import=0 BP Fulgora - Landing Block (Full) entities=390 setup=true
+aterrizaje-gleba.txt import=0 BP Gleba - Landing Block entities=504 setup=true
+aterrizaje-nauvis.txt import=0 BP Nauvis - Landing Block entities=261 setup=true
+aterrizaje-vulcanus.txt import=0 BP Vulcanus - Landing Block entities=357 setup=true
+cambios-sobre-nilaus.txt import=0 BOOK label=Logistica espacial 2.1 - cambios sobre Nilaus
    [1] Nave de ciencia Gleba + Fulgora entities=447 setup=true
    [2] Nave de ciencia Vulcanus entities=447 setup=true
    [3] Acopio de ciencia Vulcanus entities=447 setup=true
@@ -10,6 +15,10 @@ libro-cambios-sobre-nilaus.txt import=0 BOOK label=Logistica espacial 2.1 - camb
    [9] Vulcanus - Landing Block entities=357 setup=true
    [10] Fulgora - Landing Block (Full) entities=390 setup=true
    [11] Gleba - Landing Block entities=504 setup=true
+exportadora-fulgora.txt import=0 BP Exportadora de Fulgora entities=244 setup=true
+exportadora-gleba.txt import=0 BP Exportadora de Gleba entities=447 setup=true
+exportadora-nauvis.txt import=0 BP Exportadora de Nauvis entities=244 setup=true
+exportadora-vulcanus.txt import=0 BP Exportadora de Vulcanus entities=447 setup=true
 fulgora-start-velocidad-3.txt import=0 BOOK label=Fulgora Start - Factorio 2.1 (velocidad 3)
    [1] City Block (Rod) entities=32 setup=true
    [2] Power Block entities=484 setup=true
@@ -27,14 +36,5 @@ fulgora-start-velocidad-3.txt import=0 BOOK label=Fulgora Start - Factorio 2.1 (
    [21] Straight Rail entities=60 setup=true
    [22] Corner Rail entities=42 setup=true
    [23] T-Intersection entities=107 setup=true
-acopio-ciencia-vulcanus.txt import=0 BP Acopio de ciencia Vulcanus entities=447 setup=true
-aterrizaje-fulgora.txt import=0 BP Fulgora - Landing Block (Full) entities=390 setup=true
-aterrizaje-gleba.txt import=0 BP Gleba - Landing Block entities=504 setup=true
-aterrizaje-nauvis.txt import=0 BP Nauvis - Landing Block entities=261 setup=true
-aterrizaje-vulcanus.txt import=0 BP Vulcanus - Landing Block entities=357 setup=true
-exportadora-fulgora.txt import=0 BP Exportadora de Fulgora entities=244 setup=true
-exportadora-gleba.txt import=0 BP Exportadora de Gleba entities=447 setup=true
-exportadora-nauvis.txt import=0 BP Exportadora de Nauvis entities=244 setup=true
-exportadora-vulcanus.txt import=0 BP Exportadora de Vulcanus entities=447 setup=true
 nave-ciencia-gleba-fulgora.txt import=0 BP Nave de ciencia Gleba + Fulgora entities=447 setup=true
 nave-ciencia-vulcanus.txt import=0 BP Nave de ciencia Vulcanus entities=447 setup=true
