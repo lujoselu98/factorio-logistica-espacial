@@ -1,0 +1,69 @@
+== exportadora_nauvis:real
+item request proxies removed: 20
+fill: thruster-fuel@-7.5,14.5+25000 water@-2.5,7.5+25000 thruster-oxidizer@7.5,14.5+25000
+  section 1 [] active=true storage-tank=0<ANY fast-transport-belt=0<ANY fast-underground-belt=0<ANY long-handed-inserter=0<ANY bulk-inserter=0<ANY pipe=0<ANY pipe-to-ground=0<ANY pump=0<ANY small-lamp=0<ANY arithmetic-combinator=0<ANY decider-combinator=0<ANY constant-combinator=0<ANY solar-panel=0<ANY accumulator=0<ANY elect
+  section 2 [] active=true 
+  section 3 [[item=firearm-magazine] Resupply v2] active=true firearm-magazine=500<nauvis
+  section 4 [[planet=nauvis][virtual-signal=right-arrow] v2] active=true electric-engine-unit=200<nauvis logistic-robot=200<nauvis construction-robot=200<nauvis efficiency-module-2=100<nauvis productivity-module-2=100<nauvis beacon=20<nauvis productivity-module-3=100<nauvis
+t=120 start: fuel=24900 ox=24900 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=121 (0 s) fuel=24880 ox=24880 ammo=576 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=1800 ... fuel=21563 ox=20966 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=3600 ... fuel=23281 ox=22607 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=5400 ... fuel=23804 ox=24721 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=7200 ... fuel=25000 ox=25000 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=9000 ... fuel=25000 ox=25000 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=9120 (150 s) fuel=25000 ox=25000 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=10800 ... fuel=17346 ox=17495 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=199.0
+t=12600 ... fuel=12796 ox=12946 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=201.0
+t=13696 (226 s) fuel=10296 ox=10520 ammo=564 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=202.0
+t=14400 ... fuel=9039 ox=9189 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=22.9
+t=15496 (256 s) fuel=10384 ox=10608 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=16200 ... fuel=7144 ox=7293 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=199.0
+t=18000 ... fuel=257 ox=261 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=214.4
+t=19800 ... fuel=81 ox=78 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=140.1
+t=20630 (342 s) fuel=93 ox=89 ammo=564 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=135.3
+t=21600 ... fuel=81 ox=78 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=4.8
+t=23400 ... fuel=260 ox=410 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=25200 ... fuel=2501 ox=2651 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=27000 ... fuel=4742 ox=4892 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=27182 (451 s) fuel=5041 ox=5116 ammo=600 chunks=0 state=on_the_path loc=en ruta gleba-fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=28800 ... fuel=82 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta gleba-fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=185.2
+t=30600 ... fuel=81 ox=78 ammo=600 chunks=0 state=on_the_path loc=en ruta gleba-fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=137.1
+t=32400 ... fuel=64 ox=66 ammo=600 chunks=0 state=on_the_path loc=en ruta gleba-fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=110.5
+t=33457 (556 s) fuel=59 ox=58 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=103.6
+t=34200 ... fuel=7 ox=29 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=12.7
+t=36000 ... fuel=10 ox=52 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=37800 ... fuel=36 ox=39 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=39600 ... fuel=897 ox=1046 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=41400 ... fuel=1868 ox=2018 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=43200 ... fuel=3288 ox=3437 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=45000 ... fuel=4483 ox=4632 ammo=600 chunks=0 state=waiting_at_station loc=fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=45719 (760 s) fuel=5006 ox=5155 ammo=588 chunks=0 state=on_the_path loc=en ruta nauvis-fulgora current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=46800 ... fuel=76 ox=137 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-fulgora current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=199.0
+t=48600 ... fuel=136 ox=116 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-fulgora current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=130.3
+t=50400 ... fuel=112 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-fulgora current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=134.1
+t=51828 (862 s) fuel=47 ox=92 ammo=588 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=134.3
+t=52200 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=43.4
+t=54000 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=55800 ... fuel=1757 ox=1907 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=57600 ... fuel=3998 ox=4148 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=59400 ... fuel=6239 ox=6389 ammo=600 chunks=0 state=waiting_at_station loc=nauvis current=1 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=60828 (1012 s) fuel=7958 ox=8182 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=61200 ... fuel=6328 ox=6477 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=196.0
+t=63000 ... fuel=112 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=191.2
+t=64800 ... fuel=112 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta nauvis-vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=137.5
+t=66306 (1103 s) fuel=81 ox=78 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=134.5
+t=66600 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=52.6
+t=68400 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=70200 ... fuel=1661 ox=1811 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=72000 ... fuel=3902 ox=4052 ammo=600 chunks=0 state=waiting_at_station loc=vulcanus current=2 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=72848 (1212 s) fuel=5023 ox=5097 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=73800 ... fuel=525 ox=674 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=199.0
+t=75600 ... fuel=112 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=139.0
+t=77400 ... fuel=112 ox=79 ammo=600 chunks=0 state=on_the_path loc=en ruta vulcanus-gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=134.4
+t=78771 (1311 s) fuel=99 ox=95 ammo=588 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=134.3
+t=79200 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=37.8
+t=81000 ... fuel=112 ox=79 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=82800 ... fuel=1829 ox=1978 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=84600 ... fuel=4070 ox=4219 ammo=600 chunks=0 state=waiting_at_station loc=gleba current=3 records=[nauvis,vulcanus,gleba,fulgora] green=0 agri=0 em=0 spoilage=0 speed=0.0
+t=85328 (1420 s) fuel=5041 ox=5116 ammo=600 chunks=0 state=on_the_path loc=en ruta gleba-fulgora current=4 records=[nauvis,vulcanus,gleba,fulgora] green=1 agri=0 em=0 spoilage=0 speed=0.0

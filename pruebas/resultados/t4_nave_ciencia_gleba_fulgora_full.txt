@@ -1,0 +1,49 @@
+== nave_ciencia_gleba_fulgora:full
+item request proxies removed: 22
+fill: thruster-fuel@-4.5,30.5+25000 thruster-oxidizer@4.5,30.5+25000 water@5.5,17.5+25000
+  section 1 [] active=true storage-tank=0<ANY turbo-transport-belt=0<ANY turbo-underground-belt=0<ANY long-handed-inserter=0<ANY bulk-inserter=0<ANY stack-inserter=0<ANY pipe=0<ANY pipe-to-ground=0<ANY pump=0<ANY small-lamp=0<ANY arithmetic-combinator=0<ANY decider-combinator=0<ANY constant-combinator=0<ANY solar-panel=0<ANY 
+  section 2 [] active=true 
+  section 3 [[item=lab] Gleba + Fulgora] active=true agricultural-science-pack=1000<gleba electromagnetic-science-pack=4000<fulgora
+  section 4 [] active=true spoilage=0<gleba
+  section 5 [[item=firearm-magazine] Resupply v2] active=true firearm-magazine=500<nauvis
+t=120 start: state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=0 agri=1000 em=4000 spoilage=0 speed=0.0
+t=121 (0 s) state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=0 agri=1000 em=4000 spoilage=0 speed=0.0
+t=1800 ... state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=1000 em=4000 spoilage=0 speed=0.0
+>>> quito la ciencia agricola
+t=3120 (50 s) state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=0.0
+t=3600 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=240.7
+t=5400 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=261.0
+t=6811 (112 s) state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=261.3
+t=7200 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=64.2
+t=9000 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=0.0
+t=10411 (172 s) state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=4000 spoilage=0 speed=0.0
+t=10800 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=4000 spoilage=0 speed=239.1
+t=12600 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=4000 spoilage=0 speed=260.4
+t=14102 (233 s) state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=0 em=4000 spoilage=0 speed=261.3
+t=14400 ... state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=0 em=4000 spoilage=0 speed=79.4
+t=14702 (243 s) state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=42.7
+t=16200 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=241.3
+t=18000 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=261.3
+t=18370 (304 s) state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=261.3
+t=19800 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=4000 spoilage=0 speed=7.9
+>>> quito tambien la electromagnetica
+t=21600 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=21970 (364 s) state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=23400 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=241.3
+t=25200 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=25661 (426 s) state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=26261 (436 s) state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=42.7
+t=27000 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=241.3
+t=28800 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=29929 (497 s) state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=30600 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=37.7
+t=32400 ... state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=33529 (557 s) state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=0.0
+t=34200 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=241.1
+t=36000 ... state=on_the_path loc=en ruta nauvis-gleba current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=37220 (618 s) state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=261.3
+t=37800 ... state=waiting_at_station loc=nauvis current=1 records=[nauvis] green=1 agri=0 em=0 spoilage=0 speed=44.2
+t=37820 (628 s) state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=42.7
+t=39600 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=241.3
+t=41400 ... state=on_the_path loc=en ruta nauvis-gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=261.2
+t=41488 (689 s) state=waiting_at_station loc=gleba current=2 records=[nauvis,gleba*] green=1 agri=0 em=0 spoilage=0 speed=261.3

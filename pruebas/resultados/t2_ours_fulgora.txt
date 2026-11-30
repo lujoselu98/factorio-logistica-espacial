@@ -1,0 +1,58 @@
+== ours_fulgora
+energy interface true
+import=0
+ghosts placed=390 revived=390 failed=0 blueprint entities=390
+pad true roboports 1 arithmetic 1
+chest at {x = 3, y = 13} robo at {x = 0, y = 14} pad at {x = 0, y = 8}
+--- A: empty | pad holds 0 | chest holds 0
+  roboport red: (0) | roboport green: (none)
+  arithmetic out green: big-mining-drill=20
+  pad green: big-mining-drill=20 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: big-mining-drill=20 in red: (0)
+  CC enabled=true sections=3 green: big-mining-drill=20 status=working
+    section 1 group=[[planet=nauvis][virtual-signal=right-arrow] v2] active=true filters=14 first={import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 200, minimum_delivery_count = 200, value = {comparator = "=", name = "electric-engine-unit", quality = "normal", type = "item"}}
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=13 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=gleba][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=4 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: big-mining-drill=20 | total filters 23
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- B: 8 in pad | pad holds 8 | chest holds 0
+  roboport red: big-mining-drill=8 | roboport green: (none)
+  arithmetic out green: big-mining-drill=12
+  pad green: big-mining-drill=20 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: big-mining-drill=20 in red: big-mining-drill=8
+  CC enabled=true sections=3 green: big-mining-drill=20 status=working
+    section 1 group=[[planet=nauvis][virtual-signal=right-arrow] v2] active=true filters=14 first={import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 200, minimum_delivery_count = 200, value = {comparator = "=", name = "electric-engine-unit", quality = "normal", type = "item"}}
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=13 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=gleba][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=4 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: big-mining-drill=20 | total filters 23
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- C: 8 in pad + 5 in chest | pad holds 8 | chest holds 5
+  roboport red: big-mining-drill=13 | roboport green: (none)
+  arithmetic out green: big-mining-drill=7
+  pad green: big-mining-drill=15 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: big-mining-drill=20 in red: big-mining-drill=13
+  CC enabled=true sections=3 green: big-mining-drill=20 status=working
+    section 1 group=[[planet=nauvis][virtual-signal=right-arrow] v2] active=true filters=14 first={import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 200, minimum_delivery_count = 200, value = {comparator = "=", name = "electric-engine-unit", quality = "normal", type = "item"}}
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=13 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=gleba][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=4 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: big-mining-drill=15 | total filters 23
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- D: 20 in pad + 5 in chest, 300 EM science in pad | pad holds 20 | chest holds 5
+  roboport red: big-mining-drill=25 electromagnetic-science-pack=800 | roboport green: (none)
+  arithmetic out green: big-mining-drill=-5 electromagnetic-science-pack=-800
+  pad green: big-mining-drill=15 electromagnetic-science-pack=-500 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: big-mining-drill=20 in red: big-mining-drill=25 electromagnetic-science-pack=800
+  CC enabled=true sections=3 green: big-mining-drill=20 status=working
+    section 1 group=[[planet=nauvis][virtual-signal=right-arrow] v2] active=true filters=14 first={import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 200, minimum_delivery_count = 200, value = {comparator = "=", name = "electric-engine-unit", quality = "normal", type = "item"}}
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=13 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=gleba][virtual-signal=right-arrow][planet=fulgora] v2] active=true filters=4 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: big-mining-drill=15 | total filters 23
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE

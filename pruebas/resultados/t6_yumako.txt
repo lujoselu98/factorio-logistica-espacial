@@ -1,0 +1,14 @@
+== yumako import=0
+towers 4 ghosts left 0 tile at 20,20: natural-yumako-soil
+min   5 | yumako harvested total      0 | last 5 min:     0 = 0/min | plants standing 315
+min  10 | yumako harvested total   9400 | last 5 min:  9400 = 1880/min | plants standing 315
+min  15 | yumako harvested total  18800 | last 5 min:  9400 = 1880/min | plants standing 315
+min  20 | yumako harvested total  28200 | last 5 min:  9400 = 1880/min | plants standing 328
+min  25 | yumako harvested total  37600 | last 5 min:  9400 = 1880/min | plants standing 332
+min  30 | yumako harvested total  47000 | last 5 min:  9400 = 1880/min | plants standing 355
+min  35 | yumako harvested total  56400 | last 5 min:  9400 = 1880/min | plants standing 361
+min  40 | yumako harvested total  65800 | last 5 min:  9400 = 1880/min | plants standing 361
+min  45 | yumako harvested total  75200 | last 5 min:  9400 = 1880/min | plants standing 362
+min  50 | yumako harvested total  84600 | last 5 min:  9400 = 1880/min | plants standing 388
+min  55 | yumako harvested total  94000 | last 5 min:  9400 = 1880/min | plants standing 407
+min  60 | yumako harvested total 103400 | last 5 min:  9400 = 1880/min | plants standing 412

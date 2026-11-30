@@ -1,0 +1,23 @@
+artillery-shell-damage-1                  60 s  automation logistic military chemical utility space metallurgic
+artillery-shell-range-1                   60 s  automation logistic military chemical utility space metallurgic
+artillery-shell-speed-1                   60 s  automation logistic military chemical utility space metallurgic
+asteroid-productivity                     60 s  automation logistic chemical production utility space agricultural
+electric-weapons-damage-4                 60 s  automation logistic military chemical utility space electromagnetic
+follower-robot-count-5                    30 s  automation logistic military chemical production utility space
+health                                    60 s  automation logistic chemical utility space agricultural
+laser-weapons-damage-7                    60 s  automation logistic military chemical utility space
+low-density-structure-productivity        60 s  automation logistic chemical production metallurgic
+mining-productivity-3                     60 s  automation logistic chemical production
+physical-projectile-damage-7              60 s  automation logistic military chemical utility space
+plastic-bar-productivity                  60 s  automation logistic chemical production agricultural
+processing-unit-productivity              60 s  automation logistic chemical production electromagnetic
+railgun-damage-1                          60 s  automation logistic military chemical utility space metallurgic agricultural
+railgun-shooting-speed-1                  60 s  automation logistic military chemical utility space electromagnetic cryogenic
+refined-flammables-7                      60 s  automation logistic military chemical utility space agricultural
+research-productivity                    120 s  automation logistic military chemical production utility space metallurgic agricultural electromagnetic cryogenic promethium
+rocket-fuel-productivity                  60 s  automation logistic chemical production agricultural
+rocket-part-productivity                  60 s  automation logistic chemical production cryogenic
+scrap-recycling-productivity              60 s  automation logistic chemical production electromagnetic
+steel-plate-productivity                  60 s  automation logistic chemical production
+stronger-explosives-7                     60 s  automation logistic military chemical utility space agricultural
+worker-robots-speed-7                     60 s  automation logistic chemical production utility space electromagnetic

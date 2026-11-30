@@ -1,0 +1,66 @@
+== ours_nauvis
+energy interface true
+import=0
+ghosts placed=261 revived=261 failed=0 blueprint entities=261
+pad true roboports 5 arithmetic 1
+chest at {x = -1, y = -17} robo at {x = -4, y = -14} pad at {x = -2, y = 0}
+--- A: empty | pad holds 0 | chest holds 0
+  roboport red: (none) | roboport green: (none)
+  arithmetic out green: recycler=20 bioflux=1000
+  pad green: recycler=20 bioflux=1000 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: recycler=20 bioflux=1000 in red: (0)
+  CC enabled=true sections=5 green: recycler=20 bioflux=1000 status=working
+    section 1 group=[[planet=nauvis] Requests] active=true filters=0 first=nil
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow] v2] active=true filters=32 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=fulgora][virtual-signal=right-arrow] v2] active=true filters=15 first={import_from = "[LuaSpaceLocationPrototype: fulgora (planet)]", min = 50, value = {comparator = "=", name = "electromagnetic-plant", quality = "normal", type = "item"}}
+    section 4 group=[[planet=gleba][virtual-signal=right-arrow] v2] active=true filters=5 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+    section 5 group=[[planet=gleba][virtual-signal=right-arrow][planet=nauvis] v2] active=true filters=1 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 1000, value = {comparator = "=", name = "bioflux", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: recycler=20 bioflux=1000 automation-science-pack=4000 electromagnetic-science-pack=4000 | total filters 35
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- B: 8 in pad | pad holds 8 | chest holds 0
+  roboport red: (none) | roboport green: (none)
+  arithmetic out green: recycler=20 bioflux=1000
+  pad green: recycler=20 bioflux=1000 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: recycler=20 bioflux=1000 in red: recycler=8
+  CC enabled=true sections=5 green: recycler=20 bioflux=1000 status=working
+    section 1 group=[[planet=nauvis] Requests] active=true filters=0 first=nil
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow] v2] active=true filters=32 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=fulgora][virtual-signal=right-arrow] v2] active=true filters=15 first={import_from = "[LuaSpaceLocationPrototype: fulgora (planet)]", min = 50, value = {comparator = "=", name = "electromagnetic-plant", quality = "normal", type = "item"}}
+    section 4 group=[[planet=gleba][virtual-signal=right-arrow] v2] active=true filters=5 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+    section 5 group=[[planet=gleba][virtual-signal=right-arrow][planet=nauvis] v2] active=true filters=1 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 1000, value = {comparator = "=", name = "bioflux", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: recycler=20 bioflux=1000 automation-science-pack=4000 electromagnetic-science-pack=4000 | total filters 35
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- C: 8 in pad + 5 in chest | pad holds 8 | chest holds 5
+  roboport red: (none) | roboport green: (none)
+  arithmetic out green: recycler=15 bioflux=1000
+  pad green: recycler=15 bioflux=1000 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: recycler=20 bioflux=1000 in red: recycler=13
+  CC enabled=true sections=5 green: recycler=20 bioflux=1000 status=working
+    section 1 group=[[planet=nauvis] Requests] active=true filters=0 first=nil
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow] v2] active=true filters=32 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=fulgora][virtual-signal=right-arrow] v2] active=true filters=15 first={import_from = "[LuaSpaceLocationPrototype: fulgora (planet)]", min = 50, value = {comparator = "=", name = "electromagnetic-plant", quality = "normal", type = "item"}}
+    section 4 group=[[planet=gleba][virtual-signal=right-arrow] v2] active=true filters=5 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+    section 5 group=[[planet=gleba][virtual-signal=right-arrow][planet=nauvis] v2] active=true filters=1 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 1000, value = {comparator = "=", name = "bioflux", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: recycler=15 bioflux=1000 automation-science-pack=4000 electromagnetic-science-pack=4000 | total filters 35
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE
+--- D: 20 in pad + 5 in chest, 300 EM science in pad | pad holds 0 | chest holds 5
+  roboport red: (none) | roboport green: (none)
+  arithmetic out green: recycler=-5 bioflux=1000 electromagnetic-science-pack=-500
+  pad green: recycler=-5 bioflux=1000 electromagnetic-science-pack=-500 | pad red: (none)
+  arithmetic status=working energy=71.111111111111 in green: recycler=20 bioflux=1000 in red: recycler=25 electromagnetic-science-pack=800
+  CC enabled=true sections=5 green: recycler=20 bioflux=1000 status=working
+    section 1 group=[[planet=nauvis] Requests] active=true filters=0 first=nil
+    section 2 group=[[planet=vulcanus][virtual-signal=right-arrow] v2] active=true filters=32 first={import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 50, value = {comparator = "=", name = "foundry", quality = "normal", type = "item"}}
+    section 3 group=[[planet=fulgora][virtual-signal=right-arrow] v2] active=true filters=15 first={import_from = "[LuaSpaceLocationPrototype: fulgora (planet)]", min = 50, value = {comparator = "=", name = "electromagnetic-plant", quality = "normal", type = "item"}}
+    section 4 group=[[planet=gleba][virtual-signal=right-arrow] v2] active=true filters=5 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 100, value = {comparator = "=", name = "stack-inserter", quality = "normal", type = "item"}}
+    section 5 group=[[planet=gleba][virtual-signal=right-arrow][planet=nauvis] v2] active=true filters=1 first={import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 1000, value = {comparator = "=", name = "bioflux", quality = "normal", type = "item"}}
+  pad logistic point 1 mode=3 filters: bioflux=1000 automation-science-pack=4000 electromagnetic-science-pack=4000 | total filters 34
+  pad logistic point 2 mode=4 filters: (none of the test items) | total filters 0
+  pad logistic point 3 mode=1 filters: (none of the test items) | total filters 0
+  logistic network of pad: NONE

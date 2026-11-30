@@ -1,0 +1,468 @@
+== t7 1000gf
+nauvis: modules 40 ghosts left 0 roboports added 40 silos 10
+vulcanus: modules 118 ghosts left 0 roboports added 39 silos 21
+gleba: modules 34 ghosts left 0 roboports added 42 silos 8
+fulgora: modules 107 ghosts left 0 roboports added 42 silos 4
+nave_ciencia_gleba_fulgora: modules 56 ghosts left 0 tiles 1752
+nave_ciencia_vulcanus: modules 56 ghosts left 0 tiles 1752
+acopio_ciencia_vulcanus: modules 56 ghosts left 0 tiles 1752
+exportadora_nauvis: modules 40 ghosts left 0 tiles 870
+exportadora_vulcanus: modules 56 ghosts left 0 tiles 1752
+exportadora_gleba: modules 56 ghosts left 0 tiles 1752
+exportadora_fulgora: modules 40 ghosts left 0 tiles 870
+ss2: modules 36 ghosts left 0 tiles 690
+nauvis: supply chests 9 | no belt block
+vulcanus: supply chests 15 | unpaired underground in=0 out=1 feed belt built items automation-science-pack,chemical-science-pack,logistic-science-pack,metallurgic-science-pack,military-science-pack,production-science-pack,utility-science-pack
+gleba: supply chests 5 | unpaired underground in=1 out=1 loop built row y=25.5 items agricultural-science-pack
+fulgora: supply chests 9 | no belt block
+GF min 0.0 paused|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=0
+---- minute 5
+  nave_ciencia_gleba_fulgora   nauvis                 paused             items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        nauvis                 paused             items=10     ammo=0 (min 0)
+  acopio_ciencia_vulcanus      nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 paused             items=480    ammo=0 (min 0)
+  exportadora_vulcanus         nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_gleba            nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_fulgora          nauvis                 paused             items=10     ammo=0 (min 0)
+  ss2                          nauvis                 paused             items=293    ammo=0 (min 0)
+  rockets launched: nauvis=10 vulcanus=0 gleba=0 fulgora=0
+  pad nauvis    85 items of 1 kinds
+  pad vulcanus  0 items of 0 kinds
+  pad gleba     0 items of 0 kinds
+  pad fulgora   0 items of 0 kinds
+  science used on Nauvis (total): space=430
+  science used on Nauvis (per min): space=86
+  science made on planets (total): agricultural=4996 automation=748 chemical=748 electromagnetic=4000 logistic=748 metallurgic=748 military=744 production=744 utility=744
+  science not made, output full: automation=3252 chemical=3252 electromagnetic=999 logistic=3252 metallurgic=3252 military=3256 production=3256 utility=3256
+  science missing on Nauvis: space=739
+  Nauvis pad stock: space=85
+  destroyed on fulgora: logistic-robot=11
+GLEBA min 10
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=0
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2389/2389 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+START exportadora_nauvis at minute 14: ready
+START exportadora_fulgora at minute 14: ready
+GLEBA min 20
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=0
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2387/2387 electromagnetic-science-pack=4000
+   fulgora silo parts=2 auto=true cargo: 
+   fulgora silo parts=2 auto=true cargo: 
+   fulgora silo parts=0 auto=true cargo: 
+   fulgora silo parts=0 auto=true cargo: 
+START acopio_ciencia_vulcanus at minute 28: ready
+START exportadora_gleba at minute 28: ready
+START exportadora_vulcanus at minute 28: ready
+START nave_ciencia_gleba_fulgora at minute 28: ready
+START nave_ciencia_vulcanus at minute 28: ready
+GF min 28.0 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 28.2 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 29.4 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=0
+GLEBA min 30
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=996 auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=996 auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=996 auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=996 auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=868
+   requester-chest @61.5,7.5: rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=864
+   on belts: agricultural-science-pack=880
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=0
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2387/2387 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+---- minute 30
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=4010   ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=10     ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 waiting_at_station items=16     ammo=6 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=155    ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=810    ammo=0 (min 0)
+  exportadora_fulgora          gleba                  waiting_at_station items=130    ammo=120 (min 0)
+  ss2                          nauvis                 paused             items=622    ammo=0 (min 0)
+  rockets launched: nauvis=17 vulcanus=17 gleba=8 fulgora=16
+  pad nauvis    59 items of 4 kinds
+  pad vulcanus  35 items of 5 kinds
+  pad gleba     15 items of 1 kinds
+  pad fulgora   0 items of 0 kinds
+  science used on Nauvis (total): space=6599
+  science used on Nauvis (per min): space=219
+  science made on planets (total): agricultural=6700 automation=1112 chemical=1112 electromagnetic=4000 logistic=1112 metallurgic=1112 military=1112 production=1112 utility=1108
+  science not made, output full: agricultural=23296 automation=27887 chemical=27889 electromagnetic=25999 logistic=27889 metallurgic=27890 military=27890 production=27891 utility=27891
+  science missing on Nauvis: space=2920
+  Nauvis pad stock: 
+  destroyed on fulgora: logistic-robot=13
+GF min 30.6 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 31.6 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 31.8 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 32.9 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 33.6 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 34.6 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 34.8 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 35.8 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 36.5 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 37.6 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 37.7 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 38.8 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 39.9 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GLEBA min 40
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=21 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=1648
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=1572
+   on belts: agricultural-science-pack=56
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2189/2400 spoilage=0 agricultural-science-pack=5244
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2385/2385 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+GF min 41.0 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 41.2 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 42.2 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 42.9 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 44.0 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 44.1 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 45.2 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 45.9 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 46.9 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 47.1 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 48.1 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 48.9 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 50.0 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GLEBA min 50
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=5720
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2384/2384 electromagnetic-science-pack=4000
+   fulgora silo parts=4 auto=true cargo: 
+   fulgora silo parts=4 auto=true cargo: 
+   fulgora silo parts=2 auto=true cargo: 
+   fulgora silo parts=2 auto=true cargo: 
+GF min 50.2 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 51.2 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 51.9 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 53.0 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 53.1 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 54.2 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 55.3 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 56.4 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 56.5 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 57.6 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 58.3 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 59.3 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 59.5 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 60
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=8288
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2382/2382 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+---- minute 60
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=10010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=3010   ammo=0 (min 0)
+  exportadora_nauvis           fulgora                waiting_at_station items=11     ammo=1 (min 0)
+  exportadora_vulcanus         ruta gleba-fulgora     on_the_path        items=602    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-vulcanus   on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          vulcanus               waiting_at_station items=59     ammo=49 (min 0)
+  ss2                          nauvis                 paused             items=1046   ammo=0 (min 0)
+  rockets launched: nauvis=49 vulcanus=236 gleba=39 fulgora=48
+  pad nauvis    1437 items of 9 kinds
+  pad vulcanus  126 items of 7 kinds
+  pad gleba     833 items of 10 kinds
+  pad fulgora   310 items of 3 kinds
+  science used on Nauvis (total): agricultural=9501 automation=9460 chemical=9428 logistic=9440 metallurgic=9424 military=9404 production=9376 space=14045 utility=9468
+  science used on Nauvis (per min): agricultural=158 automation=157 chemical=157 logistic=157 metallurgic=157 military=156 production=156 space=234 utility=157
+  science made on planets (total): agricultural=23404 automation=11868 chemical=11868 electromagnetic=4000 logistic=11868 metallurgic=11868 military=11868 production=11868 utility=11868
+  science not made, output full: agricultural=35595 automation=47131 chemical=47132 electromagnetic=55999 logistic=47132 metallurgic=47132 military=47133 production=47134 utility=47135
+  science missing on Nauvis: agricultural=18 automation=393 chemical=425 logistic=580 metallurgic=596 military=449 production=477 space=5327 utility=552
+  Nauvis pad stock: agricultural=499 space=135
+  agricultural science: average spoil 25.1 % when used
+  destroyed on fulgora: logistic-robot=18
+GF min 60.5 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 61.2 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 62.3 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 62.5 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 63.5 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 64.7 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 65.7 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 65.9 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 66.9 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 67.6 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 68.7 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 68.8 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 69.9 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 70
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=168 auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=168 auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=168 auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=168 auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=1788
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: agricultural-science-pack=24
+   active-provider-chest @66.5,9.5: agricultural-science-pack=24
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=1804
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2149/2400 spoilage=0 agricultural-science-pack=9608
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2382/2382 electromagnetic-science-pack=4000
+   fulgora silo parts=21 auto=true cargo: 
+   fulgora silo parts=21 auto=true cargo: 
+   fulgora silo parts=20 auto=true cargo: 
+   fulgora silo parts=19 auto=true cargo: 
+GF min 70.6 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 71.6 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 71.8 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 72.8 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 73.8 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 74.8 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 75.0 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 76.0 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 76.7 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 77.8 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 77.9 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 79.0 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 80
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=192 auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=192 auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo: agricultural-science-pack=192 auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=10 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=1596
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: agricultural-science-pack=200
+   active-provider-chest @66.5,9.5: agricultural-science-pack=124
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=1432
+   on belts: agricultural-science-pack=60
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2085/2400 spoilage=0 agricultural-science-pack=11272
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2382/2382 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+GF min 80.1 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 81.2 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 81.4 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 82.4 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 83.1 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 84.2 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 84.3 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 85.4 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 86.0 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 87.1 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 87.3 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 88.3 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 89.5 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GLEBA min 90
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=48 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=1768
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=1924
+   on belts: agricultural-science-pack=56
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=0 agricultural-science-pack=15496
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2381/2381 electromagnetic-science-pack=4000
+   fulgora silo parts=35 auto=true cargo: 
+   fulgora silo parts=34 auto=true cargo: 
+   fulgora silo parts=33 auto=true cargo: 
+   fulgora silo parts=33 auto=true cargo: 
+---- minute 90
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=1010   ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=10     ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=5010   ammo=0 (min 0)
+  exportadora_nauvis           ruta vulcanus-gleba    on_the_path        items=272    ammo=139 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=155    ammo=0 (min 0)
+  exportadora_gleba            ruta gleba-fulgora     on_the_path        items=1110   ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=180    ammo=95 (min 0)
+  ss2                          nauvis                 paused             items=1041   ammo=0 (min 0)
+  rockets launched: nauvis=81 vulcanus=452 gleba=77 fulgora=76
+  pad nauvis    6780 items of 11 kinds
+  pad vulcanus  528 items of 7 kinds
+  pad gleba     310 items of 10 kinds
+  pad fulgora   118 items of 8 kinds
+  science used on Nauvis (total): agricultural=19000 automation=20516 chemical=20504 logistic=20520 metallurgic=20532 military=20532 production=20544 space=21630 utility=20528
+  science used on Nauvis (per min): agricultural=211 automation=227 chemical=227 logistic=228 metallurgic=228 military=228 production=228 space=240 utility=228
+  science made on planets (total): agricultural=42688 automation=22784 chemical=22784 electromagnetic=4000 logistic=22784 metallurgic=22784 military=22780 production=22780 utility=22780
+  science not made, output full: agricultural=47309 automation=66215 chemical=66215 electromagnetic=85999 logistic=66215 metallurgic=66216 military=66219 production=66219 spoilage taken off the gleba loop=1600 utility=66219
+  science missing on Nauvis: agricultural=38 automation=860 chemical=872 logistic=1190 metallurgic=1011 military=1011 production=1333 space=7762 utility=1015
+  Nauvis pad stock: automation=920 chemical=944 logistic=916 metallurgic=892 military=912 production=868 utility=872
+  agricultural science: average spoil 21.0 % when used
+  destroyed on fulgora: logistic-robot=19
+GF min 90.5 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 90.7 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 91.7 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 92.4 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 93.5 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 93.6 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 94.7 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 95.4 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 96.4 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 96.6 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 97.7 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 98.7 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 99.7 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 99.9 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 100
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=2140 agricultural-science-pack=14752
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2381/2381 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+GF min 101.0 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 101.6 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 102.7 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 102.9 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 103.9 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 105.1 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 106.1 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 106.3 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 107.3 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 108.0 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 109.1 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 109.2 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 110
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2400/2400 spoilage=5140 agricultural-science-pack=14176
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2377/2377 electromagnetic-science-pack=4000
+   fulgora silo parts=26 auto=true cargo: 
+   fulgora silo parts=26 auto=true cargo: 
+   fulgora silo parts=24 auto=true cargo: 
+   fulgora silo parts=24 auto=true cargo: 
+GF min 110.3 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 111.0 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 112.0 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 112.2 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 113.2 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 114.4 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 115.4 waiting_at_station|nauvis|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 115.6 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 116.7 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 117.3 on_the_path|nil|1|nauvis agri=1000 em=0 spoilage=0 fuel_green=1
+GF min 118.4 waiting_at_station|nauvis|1|nauvis agri=0 em=0 spoilage=0 fuel_green=1
+GF min 118.6 on_the_path|nil|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GF min 119.6 waiting_at_station|gleba|2|nauvis,gleba* agri=0 em=0 spoilage=0 fuel_green=1
+GLEBA min 120
+   silo @55.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,3.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @55.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   silo @67.5,15.5 status=waiting_to_launch_rocket parts=50 cargo:  auto=false
+   steel-chest @61.5,3.5: agricultural-science-pack=2000
+   requester-chest @61.5,7.5: low-density-structure=52 rocket-fuel=52
+   active-provider-chest @56.5,9.5: 
+   active-provider-chest @66.5,9.5: 
+   requester-chest @61.5,11.5: low-density-structure=52 rocket-fuel=52
+   steel-chest @61.5,15.5: agricultural-science-pack=2000
+   on belts: agricultural-science-pack=1108
+   gleba networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2325/2400 spoilage=5940 agricultural-science-pack=15616
+   fulgora networks=1 pad.logistic_network=false by_position=true | net1 cells=43 robots=2377/2377 electromagnetic-science-pack=4000
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+   fulgora silo parts=50 auto=true cargo: 
+---- minute 120
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=7010   ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=1010   ammo=0 (min 0)
+  exportadora_nauvis           ruta nauvis-vulcanus   on_the_path        items=1298   ammo=168 (min 0)
+  exportadora_vulcanus         fulgora                waiting_at_station items=510    ammo=0 (min 0)
+  exportadora_gleba            ruta vulcanus-gleba    on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=162    ammo=152 (min 0)
+  ss2                          nauvis                 paused             items=1091   ammo=0 (min 0)
+  rockets launched: nauvis=113 vulcanus=660 gleba=108 fulgora=100
+  pad nauvis    659 items of 7 kinds
+  pad vulcanus  18 items of 6 kinds
+  pad gleba     800 items of 10 kinds
+  pad fulgora   238 items of 3 kinds
+  science used on Nauvis (total): agricultural=29000 automation=31664 chemical=31772 logistic=31688 metallurgic=31740 military=31712 production=31720 space=29080 utility=31704
+  science used on Nauvis (per min): agricultural=241 automation=263 chemical=264 logistic=264 metallurgic=264 military=264 production=264 space=242 utility=264
+  science made on planets (total): agricultural=61924 automation=33488 chemical=33488 electromagnetic=4000 logistic=33488 metallurgic=33488 military=33484 production=33484 utility=33484
+  science not made, output full: agricultural=57381 automation=85512 chemical=85512 electromagnetic=115999 logistic=85512 metallurgic=85512 military=85516 production=85516 spoilage taken off the gleba loop=3200 utility=85516
+  science missing on Nauvis: agricultural=58 automation=1402 chemical=1461 logistic=1712 metallurgic=1493 military=1521 production=2014 space=10165 utility=1529
+  Nauvis pad stock: 
+  agricultural science: average spoil 20.5 % when used
+  destroyed on fulgora: logistic-robot=23

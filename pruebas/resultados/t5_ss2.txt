@@ -1,0 +1,14 @@
+== ss2 import=0
+modules inserted: 36 | ghosts left 0 | collectors 8 assemblers 16
+min  10 | science made   1925 (193/min avg) | in hub: science 1924 iron 240 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 148/103/92
+min  20 | science made   4425 (221/min avg) | in hub: science 4424 iron 378 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 283/213/180
+min  30 | science made   6925 (231/min avg) | in hub: science 6924 iron 478 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 425/319/266
+min  40 | science made   8270 (207/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 548/403/335
+min  50 | science made   8270 (165/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min  60 | science made   8270 (138/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min  70 | science made   8270 (118/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min  80 | science made   8270 (103/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min  90 | science made   8270 (92/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min 100 | science made   8270 (83/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min 110 | science made   8270 (75/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335
+min 120 | science made   8270 (69/min avg) | in hub: science 8000 iron 1000 | chunks in hub m/c/o 0/0/0 | chunks collected total m/c/o 551/403/335

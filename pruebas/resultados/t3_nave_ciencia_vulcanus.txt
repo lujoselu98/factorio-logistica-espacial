@@ -1,0 +1,13 @@
+== nave_ciencia_vulcanus
+import=0
+blueprint entities=447 built=469 | ghosts left 0  | tile ghosts left 0
+thrusters=7 cargo-bays=17 foundation tiles=1752 weight=390400
+hub slots=399
+  sec 3 group=[[item=lab] Vulcanus] active=false n=7
+      {import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 4000, request_from = "platforms", value = {comparator = "=", name = "automation-science-pack", quality = "normal", type = "item"}}
+      {import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 4000, request_from = "platforms", value = {comparator = "=", name = "logistic-science-pack", quality = "normal", type = "item"}}
+      {import_from = "[LuaSpaceLocationPrototype: vulcanus (planet)]", min = 4000, request_from = "platforms", value = {comparator = "=", name = "military-science-pack", quality = "normal", type = "item"}}
+  sec 4 group=[[item=firearm-magazine] Resupply v2] active=false n=1
+      {import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 500, request_from = "platforms", value = {comparator = "=", name = "firearm-magazine", quality = "normal", type = "item"}}
+records=2 interrupts=0
+hub flags: {request_missing = true}

@@ -1,0 +1,14 @@
+== jelly import=0
+towers 4 ghosts left 0 tile at 20,20: natural-jellynut-soil
+min   5 | jellynut harvested total      0 | last 5 min:     0 = 0/min | plants standing 272
+min  10 | jellynut harvested total   9400 | last 5 min:  9400 = 1880/min | plants standing 272
+min  15 | jellynut harvested total  18800 | last 5 min:  9400 = 1880/min | plants standing 364
+min  20 | jellynut harvested total  28200 | last 5 min:  9400 = 1880/min | plants standing 367
+min  25 | jellynut harvested total  37600 | last 5 min:  9400 = 1880/min | plants standing 369
+min  30 | jellynut harvested total  47000 | last 5 min:  9400 = 1880/min | plants standing 377
+min  35 | jellynut harvested total  56400 | last 5 min:  9400 = 1880/min | plants standing 411
+min  40 | jellynut harvested total  65800 | last 5 min:  9400 = 1880/min | plants standing 425
+min  45 | jellynut harvested total  75200 | last 5 min:  9400 = 1880/min | plants standing 431
+min  50 | jellynut harvested total  84600 | last 5 min:  9400 = 1880/min | plants standing 436
+min  55 | jellynut harvested total  94000 | last 5 min:  9400 = 1880/min | plants standing 439
+min  60 | jellynut harvested total 103400 | last 5 min:  9400 = 1880/min | plants standing 439
