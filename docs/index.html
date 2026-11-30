@@ -330,7 +330,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     <li>Caducidad: la wiki dice que la ciencia vale menos según pierde frescura (caduca en 60 minutos). La vida gastada es la que tenía cada frasco al entrar en el laboratorio; no cuenta lo que espera dentro. En Gleba el silo coge siempre la más fresca.</li>
     <li>Space Science v2, medida dos horas de juego en órbita de Nauvis: 250 por minuto hasta llenar las 8000 del hub. Recoge unos 34 trozos de asteroide por minuto y le bastan.</li>
     <li>Sin calcular: las cintas de la estación de descarga de chatarra.</li>
-    <li>Granjas de Gleba: 47 parcelas por torre, 50 frutos cada 5 minutos. Medido en el juego durante una hora: los dos bloques dan justo 1880 por minuto, así que la grúa da abasto. Supone todas las parcelas sobre suelo válido; el blueprint no trae suelo. Con todos los bloques de Gleba a tope harían falta unos 2,2 bloques de yumako y 1 de jellynut.</li>
+    <li>Granjas de Gleba: 47 parcelas por torre, 50 frutos cada 5 minutos. Medido en el juego durante una hora: los dos bloques dan justo 1880 por minuto, así que la grúa da abasto. Supone todas las parcelas sobre suelo válido; el blueprint no trae suelo. Con todos los bloques de Gleba a tope harían falta unos 2,5 bloques de yumako y 1,1 de jellynut, contando los nutrientes que queman las biocámaras.</li>
     <li>Chatarra de Fulgora: 64 de los 74 recicladores del bloque procesan chatarra. Los otros 10 reciben solo combustible sólido, hielo o engranajes por insertadores con filtro. Los taladros van sin investigación de productividad minera.</li>
     <li>Tren de chatarra: los taladros cargan directamente en los vagones, dos por vagón. Es un tren de 1 locomotora y 4 vagones: 8000 de chatarra, lleno en 88 s (40 huecos por vagón y pilas de 50). Mientras no hay tren, los taladros paran.</li>
     <li>Ciencia agrícola: el huevo de pentápodo solo aplica la productividad a uno de sus dos huevos, y las biocámaras queman nutrientes como combustible. Electromagnética: el Landing Block (Full) es el único bloque que hace electrolito, solución de holmio, placa de holmio y circuito verde para el HUB Block.</li>
@@ -359,7 +359,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
   <div class="bps" id="bps"></div>
   <span class="lbl">Libros Return de Nilaus</span>
   <div class="steps">
-    <div class="step"><img src="icons/Nauvis.png" alt=""><p><b>Nauvis Return: se usa.</b> Diez de sus doce blueprints funcionan sin Aquilo. Fuera la granja de nidos y el módulo legendario.</p></div>
+    <div class="step"><img src="icons/Nauvis.png" alt=""><p><b>Nauvis Return: se usa.</b> Diez de sus doce blueprints funcionan sin Aquilo. La granja de nidos pide nidos fabricados con fluorocetona de Aquilo; tus nidos capturados dan los mismos huevos. Fuera también el módulo legendario.</p></div>
     <div class="step"><img src="icons/Vulcanus.png" alt=""><p><b>Vulcanus Return: nada.</b> Once de doce piden calidad legendaria, planta criogénica o fusión. El otro es un reactor que solo sirve a dos de ellos.</p></div>
     <div class="step"><img src="icons/Fulgora.png" alt=""><p><b>Fulgora Return: nada.</b> Los tres piden fusión o calidad legendaria.</p></div>
     <div class="step"><img src="icons/Gleba.png" alt=""><p><b>Gleba Return: nada.</b> Los cuatro están dibujados con máquinas y módulos legendarios.</p></div>
@@ -373,7 +373,6 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     <li>Sin probar en el juego: tres plataformas de ciencia espacial con tres bloques en rotación; Aquilo y la nave de prometio (su ciencia la puso el script); las fábricas reales de cada planeta; los silos de Fulgora y de ciencia agrícola a pleno ritmo.</li>
     <li>Ningún hilo de 2.1 compara esquemas de rutas con números, y nadie ha reseñado los cascos de Nilaus para 2.1.</li>
     <li>Cuánto debe guardar la plataforma de acopio de Vulcanus: sin fuente. Empieza con dos cargas de nave (8000 de cada ciencia) y ajusta.</li>
-        <li>Hierro, cobre y plástico de Fulgora salen de recicladoras; sus recetas no se guardan en el blueprint.</li>
     <li>El libro de Vulcanus es del episodio 21 y el de Fulgora del 18. Sus listas finales salen de los grupos compartidos del episodio 34; la de Nauvis, del libro de Gleba (episodio 25).</li>
   </ul>
 </section>
@@ -450,7 +449,7 @@ const findings = [
   ['done','ammo','Defensa para la plataforma de Vulcanus','Fuera de Nauvis hay asteroides medianos en todas las órbitas. Las plataformas fijas de Nilaus no llevan torretas.','Blueprint hecho: el acopio usa el casco Medium Freighter, con 28 torretas y munición propia. Se construye en Nauvis y vuela una vez.'],
   ['todo','egg','Captura nidos','La granja de Nilaus usa nidos fabricados con fluorocetona de Aquilo. Un nido cautivo gasta 1 bioflujo por minuto y sin él vuelve a ser salvaje.','Captura nidos salvajes con el cohete de captura. La alarma de bioflujo por debajo de 200 ya va en el blueprint "Nauvis - Landing Block".'],
   ['done','hub','Blueprints probados en el juego','Los 11 se importan sin errores en Factorio 2.1.25. Las naves se construyen enteras en una plataforma real y el hub recibe grupos, horario e interrupciones. Las cuatro plataformas de aterrizaje piden el objetivo menos lo que hay fuera de ellas.','Los grupos llevan «v2» o «v3» en el nombre, o un nombre nuevo, así que no chocan con los de Nilaus que ya tengas en la partida. Tras pegar, mira que cada grupo tiene contenido.'],
-  ['done','hub','La plataforma de acopio entrega lo que pide: lo has probado tú y funciona','Tres desarrolladores dicen que una plataforma no entrega lo que ella misma pide. Muchos jugadores dicen que con origen "Planeta" sí. Ningún desarrollador lo confirma.','Lo has probado en tu partida: la nave de ciencia carga del acopio.'],
+  ['done','hub','La plataforma de acopio entrega lo que pide: lo has probado tú y funciona','La nave de ciencia pide las siete ciencias con origen "Plataformas" y el acopio se las entrega.','Lo has probado en tu partida: la nave de ciencia carga del acopio.'],
   ['done','metal','La espera de la nave sobre Vulcanus: probado por ti con el acopio','"Todos los pedidos satisfechos" cuenta los pedidos al planeta actual. Con origen "Plataformas" lo has probado tú con el acopio y funciona.','Si alguna vez sale vacía, cambia la espera por "ciencia ≥ objetivo o 60 s".'],
   ['done','em','La nave compartida atiende a Gleba y a Fulgora','Medido en 10 horas con Biolab Blocks: con 3 bloques, la nave fue 61 veces a Gleba y 47 a Fulgora investigando productividad de investigación, y sobraron las dos ciencias en Nauvis. La petición «desechos 0» no dispara la interrupción; una petición de construcción pendiente sí.','Queda un caso: si Gleba deja de producir del todo y a la nave no le queda agrícola, se queda yendo a Gleba. Separar las naves solo hace falta si gastas mucho más que 3 bloques: con laboratorios a 1000 por minuto, la compartida dio 420 y dos naves 805.'],
   ['risk','auto','Ciencia básica en Vulcanus','La mayoría en Reddit lo desaconseja por el transporte ("It\'s a trap"); una minoría amplia lo defiende. En el Discord le dicen a Nilaus que no da para 18 biolaboratorios.','Decisión: mantenerla en Vulcanus, como Nilaus.'],
@@ -546,7 +545,7 @@ const planets = [
    need:[['vulcanus',[['foundry',50],['drill',20],['turbo',1000],['s3',100]]],['gleba',[['plas',8000]]],['nauvis',[['lbot',200],['cbot',200],['p2',100],['e2',100]]]],
    dup:[['vulcanus',[['green']]],['nauvis',[['eng'],['beacon']]]],
    idle:[['vulcanus',[['cliff'],['tung'],['calc'],['q3']]],['gleba',[['stack'],['cf']]],['nauvis',[['p3']]]],
-   note:'Al pegar sus blueprints, cambia el módulo de velocidad 2 por el 3. El plástico es para el superconductor y la torreta tesla. La chatarra da circuitos, estructura de baja densidad y combustible sólido.',
+   note:'Al pegar sus blueprints, cambia el módulo de velocidad 2 por el 3. El plástico es para el superconductor y la torreta tesla; ningún blueprint de Fulgora Start lo fabrica, así que llega de Gleba. La chatarra da circuitos, estructura de baja densidad y combustible sólido. El hierro y el cobre salen de reciclar engranajes y estructura de baja densidad cuando quedan menos de 1000 placas.',
    silos:'<b>2</b>, luego <b>4</b>, por robots', bays:10},
   {p:'gleba', pad:'Fórmula nueva y tres listas. Ya no pide combustible de cohete a Vulcanus ni a Fulgora.',
    make:[['agri'],['bio'],['plas'],['rfuel'],['cf'],['stack'],['arty'],['lds'],['green']],
@@ -559,14 +558,14 @@ const planets = [
    note:'No fabrica circuito azul ni rojo. Cada pieza de cohete gasta un azul: sin esa importación, Gleba deja de lanzar. Su estructura de baja densidad da 17 por minuto y un cohete por minuto gasta 40: el resto llega de Vulcanus y Fulgora. El motor eléctrico es para fabricar silos.',
    silos:'<b>4</b> por robots + <b>4</b> de ciencia agrícola por cinta', bays:16},
   {p:'nauvis', pad:'Ciencia agrícola 4000 en el grupo «Science v3», lista sin artillería y altavoz de bioflujo. Los demás grupos con contenido llevan «v2».',
-   make:[['biolab'],['egg'],['u235'],['p3'],['p2'],['e2'],['lbot'],['eng'],['beacon'],['green'],['red'],['blue'],['arty']],
+   make:[['biolab'],['egg'],['u235'],['p3'],['p2'],['e2'],['lbot'],['eng'],['beacon'],['green'],['red'],['blue'],['plas'],['lds'],['rfuel'],['arty']],
    exp:[['lbot',200],['cbot',200],['p3',100],['p2',100],['e2',100],['eng',200],['beacon',20]],
-   need:[['vulcanus',[...sci,['foundry',50],['turbo',1000],['tung',1000],['calc',1000],['q3',50],['s3',100],['lds',500],['rfuel',500]]],
-         ['fulgora',[['em',4000],['emp',50],['rec',20],['tesla',20],['lds',500],['rfuel',600]]],
-         ['gleba',[['agri',4000],['bio',1000],['plas',8000],['rfuel',1000],['cf',500],['stack',100]]]],
-   dup:[['vulcanus',[['green'],['red'],['blue']]],['fulgora',[['red'],['blue']]]],
+   need:[['vulcanus',[...sci,['foundry',50],['turbo',1000],['tung',1000],['calc',1000],['q3',50],['s3',100]]],
+         ['fulgora',[['em',4000],['emp',50],['rec',20],['tesla',20]]],
+         ['gleba',[['agri',4000],['bio',1000],['cf',500],['stack',100]]]],
+   dup:[['vulcanus',[['green'],['red'],['blue'],['lds'],['rfuel']]],['fulgora',[['red'],['blue'],['lds'],['rfuel']]],['gleba',[['plas'],['rfuel']]]],
    idle:[['vulcanus',[['drill'],['cliff']]],['fulgora',[['sup']]]],
-   note:'Estructura de baja densidad, combustible y plástico se importan a propósito: Nilaus los quitó de Nauvis. La calcita es para las fundiciones. El módulo de productividad 3 en la exportación es un añadido tuyo; ningún blueprint de otro planeta lo usa todavía.',
+   note:'Con Nauvis Start fabrica estructura de baja densidad, combustible y plástico, y también las seis ciencias básicas; Nauvis Return no los fabrica. La calcita es para las fundiciones. El módulo de productividad 3 en la exportación es un añadido tuyo; ningún blueprint de otro planeta lo usa todavía.',
    silos:'<b>10</b> por robots', bays:33}
 ];
 document.getElementById('planets').innerHTML = planets.map(x =>
