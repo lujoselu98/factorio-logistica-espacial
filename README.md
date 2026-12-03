@@ -23,10 +23,10 @@ Al pegar una nave, sus grupos de peticiones llegan desactivados: actívalos en e
 
 ## Resultados principales (10 horas de juego simuladas)
 
-- Con un bloque de silos Science Rockets por ciencia, Vulcanus entrega 1000 frascos por minuto de cada ciencia; el techo de la nave es 1341.
+- Con un bloque de silos Science Rockets por ciencia, Vulcanus entrega 1000 frascos por minuto de cada ciencia; el techo de la nave es 1341. Sin productividad de piezas de cohete llega lo mismo (`t7_7bloques_ilimitada_real.txt`).
 - La ciencia agrícola llega a unos 320 por minuto con 1000 por viaje, y hasta 1166 con 4000.
 - Una plataforma Space Science v2 da 250 por minuto. Es lo primero que se queda corto. Recomendación: una por Biolab Block; probado con 2 plataformas y 3 bloques (95 % del tiempo trabajando).
-- Un Biolab Block en calidad normal gasta unos 200 por minuto de cada ciencia con tecnologías de 60 s, con la velocidad de investigación al máximo (+250 %). Sin esa investigación gastaría unos 58.
+- Un Biolab Block en calidad normal gasta unos 200 por minuto de cada ciencia con tecnologías de 60 s, con la velocidad de investigación al máximo (+250 %). Sin esa investigación gastaría unos 58. Sin productividad de laboratorio gasta lo mismo (`t7_biolab_3bloques_*_real.txt`).
 - La nave compartida de Gleba y Fulgora atiende a los dos planetas con hasta tres Biolab Blocks.
 - Ninguna nave perdió piezas con asteroides y munición reales.
 
@@ -65,6 +65,7 @@ Se combinan en `--test-arg`, pegadas:
 | `freespace` | El script da la ciencia espacial a los laboratorios, sin plataformas |
 | `labs` | Laboratorios que gastan todas las ciencias a la vez (modelo antiguo) |
 | `diag`, `snap` | Salida extra para buscar fallos |
+| `real` | Quita la productividad de laboratorio y de piezas de cohete que da la investigación completa |
 
 Los resultados `t7_naves_separadas_4espacial_*` y `t7_productividad_investigacion_espacial_sin_limite` salieron de una versión anterior del escenario, en la que `split` también daba la ciencia espacial gratis. Hoy eso se pide con `freespace`.
 
@@ -73,7 +74,7 @@ Los resultados `t7_naves_separadas_4espacial_*` y `t7_productividad_investigacio
 - Las fábricas de cada planeta: son cofres y cintas que rellena el script. El script también pone los ingredientes de las piezas en los silos.
 - Las cuatro plataformas de aterrizaje: el script les quita cada minuto el 20 % de lo que no es ciencia.
 - La Ammo Factory y el grupo Resupply v2: ninguna prueba los monta; cada nave usa la munición que fabrica ella misma.
-- La investigación: el script la hace toda al empezar. Eso da +250 % de velocidad de investigación, +10 % de productividad de laboratorio y, casi seguro, +10 % de productividad de piezas de cohete; las dos últimas son de Aquilo.
+- La investigación: el script la hace toda al empezar. Eso da +250 % de velocidad de investigación, +10 % de productividad de laboratorio y +10 % de productividad de piezas de cohete; las dos últimas son de Aquilo. Con `real` el script quita esas dos, como en una partida sin Aquilo.
 - Aquilo y la nave de prometio.
 - El destino real de la cinta de retorno de los silos de ciencia agrícola: en la prueba vuelve a los silos y el script retira los desechos.
 

@@ -311,6 +311,13 @@ script.on_event(defines.events.on_tick, function(e)
       P("== t7 " .. tag)
       local f = game.forces.player
       f.research_all_technologies()
+      P("   research: speed +" .. f.laboratory_speed_modifier .. " | lab productivity " .. f.laboratory_productivity_bonus .. " | rocket-part productivity " .. f.recipes["rocket-part"].productivity_bonus)
+      if tag:find("real") then
+        -- the user's game: no research productivity and no rocket part productivity (Aquilo techs)
+        f.laboratory_productivity_bonus = 0
+        f.recipes["rocket-part"].productivity_bonus = 0
+        P("   real: lab productivity " .. f.laboratory_productivity_bonus .. " | rocket-part productivity " .. f.recipes["rocket-part"].productivity_bonus)
+      end
       game.map_settings.enemy_expansion.enabled = false
       game.map_settings.pollution.enabled = false
       for _, pl in pairs(game.players) do if pl.character then pl.teleport({110, 110}) end end
