@@ -66,6 +66,13 @@ Se combinan en `--test-arg`, pegadas:
 | `labs` | Laboratorios que gastan todas las ciencias a la vez (modelo antiguo) |
 | `diag`, `snap` | Salida extra para buscar fallos |
 | `real` | Quita la productividad de laboratorio y de piezas de cohete que da la investigación completa |
+| `bio4`, `bio5` | Cuatro o cinco Biolab Blocks; los bloques 4 y 5 van a la izquierda, con más robopuertos |
+| `u1` a `u7` | Cada ciencia llega como máximo a la capacidad de una partida real en cada paso del plan (tabla `UCAP` en `control.lua`) |
+| `b8` | Sube a 8000 los pedidos de ciencia de la plataforma de aterrizaje de Nauvis y de la nave de ciencia de Vulcanus |
+
+Con Biolab Blocks, la salida dice además por qué paran los laboratorios, cuántos segundos faltó cada ciencia en la plataforma de aterrizaje de Nauvis y, cada 10 minutos (`LABNET`), qué biolaboratorios están en la red de robots de la plataforma.
+
+Los resultados `t7_orden_*` son los pasos del plan de la página, en orden: con los arreglos (57 % de tiempo trabajando), una segunda plataforma (73 %), electromagnética y básicas a 600 (81 %), agrícola a 600 (85 %), metalúrgica a 600 y tres plataformas (88 %) y el estado final con 5 Biolab Blocks y 1000 de todo (86 %, y 89 % con `b8`).
 
 Los resultados `t7_naves_separadas_4espacial_*` y `t7_productividad_investigacion_espacial_sin_limite` salieron de una versión anterior del escenario, en la que `split` también daba la ciencia espacial gratis. Hoy eso se pide con `freespace`.
 

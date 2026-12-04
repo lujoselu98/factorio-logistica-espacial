@@ -1,0 +1,1034 @@
+== t7 1000gfbio3splitss3u5b8real
+   research: speed +2.5 | lab productivity 0.1 | rocket-part productivity 0.1
+   real: lab productivity 0 | rocket-part productivity 0
+nauvis: modules 676 ghosts left 0 roboports added 36 silos 10
+vulcanus: modules 238 ghosts left 0 roboports added 38 silos 45
+gleba: modules 34 ghosts left 0 roboports added 42 silos 8
+fulgora: modules 107 ghosts left 0 roboports added 42 silos 4
+nave_ciencia_gleba_fulgora: modules 56 ghosts left 0 tiles 1752
+nave_ciencia_vulcanus: modules 56 ghosts left 0 tiles 1752
+acopio_ciencia_vulcanus: modules 56 ghosts left 0 tiles 1752
+exportadora_nauvis: modules 40 ghosts left 0 tiles 870
+exportadora_vulcanus: modules 56 ghosts left 0 tiles 1752
+exportadora_gleba: modules 56 ghosts left 0 tiles 1752
+exportadora_fulgora: modules 40 ghosts left 0 tiles 870
+ss2: modules 36 ghosts left 0 tiles 690
+nave_ciencia_fulgora: modules 56 ghosts left 0 tiles 1752
+ss2_2: modules 36 ghosts left 0 tiles 690
+ss2_3: modules 36 ghosts left 0 tiles 690
+nauvis: supply chests 9 | no belt block
+vulcanus: supply chests 15 |  [block 1 in=0 out=7 feed automation-science-pack @16.5,72.5 feed chemical-science-pack @66.5,72.5 feed logistic-science-pack @16.5,122.5 feed metallurgic-science-pack @66.5,122.5 feed military-science-pack @16.5,172.5 feed production-science-pack @66.5,172.5 feed utility-science-pack @16.5,222.5]
+gleba: supply chests 5 |  [block 1 in=1 out=1 loop agricultural-science-pack @52.5,22.5]
+fulgora: supply chests 9 | no belt block
+BLUEPRINT agricultural request on science ship [[item=lab] Gleba + Fulgora v3] = 4000
+BLUEPRINT agricultural request on Nauvis pad [[item=lab] Science v3] = 4000
+infinite technologies without Aquilo science: 20
+    1 artillery-shell-damage-1                  60 s/unit  automation logistic military chemical utility space metallurgic
+    2 artillery-shell-range-1                   60 s/unit  automation logistic military chemical utility space metallurgic
+    3 artillery-shell-speed-1                   60 s/unit  automation logistic military chemical utility space metallurgic
+    4 asteroid-productivity                     60 s/unit  automation logistic chemical production utility space agricultural
+    5 electric-weapons-damage-4                 60 s/unit  automation logistic military chemical utility space electromagnetic
+    6 follower-robot-count-5                    30 s/unit  automation logistic military chemical production utility space
+    7 health                                    60 s/unit  automation logistic chemical utility space agricultural
+    8 laser-weapons-damage-7                    60 s/unit  automation logistic military chemical utility space
+    9 low-density-structure-productivity        60 s/unit  automation logistic chemical production metallurgic
+   10 mining-productivity-3                     60 s/unit  automation logistic chemical production
+   11 physical-projectile-damage-7              60 s/unit  automation logistic military chemical utility space
+   12 plastic-bar-productivity                  60 s/unit  automation logistic chemical production agricultural
+   13 processing-unit-productivity              60 s/unit  automation logistic chemical production electromagnetic
+   14 railgun-damage-1                          60 s/unit  automation logistic military chemical utility space metallurgic agricultural
+   15 refined-flammables-7                      60 s/unit  automation logistic military chemical utility space agricultural
+   16 rocket-fuel-productivity                  60 s/unit  automation logistic chemical production agricultural
+   17 scrap-recycling-productivity              60 s/unit  automation logistic chemical production electromagnetic
+   18 steel-plate-productivity                  60 s/unit  automation logistic chemical production
+   19 stronger-explosives-7                     60 s/unit  automation logistic military chemical utility space agricultural
+   20 worker-robots-speed-7                     60 s/unit  automation logistic chemical production utility space electromagnetic
+beacon modules on Nauvis: speed-module-3/normal x528
+biolabs 27 | modules in first: productivity-module-3=4 | beacons 264 | extra roboports 42 | radars 4
+SPLIT nave_ciencia_gleba_fulgora: interrupts kept 1 | science requests agricultural-science-pack=4000
+SPLIT nave_ciencia_fulgora: interrupts kept 1 | science requests electromagnetic-science-pack=4000
+automation-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+logistic-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+military-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+chemical-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+production-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+utility-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+space-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+metallurgic-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+electromagnetic-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+agricultural-science-pack request on the Nauvis pad [[item=lab] Science v3]: 4000 -> 8000
+automation-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+logistic-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+military-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+chemical-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+production-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+utility-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+metallurgic-science-pack request on nave_ciencia_vulcanus [[item=lab] Vulcanus]: 4000 -> 8000
+TECH minute 0 -> artillery-shell-damage-1
+---- minute 5
+  nave_ciencia_gleba_fulgora   nauvis                 paused             items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        nauvis                 paused             items=10     ammo=0 (min 0)
+  acopio_ciencia_vulcanus      nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 paused             items=480    ammo=0 (min 0)
+  exportadora_vulcanus         nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_gleba            nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_fulgora          nauvis                 paused             items=10     ammo=0 (min 0)
+  ss2                          nauvis                 paused             items=235    ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 paused             items=10     ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=291    ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=287    ammo=0 (min 0)
+  rockets launched: nauvis=10 vulcanus=0 gleba=0 fulgora=0
+  pad nauvis    63 items of 1 kinds
+  pad vulcanus  0 items of 0 kinds
+  pad gleba     0 items of 0 kinds
+  pad fulgora   0 items of 0 kinds
+  science ship arrivals: F_nauvis=1 nauvis=1
+  labs working: 0 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=27 missing_science_packs=8073
+  seconds with a needed science at 0 on the Nauvis pad: 
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched 100 % of the time, labs working   0 % while selected
+  science used on Nauvis (total): agricultural=0 automation=0 chemical=0 electromagnetic=0 logistic=0 metallurgic=0 military=0 production=0 space=0 utility=0
+  science used on Nauvis (per min): agricultural=0 automation=0 chemical=0 electromagnetic=0 logistic=0 metallurgic=0 military=0 production=0 space=0 utility=0
+  science made on planets (total): agricultural=2996 automation=2996 chemical=2996 electromagnetic=3000 logistic=2996 metallurgic=2996 military=2996 production=2996 utility=2996
+  science not made, output full: 
+  science missing on Nauvis: 
+  Nauvis pad stock: space=63
+  destroyed on fulgora: logistic-robot=8
+LABNET minute 10 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+START exportadora_nauvis at minute 14: ready
+START exportadora_fulgora at minute 14: ready
+LABNET minute 20 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+START exportadora_gleba at minute 23: ready
+START exportadora_vulcanus at minute 27: ready
+START nave_ciencia_gleba_fulgora at minute 28: ready
+START nave_ciencia_vulcanus at minute 30: ready
+START nave_ciencia_fulgora at minute 30: ready
+LABNET minute 30 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+---- minute 30
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=10     ammo=0 (min 0)
+  acopio_ciencia_vulcanus      nauvis                 paused             items=10     ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 waiting_at_station items=70     ammo=60 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=505    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-vulcanus   on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          gleba                  waiting_at_station items=61     ammo=51 (min 0)
+  ss2                          nauvis                 paused             items=4282   ammo=0 (min 0)
+  nave_ciencia_fulgora         ruta nauvis-fulgora    on_the_path        items=10     ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=4252   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=4225   ammo=0 (min 0)
+  rockets launched: nauvis=17 vulcanus=26 gleba=12 fulgora=16
+  pad nauvis    8459 items of 6 kinds
+  pad vulcanus  44 items of 5 kinds
+  pad gleba     19 items of 1 kinds
+  pad fulgora   307 items of 2 kinds
+  science ship arrivals: F_nauvis=1 gleba=1 nauvis=1
+  labs working: 0 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=27 missing_science_packs=48573
+  seconds with a needed science at 0 on the Nauvis pad: 
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched 100 % of the time, labs working   0 % while selected
+  science used on Nauvis (total): agricultural=0 automation=0 chemical=0 electromagnetic=0 logistic=0 metallurgic=0 military=0 production=0 space=0 utility=0
+  science used on Nauvis (per min): agricultural=0 automation=0 chemical=0 electromagnetic=0 logistic=0 metallurgic=0 military=0 production=0 space=0 utility=0
+  science made on planets (total): agricultural=6248 automation=5196 chemical=5196 electromagnetic=4000 logistic=5196 metallurgic=5196 military=5196 production=5196 utility=5196
+  science not made, output full: agricultural=11750 automation=12204 chemical=12204 electromagnetic=14000 logistic=12204 metallurgic=12204 military=12204 production=12204 utility=12204
+  science missing on Nauvis: 
+  Nauvis pad stock: space=8000
+  destroyed on fulgora: logistic-robot=12
+START acopio_ciencia_vulcanus at minute 30: ready
+LABNET minute 40 | pad network robots 3714 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 50 | pad network robots 4130 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 60 -> artillery-shell-range-1
+LABNET minute 60 | pad network robots 3784 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 60
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=446    ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=8010   ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=2498   ammo=0 (min 0)
+  exportadora_nauvis           ruta gleba-fulgora     on_the_path        items=134    ammo=124 (min 0)
+  exportadora_vulcanus         fulgora                waiting_at_station items=510    ammo=0 (min 0)
+  exportadora_gleba            ruta gleba-fulgora     on_the_path        items=1210   ammo=0 (min 0)
+  exportadora_fulgora          ruta nauvis-vulcanus   on_the_path        items=156    ammo=146 (min 0)
+  ss2                          nauvis                 paused             items=7380   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=8988   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=6119   ammo=0 (min 0)
+  rockets launched: nauvis=49 vulcanus=296 gleba=48 fulgora=58
+  pad nauvis    47552 items of 17 kinds
+  pad vulcanus  160 items of 7 kinds
+  pad gleba     829 items of 10 kinds
+  pad fulgora   102 items of 3 kinds
+  science ship arrivals: F_fulgora=5 F_nauvis=6 gleba=4 nauvis=5
+  labs working: 38 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=135 missing_science_packs=60134
+  seconds with a needed science at 0 on the Nauvis pad: 
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched 100 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   0 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=0 automation=13800 chemical=13800 electromagnetic=0 logistic=13800 metallurgic=13800 military=13800 production=0 space=13800 utility=13800
+  science used on Nauvis (per min): agricultural=0 automation=230 chemical=230 electromagnetic=0 logistic=230 metallurgic=230 military=230 production=0 space=230 utility=230
+  science made on planets (total): agricultural=17612 automation=22796 chemical=22800 electromagnetic=14008 logistic=22796 metallurgic=22800 military=22796 production=22800 utility=22800
+  science not made, output full: agricultural=17788 automation=13201 chemical=13199 electromagnetic=21992 logistic=13201 metallurgic=13199 military=13201 production=13199 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=2556 chemical=2556 electromagnetic=8000 logistic=2556 metallurgic=2556 military=2556 production=8000 space=7676 utility=2556
+  destroyed on fulgora: logistic-robot=70
+LABNET minute 70 | pad network robots 3840 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 80 -> artillery-shell-speed-1
+LABNET minute 80 | pad network robots 4064 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 90 | pad network robots 3734 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 90
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=2078   ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=20010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=8498   ammo=0 (min 0)
+  exportadora_nauvis           vulcanus               waiting_at_station items=273    ammo=140 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=155    ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=128    ammo=58 (min 0)
+  ss2                          nauvis                 paused             items=9048   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=8340   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=7477   ammo=0 (min 0)
+  rockets launched: nauvis=81 vulcanus=543 gleba=80 fulgora=78
+  pad nauvis    46793 items of 13 kinds
+  pad vulcanus  622 items of 7 kinds
+  pad gleba     311 items of 10 kinds
+  pad fulgora   219 items of 8 kinds
+  science ship arrivals: F_fulgora=5 F_nauvis=6 gleba=6 nauvis=7
+  labs working: 59 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=324 missing_science_packs=60134
+  seconds with a needed science at 0 on the Nauvis pad: 
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  67 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched  22 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched  11 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=0 automation=31927 chemical=31927 electromagnetic=0 logistic=31927 metallurgic=31927 military=31927 production=0 space=31927 utility=31927
+  science used on Nauvis (per min): agricultural=0 automation=354 chemical=354 electromagnetic=0 logistic=354 metallurgic=354 military=354 production=0 space=354 utility=354
+  science made on planets (total): agricultural=25676 automation=40796 chemical=40800 electromagnetic=14008 logistic=40796 metallurgic=40800 military=40796 production=31200 utility=40800
+  science not made, output full: agricultural=27723 automation=13201 chemical=13199 electromagnetic=39992 logistic=13201 metallurgic=13199 military=13201 production=22199 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=2412 chemical=2412 electromagnetic=8000 logistic=2412 metallurgic=2412 military=2412 production=8000 space=7676 utility=2412
+  destroyed on fulgora: logistic-robot=73
+TECH minute 100 -> asteroid-productivity
+LABNET minute 100 | pad network robots 3966 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 110 | pad network robots 3909 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 120 -> electric-weapons-damage-4
+LABNET minute 120 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+---- minute 120
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=2010   ammo=0 (min 0)
+  nave_ciencia_vulcanus        nauvis                 waiting_at_station items=21122  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=14722  ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 waiting_at_station items=12     ammo=2 (min 0)
+  exportadora_vulcanus         ruta gleba-fulgora     on_the_path        items=606    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-fulgora    on_the_path        items=504    ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=32     ammo=22 (min 0)
+  ss2                          nauvis                 paused             items=9029   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9028   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=6933   ammo=0 (min 0)
+  rockets launched: nauvis=97 vulcanus=800 gleba=122 fulgora=98
+  pad nauvis    49406 items of 12 kinds
+  pad vulcanus  35 items of 6 kinds
+  pad gleba     966 items of 10 kinds
+  pad fulgora   387 items of 3 kinds
+  science ship arrivals: F_fulgora=5 F_nauvis=6 gleba=13 nauvis=13
+  labs working: 67 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=459 missing_science_packs=64496
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=308
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  50 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched  17 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched  17 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched  17 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   0 % of the time, labs working  67 % while selected
+  science used on Nauvis (total): agricultural=20050 automation=48421 chemical=48421 electromagnetic=0 logistic=48421 metallurgic=37972 military=37972 production=10461 space=48421 utility=48421
+  science used on Nauvis (per min): agricultural=167 automation=403 chemical=403 electromagnetic=0 logistic=403 metallurgic=316 military=316 production=87 space=403 utility=403
+  science made on planets (total): agricultural=41592 automation=58796 chemical=58800 electromagnetic=14008 logistic=58796 metallurgic=58800 military=58796 production=39908 utility=58800
+  science not made, output full: agricultural=30405 automation=13201 chemical=13199 electromagnetic=57992 logistic=13201 metallurgic=13199 military=13201 production=32091 spoilage taken off the gleba loop=1600 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: automation=2996 chemical=2996 electromagnetic=8000 logistic=2996 metallurgic=8000 military=8000 production=6240 space=8000 utility=1996
+  destroyed on fulgora: logistic-robot=77
+LABNET minute 130 | pad network robots 3891 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 140 -> follower-robot-count-5
+LABNET minute 140 | pad network robots 3904 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 150 | pad network robots 3918 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 150
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=15454  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=25950  ammo=0 (min 0)
+  exportadora_nauvis           ruta gleba-fulgora     on_the_path        items=173    ammo=163 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=10     ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=1210   ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=69     ammo=59 (min 0)
+  ss2                          nauvis                 paused             items=1549   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2186   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=8366   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=8648   ammo=0 (min 0)
+  rockets launched: nauvis=129 vulcanus=1036 gleba=156 fulgora=140
+  pad nauvis    46958 items of 13 kinds
+  pad vulcanus  165 items of 7 kinds
+  pad gleba     431 items of 10 kinds
+  pad fulgora   179 items of 8 kinds
+  science ship arrivals: F_fulgora=13 F_nauvis=14 gleba=16 nauvis=17
+  labs working: 72 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=702 missing_science_packs=67003
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=308 logistic=199 automation=199 chemical=197 utility=194
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  40 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched  13 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched  13 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched  13 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched  13 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   7 % of the time, labs working  84 % while selected
+  science used on Nauvis (total): agricultural=20050 automation=70675 chemical=70675 electromagnetic=12096 logistic=70675 metallurgic=37972 military=60227 production=20632 space=70675 utility=70675
+  science used on Nauvis (per min): agricultural=133 automation=471 chemical=471 electromagnetic=80 logistic=471 metallurgic=253 military=401 production=137 space=471 utility=471
+  science made on planets (total): agricultural=51232 automation=76796 chemical=76800 electromagnetic=27258 logistic=76796 metallurgic=69196 military=76796 production=45560 utility=76800
+  science not made, output full: agricultural=38167 automation=13201 chemical=13199 electromagnetic=62742 logistic=13201 metallurgic=20203 military=13201 production=44435 spoilage taken off the gleba loop=1600 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 electromagnetic=8000 metallurgic=8000 military=7400 production=7500 space=7376
+  destroyed on fulgora: logistic-robot=97
+TECH minute 160 -> health
+LABNET minute 160 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+LABNET minute 170 | pad network robots 3973 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 180 -> laser-weapons-damage-7
+LABNET minute 180 | pad network robots 4054 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 180
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=32010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=25622  ammo=0 (min 0)
+  exportadora_nauvis           vulcanus               waiting_at_station items=277    ammo=143 (min 0)
+  exportadora_vulcanus         gleba                  waiting_at_station items=602    ammo=0 (min 0)
+  exportadora_gleba            vulcanus               waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          nauvis                 waiting_at_station items=71     ammo=61 (min 0)
+  ss2                          nauvis                 paused             items=4713   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2186   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9103   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=6545   ammo=0 (min 0)
+  rockets launched: nauvis=161 vulcanus=1278 gleba=189 fulgora=172
+  pad nauvis    51955 items of 16 kinds
+  pad vulcanus  624 items of 7 kinds
+  pad gleba     152 items of 10 kinds
+  pad fulgora   251 items of 6 kinds
+  science ship arrivals: F_fulgora=13 F_nauvis=14 gleba=22 nauvis=22
+  labs working: 71 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=917 missing_science_packs=82579
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=842 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  33 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched  11 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched  11 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched  11 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched  11 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched  11 % of the time, labs working  64 % while selected
+     health                                   researched  11 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   0 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=41818 automation=85583 chemical=85583 electromagnetic=12096 logistic=85583 metallurgic=37972 military=65502 production=25904 space=85583 utility=85583
+  science used on Nauvis (per min): agricultural=232 automation=475 chemical=475 electromagnetic=67 logistic=475 metallurgic=210 military=363 production=143 space=475 utility=475
+  science made on planets (total): agricultural=62548 automation=94796 chemical=94800 electromagnetic=28008 logistic=94796 metallurgic=69196 military=94796 production=57204 utility=94800
+  science not made, output full: agricultural=45447 automation=13201 chemical=13199 electromagnetic=79992 logistic=13201 metallurgic=38203 military=13201 production=50196 spoilage taken off the gleba loop=1600 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: automation=2820 chemical=2852 electromagnetic=8000 logistic=2868 metallurgic=8000 military=8000 production=8000 space=7672 utility=2880
+  destroyed on fulgora: logistic-robot=101
+LABNET minute 190 | pad network robots 3980 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 200 -> low-density-structure-productivity
+LABNET minute 200 | pad network robots 3985 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 210 | pad network robots 4020 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 210
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=222    ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=32734  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=25182  ammo=0 (min 0)
+  exportadora_nauvis           fulgora                waiting_at_station items=164    ammo=154 (min 0)
+  exportadora_vulcanus         nauvis                 waiting_at_station items=10     ammo=0 (min 0)
+  exportadora_gleba            ruta gleba-fulgora     on_the_path        items=1210   ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=50     ammo=0 (min 0)
+  ss2                          nauvis                 paused             items=9059   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2186   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9027   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=3473   ammo=0 (min 0)
+  rockets launched: nauvis=177 vulcanus=1487 gleba=224 fulgora=192
+  pad nauvis    61008 items of 15 kinds
+  pad vulcanus  46 items of 6 kinds
+  pad gleba     615 items of 10 kinds
+  pad fulgora   143 items of 8 kinds
+  science ship arrivals: F_fulgora=13 F_nauvis=14 gleba=25 nauvis=26
+  labs working: 75 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1106 missing_science_packs=82579
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=842 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  29 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched  10 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched  10 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched  10 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched  10 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched  10 % of the time, labs working  64 % while selected
+     health                                   researched  10 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched  10 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   5 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=41818 automation=103706 chemical=103706 electromagnetic=12096 logistic=103706 metallurgic=44008 military=77582 production=31938 space=97669 utility=97669
+  science used on Nauvis (per min): agricultural=199 automation=493 chemical=493 electromagnetic=57 logistic=493 metallurgic=209 military=369 production=152 space=465 utility=465
+  science made on planets (total): agricultural=74280 automation=112796 chemical=112800 electromagnetic=28008 logistic=112796 metallurgic=72444 military=109204 production=60440 utility=112800
+  science not made, output full: agricultural=51120 automation=13201 chemical=13199 electromagnetic=97992 logistic=13201 metallurgic=53555 military=16196 production=65558 spoilage taken off the gleba loop=1600 utility=13199
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=2728 chemical=2744 electromagnetic=8000 logistic=2740 metallurgic=6312 military=8000 production=6256 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=103
+TECH minute 220 -> mining-productivity-3
+LABNET minute 220 | pad network robots 3976 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 230 | pad network robots 4039 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 240 -> physical-projectile-damage-7
+LABNET minute 240 | pad network robots 4026 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 240
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        nauvis                 waiting_at_station items=29838  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=37466  ammo=0 (min 0)
+  exportadora_nauvis           gleba                  waiting_at_station items=119    ammo=109 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=505    ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=40     ammo=30 (min 0)
+  ss2                          nauvis                 paused             items=9059   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2186   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9027   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9022   ammo=0 (min 0)
+  rockets launched: nauvis=209 vulcanus=1724 gleba=255 fulgora=216
+  pad nauvis    57842 items of 16 kinds
+  pad vulcanus  310 items of 7 kinds
+  pad gleba     349 items of 10 kinds
+  pad fulgora   202 items of 6 kinds
+  science ship arrivals: F_fulgora=13 F_nauvis=14 gleba=27 nauvis=27
+  labs working: 78 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1322 missing_science_packs=82579
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=842 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  25 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   8 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   8 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   8 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   8 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   8 % of the time, labs working  64 % while selected
+     health                                   researched   8 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   8 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   8 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   8 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   0 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=41818 automation=121801 chemical=121801 electromagnetic=12096 logistic=121801 metallurgic=50040 military=77582 production=50034 space=97669 utility=97669
+  science used on Nauvis (per min): agricultural=174 automation=507 chemical=507 electromagnetic=50 logistic=507 metallurgic=208 military=323 production=208 space=406 utility=406
+  science made on planets (total): agricultural=78336 automation=130796 chemical=130800 electromagnetic=28008 logistic=130796 metallurgic=81196 military=109204 production=78104 utility=129196
+  science not made, output full: agricultural=65086 automation=13201 chemical=13199 electromagnetic=115992 logistic=13201 metallurgic=62204 military=34195 production=65893 spoilage taken off the gleba loop=1600 utility=14204
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=6612 automation=1648 chemical=1640 electromagnetic=8000 logistic=1636 metallurgic=8000 military=8000 production=5772 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=103
+LABNET minute 250 | pad network robots 3971 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 260 -> plastic-bar-productivity
+LABNET minute 260 | pad network robots 3952 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 270 | pad network robots 3993 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 270
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=29822  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=39870  ammo=0 (min 0)
+  exportadora_nauvis           gleba                  waiting_at_station items=181    ammo=171 (min 0)
+  exportadora_vulcanus         ruta gleba-fulgora     on_the_path        items=582    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-vulcanus   on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=196    ammo=186 (min 0)
+  ss2                          nauvis                 paused             items=9053   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2186   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=5691   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9086   ammo=0 (min 0)
+  rockets launched: nauvis=241 vulcanus=1937 gleba=298 fulgora=240
+  pad nauvis    58611 items of 16 kinds
+  pad vulcanus  337 items of 7 kinds
+  pad gleba     890 items of 10 kinds
+  pad fulgora   371 items of 3 kinds
+  science ship arrivals: F_fulgora=13 F_nauvis=14 gleba=31 nauvis=32
+  labs working: 81 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1511 missing_science_packs=82579
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=842 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  22 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   7 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   7 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   7 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   7 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   7 % of the time, labs working  64 % while selected
+     health                                   researched   7 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   7 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   7 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   7 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   7 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=51414 automation=139921 chemical=139921 electromagnetic=12096 logistic=139921 metallurgic=50040 military=89672 production=56069 space=109758 utility=109758
+  science used on Nauvis (per min): agricultural=190 automation=518 chemical=518 electromagnetic=44 logistic=518 metallurgic=185 military=332 production=207 space=406 utility=406
+  science made on planets (total): agricultural=95268 automation=148796 chemical=148800 electromagnetic=28008 logistic=148796 metallurgic=81196 military=121200 production=84216 utility=141204
+  science not made, output full: agricultural=66728 automation=13201 chemical=13199 electromagnetic=133992 logistic=13201 metallurgic=80203 military=40200 production=77401 spoilage taken off the gleba loop=3200 utility=20195
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=3212 automation=2532 chemical=2500 electromagnetic=8000 logistic=2532 metallurgic=8000 military=8000 production=7308 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=105
+TECH minute 280 -> processing-unit-productivity
+LABNET minute 280 | pad network robots 3986 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 290 | pad network robots 4066 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 300 -> railgun-damage-1
+LABNET minute 300 | pad network robots 3976 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 300
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=986    ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=38010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=31946  ammo=0 (min 0)
+  exportadora_nauvis           ruta gleba-fulgora     on_the_path        items=179    ammo=169 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=10     ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=1210   ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=214    ammo=204 (min 0)
+  ss2                          nauvis                 paused             items=9053   ammo=0 (min 0)
+  nave_ciencia_fulgora         ruta nauvis-fulgora    on_the_path        items=2010   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9022   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9086   ammo=0 (min 0)
+  rockets launched: nauvis=273 vulcanus=2139 gleba=334 fulgora=274
+  pad nauvis    60820 items of 16 kinds
+  pad vulcanus  266 items of 7 kinds
+  pad gleba     466 items of 10 kinds
+  pad fulgora   155 items of 8 kinds
+  science ship arrivals: F_fulgora=17 F_nauvis=17 gleba=37 nauvis=38
+  labs working: 83 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1700 missing_science_packs=82579
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=842 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  20 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   7 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   7 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   7 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   7 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   7 % of the time, labs working  64 % while selected
+     health                                   researched   7 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   7 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   7 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   7 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   7 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   7 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   7 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   0 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=60408 automation=158023 chemical=158023 electromagnetic=24165 logistic=158023 metallurgic=50040 military=89672 production=74170 space=109758 utility=109758
+  science used on Nauvis (per min): agricultural=201 automation=526 chemical=526 electromagnetic=80 logistic=526 metallurgic=166 military=298 production=247 space=365 utility=365
+  science made on planets (total): agricultural=111788 automation=166796 chemical=166800 electromagnetic=34958 logistic=166796 metallurgic=81196 military=121200 production=102268 utility=141204
+  science not made, output full: agricultural=67612 automation=13201 chemical=13199 electromagnetic=145042 logistic=13201 metallurgic=98203 military=58200 production=77729 spoilage taken off the gleba loop=3200 utility=38195
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=2440 chemical=2388 electromagnetic=6188 logistic=2424 metallurgic=8000 military=8000 production=6920 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=133
+LABNET minute 310 | pad network robots 3933 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 320 -> refined-flammables-7
+LABNET minute 320 | pad network robots 3901 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 330 | pad network robots 3943 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 330
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=38010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=32838  ammo=0 (min 0)
+  exportadora_nauvis           ruta gleba-fulgora     on_the_path        items=198    ammo=188 (min 0)
+  exportadora_vulcanus         ruta vulcanus-gleba    on_the_path        items=1655   ammo=0 (min 0)
+  exportadora_gleba            vulcanus               waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta vulcanus-gleba    on_the_path        items=196    ammo=186 (min 0)
+  ss2                          nauvis                 paused             items=9032   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=198    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=1357   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9054   ammo=0 (min 0)
+  rockets launched: nauvis=305 vulcanus=2383 gleba=369 fulgora=298
+  pad nauvis    55674 items of 16 kinds
+  pad vulcanus  211 items of 7 kinds
+  pad gleba     258 items of 10 kinds
+  pad fulgora   255 items of 6 kinds
+  science ship arrivals: F_fulgora=17 F_nauvis=18 gleba=46 nauvis=46
+  labs working: 84 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1889 missing_science_packs=84196
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=968 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  18 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   6 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   6 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   6 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   6 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   6 % of the time, labs working  64 % while selected
+     health                                   researched   6 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   6 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   6 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   6 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   6 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   6 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   6 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   6 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   3 % of the time, labs working  90 % while selected
+  science used on Nauvis (total): agricultural=87548 automation=175543 chemical=175543 electromagnetic=24165 logistic=175543 metallurgic=62125 military=107188 production=74170 space=127271 utility=127271
+  science used on Nauvis (per min): agricultural=265 automation=531 chemical=531 electromagnetic=73 logistic=531 metallurgic=188 military=324 production=224 space=385 utility=385
+  science made on planets (total): agricultural=129064 automation=184796 chemical=184800 electromagnetic=38020 logistic=184796 metallurgic=93212 military=135848 production=105200 utility=156024
+  science not made, output full: agricultural=68935 automation=13201 chemical=13199 electromagnetic=159980 logistic=13201 metallurgic=104187 military=62147 production=92199 spoilage taken off the gleba loop=3200 utility=41973
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=904 automation=2892 chemical=2876 electromagnetic=8000 logistic=2884 metallurgic=8000 military=7060 production=8000 space=7552 utility=7028
+  destroyed on fulgora: logistic-robot=135
+TECH minute 340 -> rocket-fuel-productivity
+LABNET minute 340 | pad network robots 3922 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 350 | pad network robots 4007 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 360 -> scrap-recycling-productivity
+LABNET minute 360 | pad network robots 4022 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 360
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=38010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=36154  ammo=0 (min 0)
+  exportadora_nauvis           fulgora                waiting_at_station items=179    ammo=169 (min 0)
+  exportadora_vulcanus         ruta nauvis-fulgora    on_the_path        items=510    ammo=0 (min 0)
+  exportadora_gleba            ruta gleba-fulgora     on_the_path        items=910    ammo=0 (min 0)
+  exportadora_fulgora          gleba                  waiting_at_station items=218    ammo=208 (min 0)
+  ss2                          nauvis                 paused             items=9033   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=198    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=6667   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9046   ammo=0 (min 0)
+  rockets launched: nauvis=337 vulcanus=2574 gleba=408 fulgora=322
+  pad nauvis    62674 items of 16 kinds
+  pad vulcanus  167 items of 7 kinds
+  pad gleba     673 items of 10 kinds
+  pad fulgora   155 items of 8 kinds
+  science ship arrivals: F_fulgora=17 F_nauvis=18 gleba=54 nauvis=55
+  labs working: 84 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=1997 missing_science_packs=92864
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=1683 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  17 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   6 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   6 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   6 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   6 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   6 % of the time, labs working  64 % while selected
+     health                                   researched   6 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   6 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   6 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   6 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   6 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   6 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   6 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   6 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   6 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   6 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   0 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=105855 automation=190433 chemical=190433 electromagnetic=24165 logistic=190433 metallurgic=62125 military=112066 production=84185 space=132152 utility=132152
+  science used on Nauvis (per min): agricultural=294 automation=528 chemical=528 electromagnetic=67 logistic=528 metallurgic=172 military=311 production=233 space=367 utility=367
+  science made on planets (total): agricultural=147064 automation=202796 chemical=202800 electromagnetic=38020 logistic=202796 metallurgic=93212 military=143216 production=113200 utility=163208
+  science not made, output full: agricultural=68935 automation=13201 chemical=13199 electromagnetic=177980 logistic=13201 metallurgic=122187 military=72184 production=102199 spoilage taken off the gleba loop=3200 utility=52192
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=1624 automation=4984 chemical=4996 electromagnetic=8000 logistic=4956 metallurgic=8000 military=8000 production=5940 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=136
+LABNET minute 370 | pad network robots 4029 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 380 -> steel-plate-productivity
+LABNET minute 380 | pad network robots 4050 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 390 | pad network robots 4064 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 390
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=1634   ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=29718  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=38702  ammo=0 (min 0)
+  exportadora_nauvis           ruta nauvis-fulgora    on_the_path        items=179    ammo=169 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=155    ammo=0 (min 0)
+  exportadora_gleba            ruta vulcanus-gleba    on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          gleba                  waiting_at_station items=208    ammo=198 (min 0)
+  ss2                          nauvis                 paused             items=9033   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=210    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9027   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9046   ammo=0 (min 0)
+  rockets launched: nauvis=369 vulcanus=2778 gleba=436 fulgora=358
+  pad nauvis    74861 items of 16 kinds
+  pad vulcanus  121 items of 7 kinds
+  pad gleba     353 items of 10 kinds
+  pad fulgora   257 items of 8 kinds
+  science ship arrivals: F_fulgora=20 F_nauvis=21 gleba=58 nauvis=59
+  labs working: 85 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2240 missing_science_packs=92864
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=1683 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  15 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   5 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   5 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   5 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   5 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   5 % of the time, labs working  64 % while selected
+     health                                   researched   5 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   5 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   5 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   5 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   5 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   5 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   5 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   5 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   5 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   5 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   5 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   3 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=105855 automation=208546 chemical=208546 electromagnetic=36234 logistic=208546 metallurgic=62125 military=112066 production=102297 space=132152 utility=132152
+  science used on Nauvis (per min): agricultural=271 automation=534 chemical=534 electromagnetic=92 logistic=534 metallurgic=159 military=287 production=262 space=338 utility=338
+  science made on planets (total): agricultural=158524 automation=220796 chemical=220800 electromagnetic=50020 logistic=220796 metallurgic=93212 military=143216 production=130428 utility=163208
+  science not made, output full: agricultural=74876 automation=13201 chemical=13199 electromagnetic=183980 logistic=13201 metallurgic=140187 military=90183 production=103568 spoilage taken off the gleba loop=3200 utility=70192
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=6864 chemical=5876 electromagnetic=8000 logistic=5868 metallurgic=8000 military=8000 production=7600 space=8000 utility=8000
+  destroyed on fulgora: logistic-robot=140
+TECH minute 400 -> stronger-explosives-7
+LABNET minute 400 | pad network robots 4029 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 410 | pad network robots 3903 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 420 -> worker-robots-speed-7
+LABNET minute 420 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+---- minute 420
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=29846  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=30262  ammo=0 (min 0)
+  exportadora_nauvis           ruta nauvis-fulgora    on_the_path        items=235    ammo=225 (min 0)
+  exportadora_vulcanus         gleba                  waiting_at_station items=602    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-fulgora    on_the_path        items=688    ammo=0 (min 0)
+  exportadora_fulgora          gleba                  waiting_at_station items=186    ammo=176 (min 0)
+  ss2                          nauvis                 paused             items=5267   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=210    ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9021   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=9022   ammo=0 (min 0)
+  rockets launched: nauvis=401 vulcanus=2997 gleba=478 fulgora=382
+  pad nauvis    69361 items of 15 kinds
+  pad vulcanus  92 items of 6 kinds
+  pad gleba     184 items of 10 kinds
+  pad fulgora   487 items of 6 kinds
+  science ship arrivals: F_fulgora=20 F_nauvis=21 gleba=64 nauvis=64
+  labs working: 85 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2375 missing_science_packs=98741
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2139 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  14 % of the time, labs working  38 % while selected
+     artillery-shell-range-1                  researched   5 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   5 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   5 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   5 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   5 % of the time, labs working  64 % while selected
+     health                                   researched   5 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   5 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   5 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   5 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   5 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   5 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   5 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   5 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   5 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   5 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   5 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   5 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   5 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   0 % of the time, labs working  67 % while selected
+  science used on Nauvis (total): agricultural=128966 automation=224478 chemical=224478 electromagnetic=36234 logistic=224478 metallurgic=62125 military=121969 production=108330 space=142051 utility=142051
+  science used on Nauvis (per min): agricultural=307 automation=534 chemical=534 electromagnetic=86 logistic=534 metallurgic=147 military=290 production=257 space=338 utility=338
+  science made on planets (total): agricultural=169804 automation=238796 chemical=238800 electromagnetic=50020 logistic=238796 metallurgic=93212 military=151200 production=139200 utility=171204
+  science not made, output full: agricultural=82194 automation=13201 chemical=13199 electromagnetic=201980 logistic=13201 metallurgic=158188 military=100199 production=112199 spoilage taken off the gleba loop=3200 utility=80195
+  science missing on Nauvis: 
+  Nauvis pad stock: automation=7424 chemical=7412 electromagnetic=8000 logistic=7432 metallurgic=8000 military=7432 production=8000 space=7984 utility=7436
+  destroyed on fulgora: logistic-robot=140
+LABNET minute 430 | pad network robots 3933 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 440 -> artillery-shell-damage-1
+LABNET minute 440 | pad network robots 4045 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 450 | pad network robots 3810 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 450
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=42110  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=34494  ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 waiting_at_station items=179    ammo=169 (min 0)
+  exportadora_vulcanus         ruta nauvis-vulcanus   on_the_path        items=10     ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta gleba-fulgora     on_the_path        items=192    ammo=182 (min 0)
+  ss2                          nauvis                 paused             items=9076   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=3222   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9070   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=2756   ammo=0 (min 0)
+  rockets launched: nauvis=443 vulcanus=3211 gleba=510 fulgora=417
+  pad nauvis    71155 items of 16 kinds
+  pad vulcanus  73 items of 6 kinds
+  pad gleba     520 items of 10 kinds
+  pad fulgora   229 items of 8 kinds
+  science ship arrivals: F_fulgora=25 F_nauvis=26 gleba=67 nauvis=68
+  labs working: 86 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2456 missing_science_packs=98741
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2139 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  16 % of the time, labs working  47 % while selected
+     artillery-shell-range-1                  researched   4 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   4 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   4 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   4 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   4 % of the time, labs working  64 % while selected
+     health                                   researched   4 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   4 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   4 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   4 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   4 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   4 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   4 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   4 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   4 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   4 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   4 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   4 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=128966 automation=242615 chemical=242615 electromagnetic=48330 logistic=242615 metallurgic=68173 military=128017 production=120417 space=160189 utility=160189
+  science used on Nauvis (per min): agricultural=286 automation=539 chemical=539 electromagnetic=107 logistic=539 metallurgic=151 military=284 production=267 space=355 utility=355
+  science made on planets (total): agricultural=181264 automation=256796 chemical=256800 electromagnetic=65028 logistic=256796 metallurgic=96252 military=156260 production=151200 utility=188152
+  science not made, output full: agricultural=88135 automation=13201 chemical=13199 electromagnetic=204972 logistic=13201 metallurgic=173746 military=113737 production=118199 spoilage taken off the gleba loop=3200 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=6480 chemical=6432 electromagnetic=8000 logistic=6452 metallurgic=6424 military=6464 production=8000 space=7684 utility=6472
+  destroyed on fulgora: logistic-robot=181
+TECH minute 460 -> artillery-shell-range-1
+LABNET minute 460 | pad network robots 4030 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 470 | pad network robots 4010 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 480 -> artillery-shell-speed-1
+LABNET minute 480 | pad network robots 3924 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 480
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=40370  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=35830  ammo=0 (min 0)
+  exportadora_nauvis           nauvis                 waiting_at_station items=1313   ammo=183 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=505    ammo=0 (min 0)
+  exportadora_gleba            ruta nauvis-vulcanus   on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          ruta gleba-fulgora     on_the_path        items=218    ammo=208 (min 0)
+  ss2                          nauvis                 paused             items=9028   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=3222   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=8246   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=1085   ammo=0 (min 0)
+  rockets launched: nauvis=481 vulcanus=3459 gleba=542 fulgora=441
+  pad nauvis    66026 items of 14 kinds
+  pad vulcanus  55 items of 6 kinds
+  pad gleba     267 items of 10 kinds
+  pad fulgora   319 items of 6 kinds
+  science ship arrivals: F_fulgora=25 F_nauvis=26 gleba=69 nauvis=69
+  labs working: 87 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2510 missing_science_packs=98741
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2139 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  17 % of the time, labs working  53 % while selected
+     artillery-shell-range-1                  researched   8 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   4 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   4 % of the time, labs working  86 % while selected
+     electric-weapons-damage-4                researched   4 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   4 % of the time, labs working  64 % while selected
+     health                                   researched   4 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   4 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   4 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   4 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   4 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   4 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   4 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   4 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   4 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   4 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   4 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   4 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=128966 automation=260751 chemical=260751 electromagnetic=48330 logistic=260751 metallurgic=86313 military=146156 production=120417 space=178328 utility=178328
+  science used on Nauvis (per min): agricultural=268 automation=543 chemical=543 electromagnetic=100 logistic=543 metallurgic=179 military=304 production=250 space=371 utility=371
+  science made on planets (total): agricultural=186096 automation=274796 chemical=274800 electromagnetic=65028 logistic=274796 metallurgic=114252 military=174156 production=151200 utility=206152
+  science not made, output full: agricultural=101902 automation=13201 chemical=13199 electromagnetic=222972 logistic=13201 metallurgic=173746 military=113843 production=136199 spoilage taken off the gleba loop=3200 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=6408 automation=5880 chemical=5884 electromagnetic=8000 logistic=5888 metallurgic=5788 military=5864 production=8000 space=7717 utility=5948
+  destroyed on fulgora: logistic-robot=182
+LABNET minute 490 | pad network robots 4026 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 500 -> asteroid-productivity
+LABNET minute 500 | pad network robots 4017 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 510 | pad network robots 3985 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 510
+  nave_ciencia_gleba_fulgora   ruta nauvis-gleba      on_the_path        items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=28574  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=39470  ammo=0 (min 0)
+  exportadora_nauvis           ruta nauvis-vulcanus   on_the_path        items=1307   ammo=177 (min 0)
+  exportadora_vulcanus         ruta gleba-fulgora     on_the_path        items=601    ammo=0 (min 0)
+  exportadora_gleba            gleba                  waiting_at_station items=810    ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=159    ammo=149 (min 0)
+  ss2                          nauvis                 paused             items=9112   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=3222   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=7440   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=1010   ammo=0 (min 0)
+  rockets launched: nauvis=513 vulcanus=3694 gleba=584 fulgora=465
+  pad nauvis    75285 items of 14 kinds
+  pad vulcanus  35 items of 6 kinds
+  pad gleba     805 items of 10 kinds
+  pad fulgora   121 items of 3 kinds
+  science ship arrivals: F_fulgora=25 F_nauvis=26 gleba=73 nauvis=74
+  labs working: 88 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2564 missing_science_packs=98755
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2139 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  16 % of the time, labs working  53 % while selected
+     artillery-shell-range-1                  researched   8 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   8 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   6 % of the time, labs working  91 % while selected
+     electric-weapons-damage-4                researched   4 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   4 % of the time, labs working  64 % while selected
+     health                                   researched   4 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   4 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   4 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   4 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   4 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   4 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   4 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   4 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   4 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   4 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   4 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   4 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=139654 automation=278883 chemical=278883 electromagnetic=48330 logistic=278883 metallurgic=98408 military=158250 production=126452 space=196450 utility=196450
+  science used on Nauvis (per min): agricultural=273 automation=546 chemical=546 electromagnetic=94 logistic=546 metallurgic=192 military=310 production=247 space=385 utility=385
+  science made on planets (total): agricultural=202236 automation=292796 chemical=292800 electromagnetic=65028 logistic=292796 metallurgic=130204 military=189208 production=155204 utility=224152
+  science not made, output full: agricultural=103761 automation=13201 chemical=13199 electromagnetic=240972 logistic=13201 metallurgic=175196 military=116191 production=150616 spoilage taken off the gleba loop=4800 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=5636 automation=7540 chemical=7520 electromagnetic=8000 logistic=7532 metallurgic=8000 military=8000 production=7516 space=7720 utility=7564
+  destroyed on fulgora: logistic-robot=182
+TECH minute 520 -> electric-weapons-damage-4
+LABNET minute 520 | pad network robots 3980 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+LABNET minute 530 | pad network robots 4023 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 540 -> follower-robot-count-5
+LABNET minute 540 | pad network robots 3970 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 540
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=2266   ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=28830  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=29830  ammo=0 (min 0)
+  exportadora_nauvis           vulcanus               waiting_at_station items=436    ammo=191 (min 0)
+  exportadora_vulcanus         vulcanus               waiting_at_station items=10     ammo=0 (min 0)
+  exportadora_gleba            vulcanus               waiting_at_station items=110    ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=246    ammo=196 (min 0)
+  ss2                          nauvis                 paused             items=9070   ammo=0 (min 0)
+  nave_ciencia_fulgora         fulgora                waiting_at_station items=10     ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=6215   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=1060   ammo=0 (min 0)
+  rockets launched: nauvis=545 vulcanus=3900 gleba=616 fulgora=501
+  pad nauvis    74158 items of 14 kinds
+  pad vulcanus  25 items of 6 kinds
+  pad gleba     401 items of 10 kinds
+  pad fulgora   325 items of 8 kinds
+  science ship arrivals: F_fulgora=30 F_nauvis=30 gleba=80 nauvis=81
+  labs working: 88 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2618 missing_science_packs=98755
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2139 logistic=842 automation=774 chemical=772 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  15 % of the time, labs working  53 % while selected
+     artillery-shell-range-1                  researched   7 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   7 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   7 % of the time, labs working  93 % while selected
+     electric-weapons-damage-4                researched   7 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   4 % of the time, labs working  64 % while selected
+     health                                   researched   4 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   4 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   4 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   4 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   4 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   4 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   4 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   4 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   4 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   4 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   4 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   4 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=148859 automation=297017 chemical=297017 electromagnetic=60426 logistic=297017 metallurgic=98408 military=170344 production=132492 space=214593 utility=214593
+  science used on Nauvis (per min): agricultural=275 automation=550 chemical=550 electromagnetic=111 logistic=550 metallurgic=182 military=315 production=245 space=397 utility=397
+  science made on planets (total): agricultural=219244 automation=310796 chemical=310800 electromagnetic=71578 logistic=310796 metallurgic=130204 military=198200 production=164200 utility=242152
+  science not made, output full: agricultural=104155 automation=13201 chemical=13199 electromagnetic=252422 logistic=13201 metallurgic=193196 military=125606 production=159200 spoilage taken off the gleba loop=4800 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=7008 chemical=6984 electromagnetic=6900 logistic=6996 metallurgic=8000 military=7000 production=8000 space=7624 utility=6996
+  destroyed on fulgora: logistic-robot=202
+LABNET minute 550 | pad network robots 3633 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+TECH minute 560 -> health
+LABNET minute 560 | pad network robots 4200 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+LABNET minute 570 | pad network robots 3992 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 570
+  nave_ciencia_gleba_fulgora   gleba                  waiting_at_station items=10     ammo=0 (min 0)
+  nave_ciencia_vulcanus        vulcanus               waiting_at_station items=38010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=23922  ammo=0 (min 0)
+  exportadora_nauvis           vulcanus               waiting_at_station items=364    ammo=185 (min 0)
+  exportadora_vulcanus         ruta vulcanus-gleba    on_the_path        items=1655   ammo=0 (min 0)
+  exportadora_gleba            ruta gleba-fulgora     on_the_path        items=1010   ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=240    ammo=170 (min 0)
+  ss2                          nauvis                 paused             items=2930   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2910   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=5034   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=4814   ammo=0 (min 0)
+  rockets launched: nauvis=577 vulcanus=4170 gleba=654 fulgora=533
+  pad nauvis    48178 items of 14 kinds
+  pad vulcanus  736 items of 7 kinds
+  pad gleba     202 items of 10 kinds
+  pad fulgora   85 items of 6 kinds
+  science ship arrivals: F_fulgora=31 F_nauvis=32 gleba=83 nauvis=83
+  labs working: 88 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2753 missing_science_packs=106520
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2236 logistic=1377 automation=1412 chemical=1354 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  14 % of the time, labs working  53 % while selected
+     artillery-shell-range-1                  researched   7 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   7 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   7 % of the time, labs working  93 % while selected
+     electric-weapons-damage-4                researched   7 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   7 % of the time, labs working  73 % while selected
+     health                                   researched   5 % of the time, labs working  82 % while selected
+     laser-weapons-damage-7                   researched   4 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   4 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   4 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   4 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   4 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   4 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   4 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   4 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   4 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   4 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   4 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   4 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   4 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=165419 automation=322224 chemical=322224 electromagnetic=60426 logistic=322224 metallurgic=98408 military=190304 production=152454 space=239799 utility=239799
+  science used on Nauvis (per min): agricultural=290 automation=565 chemical=565 electromagnetic=106 logistic=565 metallurgic=172 military=333 production=267 space=420 utility=420
+  science made on planets (total): agricultural=224376 automation=328796 chemical=328800 electromagnetic=77036 logistic=328796 metallurgic=130204 military=216392 production=180384 utility=260152
+  science not made, output full: agricultural=117620 automation=13201 chemical=13199 electromagnetic=264964 logistic=13201 metallurgic=211196 military=125606 production=161613 spoilage taken off the gleba loop=4800 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=896 automation=228 chemical=144 electromagnetic=8000 logistic=148 metallurgic=8000 military=8000 production=8000 space=7768 utility=6660
+  destroyed on fulgora: logistic-robot=204
+TECH minute 580 -> laser-weapons-damage-7
+LABNET minute 580 | pad network robots 4052 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 0 working ; 50/-50: 3 labs, 3 in the pad network, 0 working ; 0/0: 3 labs, 3 in the pad network, 0 working ; 50/0: 8 labs, 8 in the pad network, 0 working ; 100/-50: 2 labs, 2 in the pad network, 0 working ; 100/0: 4 labs, 4 in the pad network, 0 working ; 0/50: 2 labs, 2 in the pad network, 0 working ; 50/50: 4 labs, 4 in the pad network, 0 working
+LABNET minute 590 | pad network robots 4031 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+TECH minute 600 -> low-density-structure-productivity
+LABNET minute 600 | pad network robots 4033 available of 4200 | 0/-50: 1 labs, 1 in the pad network, 1 working ; 50/-50: 3 labs, 3 in the pad network, 3 working ; 0/0: 3 labs, 3 in the pad network, 3 working ; 50/0: 8 labs, 8 in the pad network, 8 working ; 100/-50: 2 labs, 2 in the pad network, 2 working ; 100/0: 4 labs, 4 in the pad network, 4 working ; 0/50: 2 labs, 2 in the pad network, 2 working ; 50/50: 4 labs, 4 in the pad network, 4 working
+---- minute 600
+  nave_ciencia_gleba_fulgora   nauvis                 waiting_at_station items=498    ammo=0 (min 0)
+  nave_ciencia_vulcanus        ruta nauvis-vulcanus   on_the_path        items=41010  ammo=0 (min 0)
+  acopio_ciencia_vulcanus      vulcanus               waiting_at_station items=29258  ammo=0 (min 0)
+  exportadora_nauvis           ruta vulcanus-gleba    on_the_path        items=358    ammo=216 (min 0)
+  exportadora_vulcanus         ruta nauvis-fulgora    on_the_path        items=510    ammo=0 (min 0)
+  exportadora_gleba            ruta vulcanus-gleba    on_the_path        items=110    ammo=0 (min 0)
+  exportadora_fulgora          fulgora                waiting_at_station items=238    ammo=168 (min 0)
+  ss2                          nauvis                 paused             items=1101   ammo=0 (min 0)
+  nave_ciencia_fulgora         nauvis                 waiting_at_station items=2910   ammo=0 (min 0)
+  ss2_2                        nauvis                 paused             items=9085   ammo=0 (min 0)
+  ss2_3                        nauvis                 paused             items=6371   ammo=0 (min 0)
+  rockets launched: nauvis=609 vulcanus=4372 gleba=684 fulgora=557
+  pad nauvis    54456 items of 13 kinds
+  pad vulcanus  537 items of 7 kinds
+  pad gleba     627 items of 10 kinds
+  pad fulgora   252 items of 8 kinds
+  science ship arrivals: F_fulgora=31 F_nauvis=32 gleba=89 nauvis=90
+  labs working: 88 % of the time overall
+  labs not working, lab-seconds by status: no_research_in_progress=2801 missing_science_packs=111407
+  seconds with a needed science at 0 on the Nauvis pad: agricultural=2691 logistic=1560 automation=1601 chemical=1536 utility=836
+  biolab speed bonus from modules and beacons 21.4 | research speed bonus 2.5 | lab productivity bonus 0
+     artillery-shell-damage-1                 researched  13 % of the time, labs working  53 % while selected
+     artillery-shell-range-1                  researched   7 % of the time, labs working 100 % while selected
+     artillery-shell-speed-1                  researched   7 % of the time, labs working 100 % while selected
+     asteroid-productivity                    researched   7 % of the time, labs working  93 % while selected
+     electric-weapons-damage-4                researched   7 % of the time, labs working 100 % while selected
+     follower-robot-count-5                   researched   7 % of the time, labs working  73 % while selected
+     health                                   researched   7 % of the time, labs working  79 % while selected
+     laser-weapons-damage-7                   researched   7 % of the time, labs working 100 % while selected
+     low-density-structure-productivity       researched   3 % of the time, labs working 100 % while selected
+     mining-productivity-3                    researched   3 % of the time, labs working 100 % while selected
+     physical-projectile-damage-7             researched   3 % of the time, labs working 100 % while selected
+     plastic-bar-productivity                 researched   3 % of the time, labs working 100 % while selected
+     processing-unit-productivity             researched   3 % of the time, labs working 100 % while selected
+     railgun-damage-1                         researched   3 % of the time, labs working 100 % while selected
+     refined-flammables-7                     researched   3 % of the time, labs working  85 % while selected
+     rocket-fuel-productivity                 researched   3 % of the time, labs working  83 % while selected
+     scrap-recycling-productivity             researched   3 % of the time, labs working 100 % while selected
+     steel-plate-productivity                 researched   3 % of the time, labs working 100 % while selected
+     stronger-explosives-7                    researched   3 % of the time, labs working  82 % while selected
+     worker-robots-speed-7                    researched   3 % of the time, labs working 100 % while selected
+  science used on Nauvis (total): agricultural=171836 automation=338550 chemical=338550 electromagnetic=60426 logistic=338550 metallurgic=98408 military=202398 production=152454 space=256123 utility=256123
+  science used on Nauvis (per min): agricultural=286 automation=564 chemical=564 electromagnetic=100 logistic=564 metallurgic=164 military=337 production=254 space=426 utility=426
+  science made on planets (total): agricultural=241936 automation=346796 chemical=346800 electromagnetic=77036 logistic=346796 metallurgic=130204 military=230692 production=184200 utility=278152
+  science not made, output full: agricultural=117620 automation=13201 chemical=13199 electromagnetic=282964 logistic=13201 metallurgic=229196 military=129306 production=175200 spoilage taken off the gleba loop=4800 utility=81843
+  science missing on Nauvis: 
+  Nauvis pad stock: agricultural=8000 automation=856 chemical=880 electromagnetic=8000 logistic=868 metallurgic=8000 military=6024 production=8000 space=7504 utility=6008
+  destroyed on fulgora: logistic-robot=205

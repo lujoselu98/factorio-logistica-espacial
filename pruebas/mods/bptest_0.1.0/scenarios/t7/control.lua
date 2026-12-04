@@ -6,6 +6,26 @@ local function P(s) out[#out + 1] = s end
 local tag = script.test_arg or "ilim"
 local RATE = tonumber(tag:match("^(%d+)"))  -- science per minute per kind; nil = unlimited
 local function is_sci(n) return n:find("science%-pack") ~= nil end
+-- tag "u1".."u3": science per minute that the user's factory can make at full speed (save josanti2027v2), per build step
+local UCAP = {
+  {electromagnetic = 82, agricultural = 410, metallurgic = 353, basic = 500},
+  {electromagnetic = 600, agricultural = 410, metallurgic = 353, basic = 500},
+  {electromagnetic = 600, agricultural = 410, metallurgic = 353, basic = 600},
+  {electromagnetic = 600, agricultural = 600, metallurgic = 353, basic = 600},
+  {electromagnetic = 600, agricultural = 600, metallurgic = 600, basic = 600},
+  {electromagnetic = 82, agricultural = 410, metallurgic = 353, basic = 600},
+  {electromagnetic = 82, agricultural = 600, metallurgic = 600, basic = 600},
+}
+local UC = UCAP[tonumber(tag:match("u(%d)")) or 0]
+local BASICS = {automation = true, logistic = true, military = true, chemical = true, production = true, utility = true}
+local function RT(it)
+  if UC then
+    local k = it:gsub("%-science%-pack", "")
+    if UC[k] then return UC[k] end
+    if BASICS[k] then return UC.basic end
+  end
+  return RATE
+end
 local function flush() helpers.write_file("t7_" .. tag .. ".txt", table.concat(out, "\n") .. "\n") end
 local SN = {}; for k, v in pairs(defines.space_platform_state) do SN[v] = k end
 
@@ -64,7 +84,7 @@ local function setup_planet(name)
   for _, x in pairs(s.find_entities({{-70, -60}, {120, ymax}})) do if x.valid and x.type ~= "character" then x.destroy() end end
   for _, x in pairs(s.find_entities_filtered{force = "enemy"}) do if x.valid then x.destroy() end end
   local tiles = {}
-  for x = -70, 120 do for y = -60, ymax do tiles[#tiles + 1] = {name = "refined-concrete", position = {x, y}} end end
+  for x = (name == "nauvis" and (tonumber(tag:match("bio(%d)")) or 0) > 3) and -130 or -70, 120 do for y = -60, ymax do tiles[#tiles + 1] = {name = "refined-concrete", position = {x, y}} end end
   s.set_tiles(tiles)
   s.create_global_electric_network()
   s.create_entity{name = "electric-energy-interface", position = {115, 100}, force = "player"}
@@ -146,15 +166,18 @@ local NLABS, ROTATE = 100, 72000
 local TECH = tag:find("tech") ~= nil
 local BIO = tag:find("bio") ~= nil
 local NBIO = tonumber(tag:match("bio(%d)")) or 1
-if BIO then local cells = {{0, 50}, {50, 50}, {0, 100}}; for i = 1, NBIO do BLOCKS.nauvis[#BLOCKS.nauvis + 1] = {"biolab", cells[i][1], cells[i][2]} end end
+if BIO then local cells = {{0, 50}, {50, 50}, {0, 100}, {-60, 50}, {-60, 100}}; for i = 1, NBIO do BLOCKS.nauvis[#BLOCKS.nauvis + 1] = {"biolab", cells[i][1], cells[i][2]} end end
 local SCI10 = {"automation", "logistic", "military", "chemical", "production", "utility", "space", "metallurgic", "agricultural", "electromagnetic"}
 local function setup_bio()
   build_techs()
   local s = st.surf.nauvis
   st.labs = s.find_entities_filtered{name = "biolab"}
   local n = 0
-  for x = -30, 80, 6 do for y = 20, 130, 6 do
-    if n < 14 * NBIO and s.can_place_entity{name = "roboport", position = {x, y}, force = "player"} then
+  -- with more than 3 blocks: a sparser grid over the whole lab area, no cap, so every block is covered
+  local x0, step, cap = -30, 6, 14 * NBIO
+  if NBIO > 3 then x0, step, cap = -95, 10, 1e9 end
+  for x = x0, 80, step do for y = 20, 130, step do
+    if n < cap and s.can_place_entity{name = "roboport", position = {x, y}, force = "player"} then
       local r = s.create_entity{name = "roboport", position = {x, y}, force = "player"}
       r.insert{name = "logistic-robot", count = 50}; r.destructible = false; n = n + 1
     end
@@ -170,9 +193,32 @@ local function run_bio(t)
   local f = game.forces.player
   local ES = defines.entity_status
   local w = 0; for _, lab in pairs(st.labs) do if lab.status == ES.working then w = w + 1 end end
+  if not st.esn then st.esn = {}; for k, v in pairs(ES) do st.esn[v] = k end end
+  st.labst = st.labst or {}; st.padempty = st.padempty or {}
+  for _, lab in pairs(st.labs) do if lab.status ~= ES.working then count(st.labst, st.esn[lab.status] or "?", 1) end end
   local idx = math.floor(math.max(0, t - 144000) / ROTATE) % #st.techs + 1
   local tc = st.techs[idx]
   if st.cur ~= idx then st.cur = idx; P(string.format("TECH minute %.0f -> %s", t / 3600, tc.name)) end
+  if t % 36000 == 0 then
+    -- which logistic network feeds each Biolab Block, and how busy the robots are
+    local s = st.surf.nauvis
+    local padnet = s.find_logistic_network_by_position(st.pads.nauvis.position, "player")
+    local rows = {}
+    for _, lab in pairs(st.labs) do
+      local net = s.find_logistic_network_by_position(lab.position, "player")
+      local band = math.floor(lab.position.y / 50) * 50 .. "/" .. math.floor(lab.position.x / 50) * 50
+      local r = rows[band] or {n = 0, same = 0, work = 0}
+      r.n = r.n + 1; if net and padnet and net.network_id == padnet.network_id then r.same = r.same + 1 end
+      if lab.status == ES.working then r.work = r.work + 1 end
+      rows[band] = r
+    end
+    local o = {}; for k, r in pairs(rows) do o[#o + 1] = string.format("%s: %d labs, %d in the pad network, %d working", k, r.n, r.same, r.work) end
+    P(string.format("LABNET minute %.0f | pad network robots %s available of %s | %s", t / 3600, padnet and padnet.available_logistic_robots or "?", padnet and padnet.all_logistic_robots or "?", table.concat(o, " ; ")))
+  end
+  if t > 144000 then
+    local pinv = st.pads.nauvis.get_inventory(defines.inventory.cargo_landing_pad_main)
+    for _, nm in pairs(tc.ing) do if not (nm:find("cryogenic") or nm:find("promethium")) and pinv.get_item_count(nm) == 0 then count(st.padempty, nm, 1) end end
+  end
   local cr0 = f.current_research
   if not cr0 or cr0.name ~= tc.name then f.research_queue = {tc.name} end
   local cr = f.current_research; local nm = cr and cr.name or "(none)"
@@ -368,13 +414,14 @@ script.on_event(defines.events.on_tick, function(e)
       end
       if TECH then setup_labs() end
       if BIO then setup_bio() end
-      local function raise(sections, where)
+      local function raise(sections, where, all)
+        local N = all or 4000
         for _, sec in pairs(sections) do
           for i, x in pairs(sec.filters) do
-            if x.value and x.value.name == "agricultural-science-pack" then
-              local old = x.min; x.min = 4000; if x.max and x.max < 4000 then x.max = nil end
+            if x.value and (x.value.name == "agricultural-science-pack" or (all and is_sci(x.value.name))) then
+              local old = x.min; x.min = N; if x.max and x.max < N then x.max = nil end
               sec.set_slot(i, x)
-              P("agricultural request " .. where .. " [" .. tostring(sec.group) .. "]: " .. tostring(old) .. " -> " .. tostring(sec.filters[i].min))
+              P(x.value.name .. " request " .. where .. " [" .. tostring(sec.group) .. "]: " .. tostring(old) .. " -> " .. tostring(sec.filters[i].min))
             end
           end
         end
@@ -406,6 +453,12 @@ script.on_event(defines.events.on_tick, function(e)
       end
       if tag:find("a4") and tag:find("split") then for _, e2 in pairs(st.pfs) do if e2.bp == "nave_ciencia_gleba_fulgora" then raise(e2.pf.hub.get_logistic_sections().sections, "on " .. e2.key) end end end
       if tag:find("a4") and not tag:find("split") then raise(st.pfs[1].pf.hub.get_logistic_sections().sections, "on the science ship") end
+      -- tag "b8": every science request on the Nauvis pad and on the Vulcanus science ship goes to 8000
+      if tag:find("b8") then
+        raise(st.pads.nauvis.get_logistic_sections().sections, "on the Nauvis pad", 8000)
+        for _, c in pairs(st.surf.nauvis.find_entities_filtered{name = "constant-combinator"}) do raise(c.get_control_behavior().sections, "on the Nauvis pad", 8000) end
+        for _, e2 in pairs(st.pfs) do if e2.bp == "nave_ciencia_vulcanus" then raise(e2.pf.hub.get_logistic_sections().sections, "on " .. e2.key, 8000) end end
+      end
       if tag:find("p4") then
         raise(st.pads.nauvis.get_logistic_sections().sections, "on the Nauvis pad")
         for _, c in pairs(st.surf.nauvis.find_entities_filtered{name = "constant-combinator"}) do raise(c.get_control_behavior().sections, "on the Nauvis pad") end
@@ -501,7 +554,7 @@ script.on_event(defines.events.on_tick, function(e)
             local have = c.chest.get_item_count(c.item)
             local want = c.target - have
             if RATE and is_sci(c.item) then
-              c.acc = (c.acc or 0) + RATE * 300 / 3600
+              c.acc = (c.acc or 0) + RT(c.item) * 300 / 3600
               local n = math.floor(c.acc); c.acc = c.acc - n
               if n > want then count(st.lost, c.item, n - want); n = want end
               want = n
@@ -530,8 +583,8 @@ script.on_event(defines.events.on_tick, function(e)
             end
             if RATE then
               for _, it in pairs(f.items) do
-                f.acc[it] = f.acc[it] + RATE * 2 / 3600
-                if f.acc[it] > RATE then count(st.lost, it, f.acc[it] - RATE); f.acc[it] = RATE end
+                f.acc[it] = f.acc[it] + RT(it) * 2 / 3600
+                if f.acc[it] > RT(it) then count(st.lost, it, f.acc[it] - RT(it)); f.acc[it] = RT(it) end
               end
             end
           end
@@ -623,6 +676,10 @@ script.on_event(defines.events.on_tick, function(e)
         if st.visits then line("science ship arrivals", st.visits) end
         if (TECH or BIO) and st.techuse then
           P(string.format("  labs working: %.0f %% of the time overall", 100 * st.labwork / st.labticks))
+          if BIO and st.labst then
+            local a = {}; for k, v in pairs(st.labst) do a[#a + 1] = k .. "=" .. v end; P("  labs not working, lab-seconds by status: " .. table.concat(a, " "))
+            local b = {}; for k, v in pairs(st.padempty) do b[#b + 1] = k:gsub("%-science%-pack", "") .. "=" .. v end; P("  seconds with a needed science at 0 on the Nauvis pad: " .. table.concat(b, " "))
+          end
           if BIO then P("  biolab speed bonus from modules and beacons " .. tostring(st.labspeed) .. " | research speed bonus " .. game.forces.player.laboratory_speed_modifier .. " | lab productivity bonus " .. game.forces.player.laboratory_productivity_bonus) end
           for k, v in pairs(st.techuse) do P(string.format("     %-40s researched %3.0f %% of the time, labs working %3.0f %% while selected", k, 100 * v.n / st.labticks, 100 * v.w / v.n)) end
         end
