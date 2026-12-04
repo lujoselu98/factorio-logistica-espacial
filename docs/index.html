@@ -273,16 +273,22 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 <section>
   <h2>Para llegar a 1000 por minuto</h2>
   <p class="lede">Cuánto hay que producir de cada cosa para que tus laboratorios gasten 1000 por minuto de cada ciencia. Con estas cifras puedes montar la fábrica con el blueprint que quieras. Supone productividad 3 normal en toda máquina que la admite, la productividad propia de cada máquina (fundición, planta EM y biocámara +50 %) y tu investigación. Cuenta la ciencia y sus cohetes, uno por cada 1000 frascos: 7 por minuto en Vulcanus y 1 en Fulgora y en Gleba. Lo que exportas va aparte.</p>
-  <div class="steps">
-    <div class="step"><img src="icons/Biolab.png" alt=""><p><b>Unos 45 biolaboratorios.</b> Tienes 27, que gastan unos 600 por minuto. Medido: unos 200 por minuto por cada 9, con productividad 3 y balizas con velocidad 3.</p></div>
-    <div class="step"><img src="icons/Electromagnetic_science_pack.png" alt=""><p><b>Fulgora es lo que más lejos está.</b> Hacen falta 26 300 de chatarra por minuto y hoy entran 5515. Lo primero que se acaba es el cable de cobre: la chatarra da un 5,7 % con tu investigación.</p></div>
-    <div class="step"><img src="icons/Space_science_pack.png" alt=""><p><b>Ciencia espacial: 1000 por minuto.</b> Son 4 plataformas Space Science v2, de 250 cada una. Hoy tienes 1.</p></div>
-  </div>
+  <span class="lbl">Lo que tu fábrica puede hacer a tope</span>
+  <div class="tw"><table class="tbl">
+    <tr><th>Ciencia</th><th class="n">A tope /min</th><th class="n">De 1000</th><th>Qué lo limita</th></tr>
+    <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Electromagnética</td><td class="n">82</td><td class="n">8 %</td><td>4 plantas EM de ciencia y 4 de supercondensador, con productividad 2 y sin balizas que les den velocidad. El electrolito da 1640 de los 15 000 que hacen falta. Tus taladros darían unas 23 500 de chatarra, pero solo 18 recicladores la procesan: unas 6900.</td></tr>
+    <tr><td><img src="icons/Automation_science_pack.png" alt="">Cada básica, solo Vulcanus</td><td class="n">195</td><td class="n">20 %</td><td>1 bloque de Nilaus por ciencia. Con las ensambladoras de Nauvis, de 500 a 630; no he comprobado que las cadenas de Nauvis den para tanto.</td></tr>
+    <tr><td><img src="icons/Space_science_pack.png" alt="">Espacial</td><td class="n">250</td><td class="n">25 %</td><td>1 plataforma Space Science v2; hacen falta 4.</td></tr>
+    <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Metalúrgica</td><td class="n">353</td><td class="n">35 %</td><td>4 fundiciones de ciencia. El carburo de wolframio da para unas 400.</td></tr>
+    <tr><td><img src="icons/Agricultural_science_pack.png" alt="">Agrícola</td><td class="n">unas 410</td><td class="n">41 %</td><td>Las biocámaras de ciencia darían 852, pero los huevos solo dan 236 por minuto (5 de las 7 biocámaras de huevos están apagadas por circuito). La fruta está al límite: 4 torres dan unas 1880 por minuto y ya usas 1579.</td></tr>
+    <tr><td><img src="icons/Biolab.png" alt="">Biolaboratorios</td><td class="n">unos 600</td><td class="n">60 %</td><td>27 de los unos 45 que hacen falta.</td></tr>
+  </table></div>
+  <p style="font-size:.88rem">«A tope» es lo que dan las máquinas que tienes con su velocidad real en tu save (módulos y balizas), sin parar nunca. Es un máximo: si a una máquina le falta un ingrediente, da menos. La agrícola es la que hoy frena tu investigación, porque en Nauvis no queda, pero la que más lejos está de 1000 es la electromagnética, y después las básicas de Vulcanus.</p>
   <p class="note">«Hoy» es lo producido en la última hora (entre paréntesis, la media de 10 horas) y sale de tu save. Es lo que se gastó, no lo que podrías hacer: muchas máquinas están paradas con la salida llena. Los fluidos no salen en las estadísticas del juego.</p>
   <div class="tw"><table class="tbl">
     <tr><th>Objeto</th><th class="n">Hace falta /min</th><th class="n">Hoy /min</th><th>Máquinas hoy</th></tr>
     <tr class="pl"><td colspan="4"><img src="icons/Vulcanus.png" alt="">Vulcanus (las 6 básicas también pueden ir en Nauvis)</td></tr>
-    <tr><td>Cada ciencia básica: roja, verde, militar, azul, morada, amarilla</td><td class="n">1000</td><td class="n">102 a 188 · Nauvis 57 a 159</td><td>1 bloque de cada una</td></tr>
+    <tr><td>Cada ciencia básica: roja, verde, militar, azul, morada, amarilla</td><td class="n">1000</td><td class="n">102 a 188 · Nauvis 57 a 159</td><td>1 bloque de cada una: 195 a tope</td></tr>
     <tr><td>Ciencia metalúrgica</td><td class="n">1000</td><td class="n">0 (25)</td><td>4 fundiciones: 2 con la salida llena y 2 sin ingrediente</td></tr>
     <tr><td>Circuito azul (250 para cohetes)</td><td class="n">726</td><td class="n">162 · Nauvis 270</td><td>8 plantas EM</td></tr>
     <tr><td>Circuito rojo</td><td class="n">3660</td><td class="n">1150 · Nauvis 1580</td><td>40 plantas EM, 25 con la salida llena</td></tr>
@@ -309,7 +315,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     <tr><td>Superconductor</td><td class="n">500</td><td class="n">189 (47)</td><td>4 plantas EM con la salida llena</td></tr>
     <tr><td>Placa de holmio</td><td class="n">625</td><td class="n">128 (81)</td><td>1 fundición</td></tr>
     <tr><td>Electrolito y solución de holmio</td><td class="n">15 000 y 26 600</td><td class="n">—</td><td>4 plantas EM y 8 plantas químicas</td></tr>
-    <tr><td>Chatarra (el cable se acaba primero)</td><td class="n">26 300</td><td class="n">5515 (4940)</td><td>191 taladros eléctricos</td></tr>
+    <tr><td>Chatarra (el cable se acaba primero)</td><td class="n">26 300</td><td class="n">5515 (4940)</td><td>187 taladros, que darían unas 23 500; solo 18 recicladores la procesan</td></tr>
     <tr><td>De esa chatarra: baterías, cable, mineral de holmio</td><td class="n">1920, 1500, 409</td><td class="n">419, 895, 107</td><td></td></tr>
     <tr><td>Aceite pesado</td><td class="n">7500</td><td class="n">—</td><td></td></tr>
     <tr><td>Plástico importado, para el superconductor</td><td class="n">unas 49</td><td class="n">—</td><td>el resto, 76, sale de reciclar estructura de baja densidad</td></tr>
