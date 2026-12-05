@@ -54,19 +54,19 @@ section{display:flex;flex-direction:column;gap:16px}
 .slot img{width:32px;height:32px}
 .slot b{position:absolute;right:2px;bottom:0;font-family:var(--mono);font-size:.66rem;font-weight:500;color:var(--slot-fg);text-shadow:0 0 3px #000,0 0 3px #000;line-height:1.3}
 .slot.x{border:2px solid var(--bad)}
-.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
 .find{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;gap:12px;align-items:flex-start;min-width:0}
 .find>div{min-width:0;display:flex;flex-direction:column;gap:4px}
 .find p{font-size:.88rem}
 .find .fix{color:var(--muted)}
 .find h3{font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.oks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 20px;font-size:.88rem}
+.oks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:8px 20px;font-size:.88rem}
 .oks span::before{content:"✓ ";color:var(--ok);font-weight:600}
 .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center}
 .ring{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px}
 .ring svg{display:block;width:100%;height:auto}
 .fixed{display:flex;flex-direction:column;gap:12px}
-.bps{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.bps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px}
 .bp{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
 .bp small{color:var(--muted);font-size:.84rem}
 .bp div{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -125,21 +125,22 @@ section{display:flex;flex-direction:column;gap:16px}
 .gui .slot img{width:30px;height:30px}
 .gui .slots{gap:2px}
 @media (max-width:720px){.game{grid-template-columns:1fr}}
-.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.tbl{width:100%;border-collapse:collapse;font-size:.88rem;min-width:560px}
+.tw{overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.tbl{width:100%;border-collapse:collapse;font-size:.88rem}
 .tbl th,.tbl td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .tbl th{font-family:var(--display);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .tbl tr:last-child td{border-bottom:0}
-.tbl td.n,.tbl th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl td.n,.tbl th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tbl td{overflow-wrap:break-word}
 .tbl td img{width:22px;height:22px;vertical-align:middle;margin-right:6px}
 .tbl tr.pl td{background:var(--bg);font-family:var(--display);font-weight:600}
-.hulls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.hulls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
 .stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
 .stat{display:flex;align-items:center;gap:6px;min-width:0}
 .stat img{width:28px;height:28px;flex:none}
 .stat b{font-family:var(--mono);font-size:.95rem;font-variant-numeric:tabular-nums}
 .stat small{display:block;color:var(--muted);font-size:.68rem;line-height:1.1}
-.planets{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.planets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
 .planet{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--pc);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .planet>header{display:flex;align-items:center;gap:10px}
 .planet>header img{width:44px;height:44px}
@@ -156,10 +157,40 @@ section{display:flex;flex-direction:column;gap:16px}
 .cap{display:flex;flex-wrap:wrap;gap:14px 20px}
 .cap .grp{display:flex;align-items:center;gap:8px}
 .cap .n{font-family:var(--mono);font-weight:500;font-size:.95rem}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
 .step{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;gap:10px;align-items:flex-start;min-width:0}
 .step img{width:32px;height:32px;flex:none}
 .step p{font-size:.88rem}
+@media (max-width:640px){
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl tr.hd{display:none}
+  .tbl tr{padding:6px 0;border-bottom:1px solid var(--line)}
+  .tbl tr:last-child{border-bottom:0}
+  .tbl td{border:0;padding:2px 14px}
+  .tbl td:first-child{font-weight:600}
+  .tbl td.n{text-align:left}
+  .tbl td:empty{display:none}
+  .tbl td[data-l]::before{content:attr(data-l);display:block;font-family:var(--display);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+}
+.prog{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.prow{display:grid;grid-template-columns:2.4em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:.88rem}
+.prow>b{font-family:var(--mono);text-align:right}
+.pbar{height:8px;background:var(--bg);border-radius:4px;overflow:hidden;margin-top:3px}
+.pbar i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.pn{display:inline-grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--accent);color:var(--surface);font-family:var(--mono);font-weight:700;font-size:.82rem;flex:none}
+.pn.hoy{background:var(--line);color:var(--fg);font-size:.62rem}
+.psteps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.pstep{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.pstep>header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pstep h3{flex:1 1 200px;min-width:0}
+.pres{font-family:var(--mono);font-size:.82rem;color:var(--muted);white-space:nowrap}
+.pp{display:flex;gap:10px;align-items:flex-start;min-width:0}
+.pp>img{width:28px;height:28px;flex:none}
+.pp>div{min-width:0}
+.pp ul{margin:2px 0 0;padding-left:1.1em;font-size:.88rem}
+.pp li{margin:2px 0}
+.pwhy{font-size:.86rem;color:var(--muted)}
+.pstep .tw{background:var(--bg)}
 .note{background:var(--warn-bg);border-left:3px solid var(--warn);padding:10px 14px;border-radius:0 6px 6px 0;font-size:.88rem;max-width:none}
 ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px;max-width:72ch;font-size:.9rem}
 footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:4px}
@@ -167,6 +198,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 </style>
 </head>
 <body>
+
 <div class="wrap">
 
 <header style="display:flex;flex-direction:column;gap:8px">
@@ -174,7 +206,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
   <p class="lede">Nauvis, Vulcanus, Fulgora y Gleba, sin mods. Blueprints de Nilaus para 2.1, cruzados con las recetas oficiales del juego (2.1.25).</p>
   <div style="display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.84rem;color:var(--muted)">
     <span><span class="tag t-src">Nilaus</span> está en el blueprint</span>
-    <span><span class="tag t-mine">Propuesta</span> deducción mía, sin probar en el juego</span>
+    <span><span class="tag t-mine">Propuesta</span> cambio mío sobre Nilaus</span>
   </div>
 </header>
 
@@ -266,42 +298,128 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 
 <section>
   <h2>Pasos para llegar a 1000, en orden</h2>
-  <p class="lede">Cada paso está medido en una prueba de 10 horas en el juego, con la rotación de 20 investigaciones infinitas sin Aquilo. En cada prueba, cada planeta da como máximo lo que tu fábrica puede hacer a tope en ese paso. Las naves de ciencia van separadas desde el paso 1. Los pasos 1 a 5 son con tus 27 biolaboratorios.</p>
-  <div class="tw"><table class="tbl">
-    <tr><th>Paso</th><th>Qué hacer</th><th class="n">Biolaboratorios trabajando</th><th class="n">Ciencia roja gastada /min</th></tr>
-    <tr><td>Hoy</td><td>Tu save, última hora</td><td class="n">unos 40 %</td><td class="n">239</td></tr>
-    <tr><td>1</td><td>Arreglos, sin construir fábricas</td><td class="n">57 %</td><td class="n">352</td></tr>
-    <tr><td>2</td><td>1 plataforma Space Science v2 más (2 en total)</td><td class="n">73 %</td><td class="n">477</td></tr>
-    <tr><td>3</td><td>Electromagnética y básicas a 600 por minuto</td><td class="n">81 %</td><td class="n">520</td></tr>
-    <tr><td>4</td><td>Agrícola a 600</td><td class="n">85 %</td><td class="n">545</td></tr>
-    <tr><td>5</td><td>Metalúrgica a 600 y 3.ª plataforma</td><td class="n">88 %</td><td class="n">568</td></tr>
-    <tr><td>6</td><td>2 Biolab Blocks más, todo a 1000 y 4 plataformas</td><td class="n">86 %</td><td class="n">918</td></tr>
-    <tr><td>7</td><td>Pedidos de ciencia a 8000 en Nauvis y en la nave de Vulcanus</td><td class="n">89 %</td><td class="n">945</td></tr>
-  </table></div>
-  <ol>
-    <li><b>Arreglos.</b>
-      <ul>
-        <li>Pon en marcha la exportadora de Gleba con su horario: lleva el bioflujo de tu nido. No cambia la investigación, pero sin bioflujo el nido vuelve a ser salvaje.</li>
-        <li>Separa la nave compartida. La que tienes se queda para Gleba: en su hub, borra el pedido de electromagnética y la interrupción de Fulgora. Para Fulgora, construye una nave nueva con el blueprint «Nave de ciencia de Fulgora» de «Las naves y su lógica». Fulgora guarda 19 200 de electromagnética que hoy no llegan.</li>
-        <li>Metalúrgica: haz que llegue a sus 4 silos. De sus 4 fundiciones, 2 tienen la salida llena y a 2 les falta un ingrediente; el carburo de wolframio está parado con la salida llena.</li>
-        <li>Fulgora: solo 18 recicladores procesan chatarra; haz que la chatarra llegue a todos.</li>
-        <li>Gleba: 5 de las 7 biocámaras de huevos están apagadas por circuito; revisa la condición.</li>
-      </ul></li>
-    <li><b>Segunda plataforma de ciencia espacial.</b> Es el salto más grande, 16 puntos, y el material ya está en Nauvis.</li>
-    <li><b>Electromagnética y básicas a 600.</b> Cada una sola sube 2 puntos (75 %); las dos juntas, 8.
-      <ul>
-        <li>Electromagnética, de 82 a 600 por minuto. Por minuto hacen falta unos 300 supercondensadores (hoy 82 a tope), 300 acumuladores (137), 9000 de electrolito (1640), 16 000 de solución de holmio (6500) y unas 15 800 de chatarra procesada (6900, con 18 recicladores). Los superconductores (328) y la placa de holmio (438) ya llegan.</li>
-        <li>Básicas: que lleguen 600 de cada una. Vulcanus da 195; lo más simple es 1 bloque más de cada una en Vulcanus (390) y que Nauvis ponga el resto.</li>
-      </ul></li>
-    <li><b>Agrícola a 600.</b> Más huevos (de 236 a unos 320 por minuto) y 1 bloque de granja más, porque la fruta está al límite. Las pruebas llevan los 4 silos de ciencia agrícola del diseño (Rocket Silo for Agri Science).</li>
-    <li><b>Metalúrgica a 600 y 3.ª plataforma.</b> Un bloque Orange Science más (224) y más carburo de wolframio (de 626 a unos 950). Si en este paso no subes la electromagnética, te quedas en el 83 %. Subir la reserva de Nauvis a 8000 aquí no mejora: 88 % igual.</li>
-    <li><b>De 600 a 1000.</b> Un Biolab Block cada vez (9 biolaboratorios). Por cada bloque, unas 200 más de cada ciencia. Hace falta una sola plataforma más, la cuarta: 4 plataformas dan 1000 por minuto. Al final: 45 biolaboratorios, 4 plataformas y las cantidades de la sección siguiente.</li>
-    <li><b>Más reserva.</b> Sube a 8000 los pedidos de ciencia del grupo «Science v3» de la plataforma de aterrizaje de Nauvis y del hub de la nave de ciencia de Vulcanus. Los blueprints de esta página llevan 4000; cámbialo en el juego. A 1000 por minuto, 4000 se vacían a ratos.</li>
+  <p class="lede">Haz los pasos en este orden. Cada paso dice qué cambiar en cada planeta y cuánto. El número es la ciencia roja que gastan tus laboratorios por minuto después del paso, medida en una prueba de 10 horas en el juego. La meta es 1000.</p>
+  <div class="prog">
+    <div class="prow"><span class="pn hoy">hoy</span><div><span>Tu partida</span><div class="pbar"><i style="width:23.9%"></i></div></div><b>239</b></div>
+    <div class="prow"><span class="pn">1</span><div><span>Arreglos, sin construir fábricas</span><div class="pbar"><i style="width:35.2%"></i></div></div><b>352</b></div>
+    <div class="prow"><span class="pn">2</span><div><span>Segunda plataforma de ciencia espacial</span><div class="pbar"><i style="width:47.7%"></i></div></div><b>477</b></div>
+    <div class="prow"><span class="pn">3</span><div><span>Electromagnética y básicas a 600</span><div class="pbar"><i style="width:52%"></i></div></div><b>520</b></div>
+    <div class="prow"><span class="pn">4</span><div><span>Agrícola a 600</span><div class="pbar"><i style="width:54.5%"></i></div></div><b>545</b></div>
+    <div class="prow"><span class="pn">5</span><div><span>Metalúrgica a 600 y tercera plataforma</span><div class="pbar"><i style="width:56.8%"></i></div></div><b>568</b></div>
+    <div class="prow"><span class="pn">6</span><div><span>2 Biolab Blocks más, todo a 1000 y cuarta plataforma</span><div class="pbar"><i style="width:91.8%"></i></div></div><b>918</b></div>
+    <div class="prow"><span class="pn">7</span><div><span>Pedidos de ciencia a 8000</span><div class="pbar"><i style="width:94.5%"></i></div></div><b>945</b></div>
+  </div>
+
+  <ol class="psteps">
+    <li class="pstep">
+      <header><span class="pn">1</span><h3>Arreglos, sin construir fábricas</h3><span class="pres">239 → 352 /min</span></header>
+      <div class="pp"><img src="icons/Thruster.png" alt=""><div><b>Naves</b><ul>
+        <li>Separa la nave de Gleba y Fulgora. La que tienes se queda para Gleba: en su hub, borra el pedido de electromagnética y la interrupción de Fulgora. Para Fulgora, construye una nave con el blueprint «Nave de ciencia de Fulgora» (sección «Las naves y su lógica»). Fulgora tiene 19 200 de electromagnética esperando.</li>
+        <li>Pon en marcha la exportadora de Gleba: está en pausa en Nauvis, sin horario ni pedidos. Dale el horario y los pedidos de su tarjeta. Lleva el bioflujo de tu nido; sin él, el nido vuelve a ser salvaje.</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus</b><ul>
+        <li>Haz que la ciencia metalúrgica llegue a sus 4 silos, que hoy están vacíos. De sus 4 fundiciones, 2 tienen la salida llena y a las otras 2 les falta un ingrediente. El carburo de wolframio también está parado con la salida llena.</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Fulgora.png" alt=""><div><b>Fulgora</b><ul>
+        <li>Haz que la chatarra llegue a todos los recicladores. Hoy solo la procesan 18, unas 6900 por minuto; tus taladros darían unas 23 500.</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Gleba.png" alt=""><div><b>Gleba</b><ul>
+        <li>Enciende las biocámaras de huevos: 5 de las 7 están apagadas por circuito. Con las 7 salen unos 236 huevos por minuto, que dan para unas 410 de agrícola.</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">2</span><h3>Segunda plataforma de ciencia espacial</h3><span class="pres">352 → 477 /min</span></header>
+      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
+        <li>Construye otra Space Science v2 (libro Spaceships de Nilaus, en «Libros»). Pasas de 250 a 500 de ciencia espacial por minuto. El material ya está en Nauvis.</li>
+      </ul></div></div>
+      <p class="pwhy">Es el paso que más sube la investigación.</p>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">3</span><h3>Electromagnética y básicas a 600 por minuto</h3><span class="pres">477 → 520 /min</span></header>
+      <p class="pwhy">Haz las dos en el mismo paso. Si subes solo una, la investigación casi no sube: 478 con solo la electromagnética, 491 con solo las básicas.</p>
+      <div class="pp"><img src="icons/Fulgora.png" alt=""><div><b>Fulgora: electromagnética de 82 a 600</b><ul>
+        <li>Lo que hace falta por minuto, y cuántas máquinas como las tuyas lo dan:</li>
+      </ul></div></div>
+      <div class="tw"><table class="tbl">
+        <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
+        <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Ciencia electromagnética</td><td class="n">600</td><td class="n">82</td><td>30 plantas EM (tienes 4)</td></tr>
+        <tr><td>Supercondensador</td><td class="n">300</td><td class="n">82</td><td>15 plantas EM (4)</td></tr>
+        <tr><td>Acumulador</td><td class="n">300</td><td class="n">137</td><td>9 plantas EM (4)</td></tr>
+        <tr><td>Electrolito</td><td class="n">9000</td><td class="n">1640</td><td>22 plantas EM (4)</td></tr>
+        <tr><td>Solución de holmio</td><td class="n">16 000</td><td class="n">6500</td><td>20 plantas químicas (8)</td></tr>
+        <tr><td><img src="icons/Recycler.png" alt="">Chatarra reciclada</td><td class="n">15 800</td><td class="n">6900</td><td>41 recicladores (18)</td></tr>
+      </table></div>
+      <p class="pwhy">Los superconductores (328 a tope) y la placa de holmio (438) ya llegan. Las máquinas son con los mismos módulos que tienes y sin balizas; con balizas hacen falta menos.</p>
+      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus: básicas de 195 a 390</b><ul>
+        <li>Construye 1 bloque más de cada una de las 6 ciencias básicas.</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis: unas 210 de cada básica</b><ul>
+        <li>Con lo de Vulcanus llegan 600 de cada una. Tus ensambladoras de Nauvis pueden dar de 300 a 440 de cada una; no he comprobado que sus cadenas den para tanto.</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">4</span><h3>Agrícola a 600 por minuto</h3><span class="pres">520 → 545 /min</span></header>
+      <div class="pp"><img src="icons/Gleba.png" alt=""><div><b>Gleba: agrícola de 410 a 600</b><ul>
+        <li>Faltan huevos y fruta:</li>
+      </ul></div></div>
+      <div class="tw"><table class="tbl">
+        <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
+        <tr><td>Huevo de pentápodo</td><td class="n">unos 345</td><td class="n">236</td><td>11 biocámaras de huevos (tienes 7)</td></tr>
+        <tr><td>Fruta: yumako y jellynut</td><td class="n">unas 2000</td><td class="n">1880</td><td>5 torres agrícolas (4)</td></tr>
+      </table></div>
+      <p class="pwhy">Las biocámaras de ciencia (852 a tope) y el bioflujo (1515) ya dan para 600.</p>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">5</span><h3>Metalúrgica a 600 y tercera plataforma</h3><span class="pres">545 → 568 /min</span></header>
+      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus: metalúrgica de 353 a 600</b><ul>
+        <li>3 fundiciones de ciencia más, como las tuyas, o un bloque Orange Science de Nilaus (224 por minuto). Y más carburo y carbono:</li>
+      </ul></div></div>
+      <div class="tw"><table class="tbl">
+        <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
+        <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Ciencia metalúrgica</td><td class="n">600</td><td class="n">353</td><td>7 fundiciones (tienes 4)</td></tr>
+        <tr><td>Carburo de wolframio</td><td class="n">unos 950</td><td class="n">626</td><td>6 ensambladoras (4)</td></tr>
+        <tr><td>Carbono</td><td class="n">unos 680</td><td class="n">464</td><td>6 plantas químicas (4)</td></tr>
+      </table></div>
+      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
+        <li>Tercera Space Science v2: 750 de ciencia espacial por minuto.</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">6</span><h3>2 Biolab Blocks más, todo a 1000 y cuarta plataforma</h3><span class="pres">568 → 918 /min</span></header>
+      <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis</b><ul>
+        <li>Construye 2 Biolab Blocks más, de 9 biolaboratorios cada uno: de 27 a 45. Ve de uno en uno: antes de cada bloque, sube cada ciencia unas 200 por minuto.</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Lab.png" alt=""><div><b>Todas las ciencias a 1000</b><ul>
+        <li>Lo que hace falta de cada producto está en la sección siguiente, «Cuánto producir para 1000 por minuto».</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
+        <li>Cuarta Space Science v2: 1000 de ciencia espacial por minuto.</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">7</span><h3>Pedidos de ciencia a 8000</h3><span class="pres">918 → 945 /min</span></header>
+      <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis</b><ul>
+        <li>En la plataforma de aterrizaje, sube a 8000 los pedidos de ciencia del grupo «Science v3».</li>
+      </ul></div></div>
+      <div class="pp"><img src="icons/Thruster.png" alt=""><div><b>Nave de ciencia de Vulcanus</b><ul>
+        <li>En su hub, sube los pedidos de ciencia a 8000.</li>
+      </ul></div></div>
+      <p class="pwhy">Los blueprints de esta página llevan 4000; cámbialo en el juego. A 1000 por minuto, 4000 se acaban a ratos.</p>
+    </li>
   </ol>
+
   <ul>
-    <li>Por qué no se llega al 100 %: la investigación de robots seguidores tarda 30 s por unidad y gasta el doble, y las que usan agrícola esperan cuando varias seguidas vacían la reserva de Nauvis.</li>
+    <li>Por qué no se llega a 1000: la investigación de robots seguidores tarda 30 s por unidad y gasta el doble, y las que usan agrícola esperan cuando varias seguidas vacían la reserva de Nauvis.</li>
     <li>Si investigas sobre todo una cosa, sube antes su ciencia. Por ejemplo, la productividad de combustible de cohete usa agrícola.</li>
-    <li>En las pruebas, las fábricas son cofres que rellena un script hasta tu capacidad a tope, y los silos, las naves y los bloques son los del diseño. Para las básicas supone 195 de Vulcanus más unas 300 de Nauvis, sin comprobar las cadenas de Nauvis.</li>
+    <li>«Máquinas como las tuyas»: lo que dan hoy tus máquinas a tope, dividido entre las que tienes. Con más módulos o con balizas hacen falta menos.</li>
+    <li>Cómo se midió cada paso: una prueba de 10 horas en el juego con la rotación de las 20 investigaciones infinitas sin Aquilo. Las fábricas son cofres que rellena un script hasta lo que tu fábrica puede hacer a tope en ese paso. Los silos, las naves y los Biolab Blocks son los del diseño; en Gleba eso incluye el bloque de 4 silos de ciencia agrícola por cinta, que tú no tienes. Para las básicas supone 195 de Vulcanus y unas 300 de Nauvis hasta el paso 2.</li>
+    <li>Biolaboratorios trabajando en cada paso: 57, 73, 81, 85, 88, 86 y 89 % del tiempo.</li>
   </ul>
 </section>
 
@@ -778,6 +896,15 @@ document.addEventListener('click', async e => {
     }
     msg.textContent = 'Copiado';
   } catch (_) { msg.textContent = dl ? 'No se pudo copiar: usa Descargar' : 'No se pudo copiar'; }
+});
+document.querySelectorAll('table.tbl').forEach(t => {
+  const h = [...t.rows[0].cells].map(c => c.textContent.trim());
+  [...t.rows].forEach(r => {
+    if (r.querySelector('th')) { r.classList.add('hd'); return; }
+    let c = 0;
+    [...r.cells].forEach(td => { if (td.colSpan === 1 && c > 0 && h[c]) td.dataset.l = h[c]; c += td.colSpan; });
+  });
+  t.querySelectorAll('td.n').forEach(td => { td.innerHTML = td.innerHTML.replace(/(\d) (?=\d{3}(?!\d))/g, '$1&nbsp;'); });
 });
 </script>
 </body>
