@@ -1,0 +1,14 @@
+== nave_ciencia_gleba
+import=0
+blueprint entities=447 built=469 | ghosts left 0  | tile ghosts left 0
+thrusters=7 cargo-bays=17 foundation tiles=1752 weight=390400
+hub slots=399
+  sec 3 group=[[item=lab] Gleba v3] active=false n=1
+      {import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", min = 4000, value = {comparator = "=", name = "agricultural-science-pack", quality = "normal", type = "item"}}
+  sec 4 group=[] active=false n=1
+      {import_from = "[LuaSpaceLocationPrototype: gleba (planet)]", max = 0, min = 0, value = {comparator = "=", name = "spoilage", quality = "normal", type = "item"}}
+  sec 5 group=[[item=firearm-magazine] Resupply v2] active=false n=1
+      {import_from = "[LuaSpaceLocationPrototype: nauvis (planet)]", min = 500, request_from = "platforms", value = {comparator = "=", name = "firearm-magazine", quality = "normal", type = "item"}}
+records=1 interrupts=1
+  INT {conditions = {{compare_type = "and", planet = {name = "gleba"}, type = "any_planet_import_zero"}, {compare_type = "and", condition = {comparator = "=", constant = 3, first_signal = {name = "nauvis", type = "space-location"}}, type = "circuit"}}, inside_interrupt = false, name = "[planet=gleba] [item=lab] Science", targets = {{allows_unloading = false, created_by_interrupt = false, station = "gleba", temporary = false, wait_conditions = {{compare_type = "and", condition = {comparator = ">", constant = 0, first_signal = {name = "signal-green", type = "virtual"}}, type = "circuit"}, {compare_type = "and", type = "all_requests_satisfied"}, {compare_type = "or", condition = {comparator = ">", constant = 0, first_signal = {name = "signal-green", type = "virtual"}}, type = "circuit"}, {compare_type = "and", ticks = 3600, type = "time"}}}}}
+hub flags: {request_missing = true}
