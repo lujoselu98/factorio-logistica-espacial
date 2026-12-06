@@ -184,6 +184,10 @@ section{display:flex;flex-direction:column;gap:16px}
 .pstep>header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .pstep h3{flex:1 1 200px;min-width:0}
 .pres{font-family:var(--mono);font-size:.82rem;color:var(--muted);white-space:nowrap}
+.pstep.done{border-style:dashed}
+.pstep.done .pn{background:var(--ok)}
+.prow small{color:var(--muted);font-family:var(--mono);font-size:.78rem;margin-left:4px}
+.tbl code,.pp code{font-size:.78rem;overflow-wrap:anywhere}
 .pp{display:flex;gap:10px;align-items:flex-start;min-width:0}
 .pp>img{width:28px;height:28px;flex:none}
 .pp>div{min-width:0}
@@ -203,7 +207,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 
 <header style="display:flex;flex-direction:column;gap:8px">
   <h1>Logística espacial en Factorio 2.1</h1>
-  <p class="lede">Nauvis, Vulcanus, Fulgora y Gleba, sin mods. Blueprints de Nilaus para 2.1, cruzados con las recetas oficiales del juego (2.1.25).</p>
+  <p class="lede">Nauvis, Vulcanus, Fulgora y Gleba, sin mods. Blueprints de Nilaus para 2.1, cruzados con las recetas oficiales del juego (2.1.25 y 2.1.26) y con tu save del 6 de diciembre.</p>
   <div style="display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.84rem;color:var(--muted)">
     <span><span class="tag t-src">Nilaus</span> está en el blueprint</span>
     <span><span class="tag t-mine">Propuesta</span> cambio mío sobre Nilaus</span>
@@ -260,123 +264,121 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 
 <section>
   <h2>Tu partida hoy</h2>
-  <p class="lede">Leído de tu save «josanti2027v2»: 64 horas de juego, Factorio 2.1.25. Ritmos por minuto de la última hora y, entre paréntesis, la media de las últimas 10 horas.</p>
+  <p class="lede">Leído de tu save del 6 de diciembre: 69 horas de juego, Factorio 2.1.26. Ritmos por minuto de la última hora y, entre paréntesis, la media de las últimas 10 horas.</p>
+  <span class="lbl">Hecho desde el save del 3 de diciembre</span>
+  <ul>
+    <li>Una nave de ciencia para Gleba y otra para Fulgora, y una nave aparte que trae el bioflujo de tu nido. La exportadora de Gleba ya tiene horario.</li>
+    <li>Segunda plataforma Space Science v2: 500 de ciencia espacial por minuto.</li>
+    <li>Fulgora: 12 plantas EM de ciencia (antes 4), con balizas, y 25 recicladores de chatarra (antes 18).</li>
+    <li>La metalúrgica vuelve a salir de Vulcanus, y Gleba hace 420 de agrícola por minuto (antes 133).</li>
+    <li>Resultado: en la última hora tus laboratorios gastaron 473 de ciencia roja por minuto (antes 239).</li>
+  </ul>
   <span class="lbl">Ciencia: se hace, se gasta y queda</span>
   <div class="tw"><table class="tbl">
     <tr><th>Ciencia</th><th>Se hace</th><th class="n">Se gasta en Nauvis</th><th class="n">Queda en Nauvis</th></tr>
-    <tr><td><img src="icons/Automation_science_pack.png" alt="">Roja</td><td>Vulcanus 188 (36) + Nauvis 127 (122)</td><td class="n">239 (133)</td><td class="n">8000</td></tr>
-    <tr><td><img src="icons/Logistic_science_pack.png" alt="">Verde</td><td>Vulcanus 188 (44) + Nauvis 107 (118)</td><td class="n">239 (133)</td><td class="n">8000</td></tr>
-    <tr><td><img src="icons/Military_science_pack.png" alt="">Militar</td><td>Vulcanus 126 (24) + Nauvis 57 (17)</td><td class="n">104 (21)</td><td class="n">8000</td></tr>
-    <tr><td><img src="icons/Chemical_science_pack.png" alt="">Azul</td><td>Vulcanus 188 (39) + Nauvis 117 (129)</td><td class="n">239 (133)</td><td class="n">8124</td></tr>
-    <tr><td><img src="icons/Production_science_pack.png" alt="">Morada</td><td>Vulcanus 102 (34) + Nauvis 120 (104)</td><td class="n">136 (109)</td><td class="n">13 985</td></tr>
-    <tr><td><img src="icons/Utility_science_pack.png" alt="">Amarilla</td><td>Vulcanus 110 (33) + Nauvis 159 (49)</td><td class="n">175 (48)</td><td class="n">16 326</td></tr>
-    <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Metalúrgica</td><td>Vulcanus 0 (25)</td><td class="n">56 (34)</td><td class="n">8000</td></tr>
-    <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Electromagnética</td><td>Fulgora 21 (39); guarda 19 200</td><td class="n">50 (56)</td><td class="n">2426</td></tr>
-    <tr><td><img src="icons/Agricultural_science_pack.png" alt="">Agrícola</td><td>Gleba 133 (133); guarda 906</td><td class="n">210 (69)</td><td class="n">0</td></tr>
-    <tr><td><img src="icons/Space_science_pack.png" alt="">Espacial</td><td>Plataforma 123 (70)</td><td class="n">175 (49)</td><td class="n">8000</td></tr>
-    <tr><td><img src="icons/Cryogenic_science_pack.png" alt="">Criogénica</td><td>Aquilo 37 (11); guarda 1624</td><td class="n">50 (7)</td><td class="n">0</td></tr>
+    <tr><td><img src="icons/Automation_science_pack.png" alt="">Roja</td><td>Vulcanus 195 (82) + Nauvis 224 (105)</td><td class="n">473 (162)</td><td class="n">7605</td></tr>
+    <tr><td><img src="icons/Logistic_science_pack.png" alt="">Verde</td><td>Vulcanus 195 (86) + Nauvis 159 (92)</td><td class="n">473 (162)</td><td class="n">7605</td></tr>
+    <tr><td><img src="icons/Military_science_pack.png" alt="">Militar</td><td>Vulcanus 115 (56) + Nauvis 129 (30)</td><td class="n">248 (49)</td><td class="n">8000</td></tr>
+    <tr><td><img src="icons/Chemical_science_pack.png" alt="">Azul</td><td>Vulcanus 184 (75) + Nauvis 150 (100)</td><td class="n">473 (162)</td><td class="n">7600</td></tr>
+    <tr><td><img src="icons/Production_science_pack.png" alt="">Morada</td><td>Vulcanus 122 (48) + Nauvis 150 (88)</td><td class="n">158 (106)</td><td class="n">11 497</td></tr>
+    <tr><td><img src="icons/Utility_science_pack.png" alt="">Amarilla</td><td>Vulcanus 84 (43) + Nauvis 291 (75)</td><td class="n">401 (95)</td><td class="n">10 142</td></tr>
+    <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Metalúrgica</td><td>Vulcanus 99 (55)</td><td class="n">40 (34)</td><td class="n">8000</td></tr>
+    <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Electromagnética</td><td>Fulgora 82 (109); guarda 40 496</td><td class="n">131 (60)</td><td class="n">6222</td></tr>
+    <tr><td><img src="icons/Agricultural_science_pack.png" alt="">Agrícola</td><td>Gleba 420 (167); guarda 492</td><td class="n">446 (109)</td><td class="n">4668</td></tr>
+    <tr><td><img src="icons/Space_science_pack.png" alt="">Espacial</td><td>2 plataformas 392 (110)</td><td class="n">401 (95)</td><td class="n">8000</td></tr>
+    <tr><td><img src="icons/Cryogenic_science_pack.png" alt="">Criogénica</td><td>Aquilo 0 (24)</td><td class="n">54 (16)</td><td class="n">992</td></tr>
   </table></div>
-  <span class="lbl">Lo que frena hoy</span>
-  <div class="steps">
-    <div class="step"><img src="icons/Electromagnetic_science_pack.png" alt=""><p><b>La nave compartida casi no va a Fulgora.</b> Fulgora guarda 19 200 de electromagnética y sus 4 plantas están paradas con la salida llena; en Nauvis quedan 2426 y se gastan 50 por minuto. En Nauvis la agrícola se gasta entera, así que la nave sale siempre sin agrícola y gana la interrupción de Gleba, que va primero.</p></div>
-    <div class="step"><img src="icons/Agricultural_science_pack.png" alt=""><p><b>La agrícola no cubre el gasto.</b> En la última hora se gastaron 210 por minuto y se hicieron 133; en Nauvis no queda ninguna. 4 de las 6 biocámaras de ciencia de Gleba tienen la salida llena. Gleba tiene 4 silos por robots y no tiene el bloque de 4 silos de ciencia agrícola por cinta.</p></div>
-    <div class="step"><img src="icons/Metallurgic_science_pack.png" alt=""><p><b>La metalúrgica no llega a sus silos.</b> Los 4 silos de metalúrgica de Vulcanus están vacíos y el acopio no tiene ninguna. De las 4 fundiciones, 2 tienen la salida llena y a 2 les falta un ingrediente. Nauvis aún guarda 8000.</p></div>
-    <div class="step"><img src="icons/Biter_egg.png" alt=""><p><b>Tu nido puede quedarse sin bioflujo.</b> Gasta 1 por minuto y en la red de robots de Nauvis no queda. La exportadora de Gleba, que lleva el bioflujo, está en pausa en Nauvis, sin horario ni pedidos. Sin bioflujo, el nido vuelve a ser salvaje.</p></div>
-  </div>
+  <p style="font-size:.88rem">En la última hora se gastó más de lo que se hizo en todas menos la morada y la metalúrgica: las reservas de Nauvis bajan. Con 27 biolaboratorios, una investigación de 60 s gasta unas 600 de cada una de sus ciencias.</p>
+
+  <span class="lbl">Lo que tu partida puede dar <span class="tag t-src">simulado con tu save</span></span>
+  <p style="font-size:.9rem">Simulé tu save quitando de Nauvis, cada segundo, toda la ciencia que llegaba, para que cada cadena trabajara a tope. Estas cifras son lo que se hizo de cada ciencia entre el minuto 40 y el 91, cuando ya se habían acabado las reservas de naves, acopio y planetas. La última columna dice qué faltaba en las máquinas paradas; el sitio es para pegarlo en el chat del juego y ver dónde está.</p>
+  <div class="tw"><table class="tbl">
+    <tr><th>Ciencia</th><th class="n">A tope /min</th><th>Qué la frena</th><th>Dónde</th></tr>
+    <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Metalúrgica</td><td class="n">132</td><td>3 de las 4 fundiciones de ciencia se quedan sin cobre fundido. Al carburo de wolframio le falta carbono.</td><td><code>[gps=-269,-169,vulcanus]</code> <code>[gps=29,-31,vulcanus]</code> <code>[gps=20,-63,vulcanus]</code></td></tr>
+    <tr><td><img src="icons/Chemical_science_pack.png" alt="">Azul</td><td class="n">233</td><td>Faltan motores. En Vulcanus, 7 a 9 de las 12 ensambladoras de azul están sin motores, y 8 de las 13 de motores sin tuberías. En Nauvis, 16 a 18 de las 24 de azul están sin motores.</td><td><code>[gps=-271,-88,vulcanus]</code> <code>[gps=-271,-109,vulcanus]</code> <code>[gps=256,37,nauvis]</code></td></tr>
+    <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Electromagnética</td><td class="n">240</td><td>Faltan baterías, que salen de la chatarra. 4 de los 25 recicladores se quedan sin chatarra; en la última hora del save entraron unas 6600 por minuto. Un 4 % del tiempo faltó además electricidad.</td><td><code>[gps=231,364,fulgora]</code></td></tr>
+    <tr><td><img src="icons/Production_science_pack.png" alt="">Morada</td><td class="n">327</td><td>En Nauvis, 7 de las 21 ensambladoras están sin módulos de productividad.</td><td><code>[gps=210,133,nauvis]</code></td></tr>
+    <tr><td><img src="icons/Logistic_science_pack.png" alt="">Verde</td><td class="n">363</td><td>En Nauvis, 4 de las 12 están sin insertadores.</td><td><code>[gps=164,62,nauvis]</code></td></tr>
+    <tr><td><img src="icons/Military_science_pack.png" alt="">Militar</td><td class="n">425</td><td>A ratos faltan munición perforante y granadas en Nauvis, y muros en Vulcanus.</td><td><code>[gps=149,50,nauvis]</code></td></tr>
+    <tr><td><img src="icons/Automation_science_pack.png" alt="">Roja</td><td class="n">430</td><td>En Nauvis, 2 de las 10 están sin engranajes. Vulcanus da sus 195.</td><td><code>[gps=157,59,nauvis]</code></td></tr>
+    <tr><td><img src="icons/Agricultural_science_pack.png" alt="">Agrícola</td><td class="n">437</td><td>Faltan huevos: 2 o 3 de las 6 biocámaras de ciencia están sin huevos, y las de huevos ya trabajan sin parar.</td><td><code>[gps=159,48,gleba]</code></td></tr>
+    <tr><td><img src="icons/Utility_science_pack.png" alt="">Amarilla</td><td class="n">486</td><td>Vulcanus da sus 195 y Nauvis 291.</td><td></td></tr>
+    <tr><td><img src="icons/Space_science_pack.png" alt="">Espacial</td><td class="n">500</td><td>Las 2 plataformas a tope.</td><td></td></tr>
+  </table></div>
+
+  <span class="lbl">Cómo investiga hoy <span class="tag t-src">simulado con tu save</span></span>
+  <ul>
+    <li>Tu save, 2 horas con la rotación de las 20 investigaciones infinitas sin Aquilo: los biolaboratorios trabajaron el 68 % del tiempo, el 78 % en la primera hora y el 58 % en la segunda, cuando se acabaron las reservas. La azul se quedó a 0 en 14 de las 20 investigaciones, y la verde en 2.</li>
+    <li>Prueba de 10 horas en el juego con lo que da hoy tu partida a tope (la tabla de arriba): los biolaboratorios trabajan el 36 % del tiempo y gastan 226 de roja por minuto. La azul es la que más falta.</li>
+  </ul>
   <p style="font-size:.9rem"><b>Qué cambiar y en qué orden:</b> en la sección siguiente, «Pasos para llegar a 1000, en orden».</p>
   <span class="lbl">Diferencias con el diseño</span>
   <ul>
-    <li>Las exportadoras de Nauvis, Vulcanus y Fulgora son Medium Freighter; el diseño usa Light Freighter para Nauvis y Fulgora. La de Vulcanus espera 180 s en cada entrega, no 30 s.</li>
+    <li>Las exportadoras de Nauvis y Fulgora son Medium Freighter; el diseño usa Light Freighter.</li>
     <li>La nave de ciencia de Vulcanus espera 180 s en Vulcanus, no 60 s. El acopio espera «pasajero presente» en vez de la señal negra: las dos condiciones nunca se cumplen.</li>
-    <li>Tienes una sola nave de ciencia para Gleba y Fulgora; el diseño lleva una para cada planeta. Pide 4000 de agrícola y 4000 de electromagnética en un grupo sin nombre.</li>
-    <li>Nauvis también hace las seis ciencias básicas, con los bloques de Nauvis Start.</li>
+    <li>Dos naves que no están en el diseño: la del bioflujo (pide 1000 a Gleba) y «Logistica adhoc», que lleva huevos de biter de Nauvis a Gleba.</li>
+    <li>Nauvis también hace las seis ciencias básicas, con los bloques de Nauvis Start: entre 150 y 291 de cada una a tope.</li>
     <li>Gleba tiene 4 silos; el diseño lleva 8. Vulcanus tiene los 45 del diseño: 17 por robots y 28 de ciencia.</li>
     <li>Aquilo y la ciencia criogénica quedan fuera del diseño. Tu nave «aquilo» trae la criogénica.</li>
-    <li>Investigación: velocidad de investigación +250 %, como en las pruebas. Productividad de recetas: estructura de baja densidad y acero +60 %, circuito azul y combustible de cohete +40 %, plástico +30 %, reciclaje de chatarra +90 % y minería +110 %. No tienes productividad de investigación ni de piezas de cohete.</li>
+    <li>Investigación: velocidad de investigación +250 %, como en las pruebas. Productividad de recetas: estructura de baja densidad y acero +60 %; plástico, circuito azul, combustible de cohete y trituración de asteroides +50 %; piezas de cohete +10 %; reciclaje de chatarra +90 %; minería +110 %. No tienes productividad de investigación ni de laboratorio.</li>
   </ul>
 </section>
 
 <section>
   <h2>Pasos para llegar a 1000, en orden</h2>
-  <p class="lede">Haz los pasos en este orden. Cada paso dice qué cambiar en cada planeta y cuánto. El número es la ciencia roja que gastan tus laboratorios por minuto después del paso, medida en una prueba de 10 horas en el juego. La meta es 1000.</p>
+  <p class="lede">Haz los pasos en este orden. Cada paso dice qué cambiar en cada planeta y cuánto. El número es la ciencia roja que gastan tus laboratorios por minuto después del paso, y el porcentaje, el tiempo que trabajan: los dos medidos en una prueba de 10 horas en el juego, con lo que da tu partida del 6 de diciembre y la rotación de las 20 investigaciones infinitas sin Aquilo. La meta es 1000.</p>
   <div class="prog">
-    <div class="prow"><span class="pn hoy">hoy</span><div><span>Tu partida</span><div class="pbar"><i style="width:23.9%"></i></div></div><b>239</b></div>
-    <div class="prow"><span class="pn">1</span><div><span>Arreglos, sin construir fábricas</span><div class="pbar"><i style="width:35.2%"></i></div></div><b>352</b></div>
-    <div class="prow"><span class="pn">2</span><div><span>Segunda plataforma de ciencia espacial</span><div class="pbar"><i style="width:47.7%"></i></div></div><b>477</b></div>
-    <div class="prow"><span class="pn">3</span><div><span>Electromagnética y básicas a 600</span><div class="pbar"><i style="width:52%"></i></div></div><b>520</b></div>
-    <div class="prow"><span class="pn">4</span><div><span>Agrícola a 600</span><div class="pbar"><i style="width:54.5%"></i></div></div><b>545</b></div>
-    <div class="prow"><span class="pn">5</span><div><span>Metalúrgica a 600 y tercera plataforma</span><div class="pbar"><i style="width:56.8%"></i></div></div><b>568</b></div>
-    <div class="prow"><span class="pn">6</span><div><span>2 Biolab Blocks más, todo a 1000 y cuarta plataforma</span><div class="pbar"><i style="width:91.8%"></i></div></div><b>918</b></div>
-    <div class="prow"><span class="pn">7</span><div><span>Pedidos de ciencia a 8000</span><div class="pbar"><i style="width:94.5%"></i></div></div><b>945</b></div>
+    <div class="prow"><span class="pn hoy">hoy</span><div><span>Hoy, sin reservas <small>36 %</small></span><div class="pbar"><i style="width:22.6%"></i></div></div><b>226</b></div>
+    <div class="prow"><span class="pn">1</span><div><span>Ciencia azul a 600 <small>54 %</small></span><div class="pbar"><i style="width:34.9%"></i></div></div><b>349</b></div>
+    <div class="prow"><span class="pn">2</span><div><span>Las otras cinco básicas a 600 <small>75 %</small></span><div class="pbar"><i style="width:49.3%"></i></div></div><b>493</b></div>
+    <div class="prow"><span class="pn">3</span><div><span>Metalúrgica a 600 <small>83 %</small></span><div class="pbar"><i style="width:52.8%"></i></div></div><b>528</b></div>
+    <div class="prow"><span class="pn">4</span><div><span>Agrícola a 600 <small>87 %</small></span><div class="pbar"><i style="width:54.7%"></i></div></div><b>547</b></div>
+    <div class="prow"><span class="pn">5</span><div><span>Tercera plataforma de ciencia espacial <small>87 %</small></span><div class="pbar"><i style="width:56.2%"></i></div></div><b>562</b></div>
+    <div class="prow"><span class="pn">6</span><div><span>2 Biolab Blocks más, todo a 1000 y cuarta plataforma <small>88 %</small></span><div class="pbar"><i style="width:93.0%"></i></div></div><b>930</b></div>
+    <div class="prow"><span class="pn">7</span><div><span>Pedidos de ciencia a 8000 <small>89 %</small></span><div class="pbar"><i style="width:94.4%"></i></div></div><b>944</b></div>
   </div>
 
   <ol class="psteps">
+    <li class="pstep done">
+      <header><span class="pn">✓</span><h3>Hecho desde el 3 de diciembre</h3><span class="pres">239 → 473 /min en tu partida</span></header>
+      <p class="pwhy">Naves de ciencia separadas, exportadora de Gleba en marcha, segunda plataforma de ciencia espacial, Fulgora con 12 plantas EM de ciencia y la metalúrgica saliendo otra vez. Los 473 son de la última hora de tu save, gastando reservas; sin reservas, tu partida da para 226 (36 %).</p>
+    </li>
+
     <li class="pstep">
-      <header><span class="pn">1</span><h3>Arreglos, sin construir fábricas</h3><span class="pres">239 → 352 /min</span></header>
-      <div class="pp"><img src="icons/Thruster.png" alt=""><div><b>Naves</b><ul>
-        <li>Separa la nave de Gleba y Fulgora. La que tienes se queda para Gleba: en su hub, borra el pedido de electromagnética y la interrupción de Fulgora. Para Fulgora, construye una nave con el blueprint «Nave de ciencia de Fulgora» (sección «Las naves y su lógica»). Fulgora tiene 19 200 de electromagnética esperando.</li>
-        <li>Pon en marcha la exportadora de Gleba: está en pausa en Nauvis, sin horario ni pedidos. Dale el horario y los pedidos de su tarjeta. Lleva el bioflujo de tu nido; sin él, el nido vuelve a ser salvaje.</li>
+      <header><span class="pn">1</span><h3>Ciencia azul a 600 por minuto</h3><span class="pres">226 → 349 /min · 36 → 54 %</span></header>
+      <p class="pwhy">Hoy llegan 233 por minuto y la usan las 20 investigaciones: es lo que más para tus laboratorios. Falta un solo ingrediente, los motores.</p>
+      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus: de 83 a 195</b><ul>
+        <li>Lleva tuberías a las ensambladoras de motores: 8 de las 13 se quedan sin tuberías <code>[gps=-271,-109,vulcanus]</code>. Tus 3 fundiciones de tuberías dan 1080 por minuto, de sobra.</li>
+        <li>Con motores, tus 12 ensambladoras de azul dan sus 195 <code>[gps=-271,-88,vulcanus]</code>.</li>
       </ul></div></div>
+      <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis: de 150 a unas 405</b><ul>
+        <li>Tus 24 ensambladoras de azul darían 437, pero 16 a 18 están sin motores <code>[gps=256,37,nauvis]</code>.</li>
+        <li>Hacen falta unos 180 motores más por minuto: unas 25 ensambladoras de motores como las tuyas de Nauvis, que van sin módulos, o 9 como las de Vulcanus.</li>
+        <li>Otra forma: 1 bloque más de azul en Vulcanus (+195) en lugar de los motores de Nauvis; así llegan unas 540.</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">2</span><h3>Las otras cinco básicas a 600</h3><span class="pres">349 → 493 /min · 54 → 75 %</span></header>
+      <p class="pwhy">Con la azul arreglada, la siguiente que se acaba es la verde, y después las demás. Primero arregla lo que les falta en Nauvis; después construye 1 bloque más de cada una en Vulcanus (+195 cada uno).</p>
+      <div class="tw"><table class="tbl">
+        <tr><th>Ciencia</th><th class="n">Hoy a tope</th><th>Qué falta en Nauvis</th><th class="n">Arreglado</th><th class="n">Con 1 bloque más</th></tr>
+        <tr><td><img src="icons/Logistic_science_pack.png" alt="">Verde</td><td class="n">363</td><td>Insertadores: 4 de las 12 están sin ellos <code>[gps=164,62,nauvis]</code></td><td class="n">497</td><td class="n">692</td></tr>
+        <tr><td><img src="icons/Automation_science_pack.png" alt="">Roja</td><td class="n">430</td><td>Engranajes: 2 de las 10 <code>[gps=157,59,nauvis]</code></td><td class="n">497</td><td class="n">692</td></tr>
+        <tr><td><img src="icons/Military_science_pack.png" alt="">Militar</td><td class="n">425</td><td>Munición perforante y granadas <code>[gps=149,50,nauvis]</code>; en Vulcanus, muros</td><td class="n">497</td><td class="n">692</td></tr>
+        <tr><td><img src="icons/Production_science_pack.png" alt="">Morada</td><td class="n">327</td><td>Módulos de productividad: 7 de las 21 <code>[gps=210,133,nauvis]</code></td><td class="n">505</td><td class="n">700</td></tr>
+        <tr><td><img src="icons/Utility_science_pack.png" alt="">Amarilla</td><td class="n">486</td><td>Nada: Nauvis da 291 de sus 310</td><td class="n">505</td><td class="n">700</td></tr>
+      </table></div>
+      <p class="pwhy">«Arreglado» es lo que dan tus ensambladoras de Nauvis a tope más los 195 de Vulcanus. El bloque de Vulcanus es el de Nilaus de cada ciencia, como los que ya tienes.</p>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">3</span><h3>Metalúrgica a 600</h3><span class="pres">493 → 528 /min · 75 → 83 %</span></header>
+      <p class="pwhy">Hoy salen 132 por minuto. La usan 5 de las 20 investigaciones, y cuando le toca a la artillería los laboratorios se paran.</p>
       <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus</b><ul>
-        <li>Haz que la ciencia metalúrgica llegue a sus 4 silos, que hoy están vacíos. De sus 4 fundiciones, 2 tienen la salida llena y a las otras 2 les falta un ingrediente. El carburo de wolframio también está parado con la salida llena.</li>
-      </ul></div></div>
-      <div class="pp"><img src="icons/Fulgora.png" alt=""><div><b>Fulgora</b><ul>
-        <li>Haz que la chatarra llegue a todos los recicladores. Hoy solo la procesan 18, unas 6900 por minuto; tus taladros darían unas 23 500.</li>
-      </ul></div></div>
-      <div class="pp"><img src="icons/Gleba.png" alt=""><div><b>Gleba</b><ul>
-        <li>Enciende las biocámaras de huevos: 5 de las 7 están apagadas por circuito. Con las 7 salen unos 236 huevos por minuto, que dan para unas 410 de agrícola.</li>
-      </ul></div></div>
-    </li>
-
-    <li class="pstep">
-      <header><span class="pn">2</span><h3>Segunda plataforma de ciencia espacial</h3><span class="pres">352 → 477 /min</span></header>
-      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
-        <li>Construye otra Space Science v2 (libro Spaceships de Nilaus, en «Libros»). Pasas de 250 a 500 de ciencia espacial por minuto. El material ya está en Nauvis.</li>
-      </ul></div></div>
-      <p class="pwhy">Es el paso que más sube la investigación.</p>
-    </li>
-
-    <li class="pstep">
-      <header><span class="pn">3</span><h3>Electromagnética y básicas a 600 por minuto</h3><span class="pres">477 → 520 /min</span></header>
-      <p class="pwhy">Haz las dos en el mismo paso. Si subes solo una, la investigación casi no sube: 478 con solo la electromagnética, 491 con solo las básicas.</p>
-      <div class="pp"><img src="icons/Fulgora.png" alt=""><div><b>Fulgora: electromagnética de 82 a 600</b><ul>
-        <li>Lo que hace falta por minuto, y cuántas máquinas como las tuyas lo dan:</li>
-      </ul></div></div>
-      <div class="tw"><table class="tbl">
-        <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
-        <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Ciencia electromagnética</td><td class="n">600</td><td class="n">82</td><td>30 plantas EM (tienes 4)</td></tr>
-        <tr><td>Supercondensador</td><td class="n">300</td><td class="n">82</td><td>15 plantas EM (4)</td></tr>
-        <tr><td>Acumulador</td><td class="n">300</td><td class="n">137</td><td>9 plantas EM (4)</td></tr>
-        <tr><td>Electrolito</td><td class="n">9000</td><td class="n">1640</td><td>22 plantas EM (4)</td></tr>
-        <tr><td>Solución de holmio</td><td class="n">16 000</td><td class="n">6500</td><td>20 plantas químicas (8)</td></tr>
-        <tr><td><img src="icons/Recycler.png" alt="">Chatarra reciclada</td><td class="n">15 800</td><td class="n">6900</td><td>41 recicladores (18)</td></tr>
-      </table></div>
-      <p class="pwhy">Los superconductores (328 a tope) y la placa de holmio (438) ya llegan. Las máquinas son con los mismos módulos que tienes y sin balizas; con balizas hacen falta menos.</p>
-      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus: básicas de 195 a 390</b><ul>
-        <li>Construye 1 bloque más de cada una de las 6 ciencias básicas.</li>
-      </ul></div></div>
-      <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis: unas 210 de cada básica</b><ul>
-        <li>Con lo de Vulcanus llegan 600 de cada una. Tus ensambladoras de Nauvis pueden dar de 300 a 440 de cada una; no he comprobado que sus cadenas den para tanto.</li>
-      </ul></div></div>
-    </li>
-
-    <li class="pstep">
-      <header><span class="pn">4</span><h3>Agrícola a 600 por minuto</h3><span class="pres">520 → 545 /min</span></header>
-      <div class="pp"><img src="icons/Gleba.png" alt=""><div><b>Gleba: agrícola de 410 a 600</b><ul>
-        <li>Faltan huevos y fruta:</li>
-      </ul></div></div>
-      <div class="tw"><table class="tbl">
-        <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
-        <tr><td>Huevo de pentápodo</td><td class="n">unos 345</td><td class="n">236</td><td>11 biocámaras de huevos (tienes 7)</td></tr>
-        <tr><td>Fruta: yumako y jellynut</td><td class="n">unas 2000</td><td class="n">1880</td><td>5 torres agrícolas (4)</td></tr>
-      </table></div>
-      <p class="pwhy">Las biocámaras de ciencia (852 a tope) y el bioflujo (1515) ya dan para 600.</p>
-    </li>
-
-    <li class="pstep">
-      <header><span class="pn">5</span><h3>Metalúrgica a 600 y tercera plataforma</h3><span class="pres">545 → 568 /min</span></header>
-      <div class="pp"><img src="icons/Vulcanus.png" alt=""><div><b>Vulcanus: metalúrgica de 353 a 600</b><ul>
-        <li>3 fundiciones de ciencia más, como las tuyas, o un bloque Orange Science de Nilaus (224 por minuto). Y más carburo y carbono:</li>
+        <li>Lleva cobre fundido a las fundiciones de ciencia: 3 de las 4 se quedan sin él <code>[gps=-269,-169,vulcanus]</code> <code>[gps=29,-31,vulcanus]</code>. Tus 22 fundiciones de cobre fundido están casi todas con la salida llena: el cobre se hace, pero no llega.</li>
+        <li>Lleva carbono a las ensambladoras de carburo de wolframio <code>[gps=20,-63,vulcanus]</code>.</li>
+        <li>Con eso, tus 4 fundiciones de ciencia dan 353. Para 600: 3 fundiciones de ciencia más como las tuyas, o 1 bloque Orange Science de Nilaus (+224).</li>
       </ul></div></div>
       <div class="tw"><table class="tbl">
         <tr><th>Producto</th><th class="n">Hace falta /min</th><th class="n">Hoy a tope</th><th>Máquinas como las tuyas</th></tr>
@@ -384,18 +386,33 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
         <tr><td>Carburo de wolframio</td><td class="n">unos 950</td><td class="n">626</td><td>6 ensambladoras (4)</td></tr>
         <tr><td>Carbono</td><td class="n">unos 680</td><td class="n">464</td><td>6 plantas químicas (4)</td></tr>
       </table></div>
-      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
-        <li>Tercera Space Science v2: 750 de ciencia espacial por minuto.</li>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">4</span><h3>Agrícola a 600</h3><span class="pres">528 → 547 /min · 83 → 87 %</span></header>
+      <p class="pwhy">Hoy salen 437 por minuto. Faltan huevos: 2 o 3 de las 6 biocámaras de ciencia se quedan sin ellos <code>[gps=159,48,gleba]</code>.</p>
+      <div class="pp"><img src="icons/Gleba.png" alt=""><div><b>Gleba: más huevos</b><ul>
+        <li>Tus 7 biocámaras de huevos dan unos 238 netos por minuto, y para 600 de agrícola hacen falta unos 330: 3 biocámaras de huevos más (10), con los nutrientes que gastan.</li>
+        <li>Las 6 biocámaras de ciencia (862 a tope), el bioflujo (1515) y la fruta de tus 7 torres ya dan para 600.</li>
       </ul></div></div>
     </li>
 
     <li class="pstep">
-      <header><span class="pn">6</span><h3>2 Biolab Blocks más, todo a 1000 y cuarta plataforma</h3><span class="pres">568 → 918 /min</span></header>
+      <header><span class="pn">5</span><h3>Tercera plataforma de ciencia espacial</h3><span class="pres">547 → 562 /min · 87 → 87 %</span></header>
+      <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
+        <li>Construye otra Space Science v2 (libro Spaceships de Nilaus, en «Libros»): 750 de ciencia espacial por minuto.</li>
+        <li>Antes de las básicas y la metalúrgica no sirve: con todo a 600 menos ellas, la tercera plataforma dejó los laboratorios igual (75 %).</li>
+      </ul></div></div>
+    </li>
+
+    <li class="pstep">
+      <header><span class="pn">6</span><h3>2 Biolab Blocks más, todo a 1000 y cuarta plataforma</h3><span class="pres">562 → 930 /min · 87 → 88 %</span></header>
       <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis</b><ul>
         <li>Construye 2 Biolab Blocks más, de 9 biolaboratorios cada uno: de 27 a 45. Ve de uno en uno: antes de cada bloque, sube cada ciencia unas 200 por minuto.</li>
       </ul></div></div>
       <div class="pp"><img src="icons/Lab.png" alt=""><div><b>Todas las ciencias a 1000</b><ul>
         <li>Lo que hace falta de cada producto está en la sección siguiente, «Cuánto producir para 1000 por minuto».</li>
+        <li>Fulgora: con la electromagnética a 240, como hoy, los 5 bloques se quedan en el 83 %; a 1000, en el 88 %. Para 1000 hacen falta unas 26 300 de chatarra reciclada por minuto, para las baterías y el cable: unos 67 recicladores como los tuyos (tienes 25) y unos 22 taladros más (tus 187 darían unas 23 500). El electrolito se queda justo: 14 500 de los 15 000. Tus 12 plantas EM de ciencia ya dan 1127.</li>
       </ul></div></div>
       <div class="pp"><img src="icons/Space_science_pack.png" alt=""><div><b>Órbita de Nauvis</b><ul>
         <li>Cuarta Space Science v2: 1000 de ciencia espacial por minuto.</li>
@@ -403,7 +420,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     </li>
 
     <li class="pstep">
-      <header><span class="pn">7</span><h3>Pedidos de ciencia a 8000</h3><span class="pres">918 → 945 /min</span></header>
+      <header><span class="pn">7</span><h3>Pedidos de ciencia a 8000</h3><span class="pres">930 → 944 /min · 88 → 89 %</span></header>
       <div class="pp"><img src="icons/Nauvis.png" alt=""><div><b>Nauvis</b><ul>
         <li>En la plataforma de aterrizaje, sube a 8000 los pedidos de ciencia del grupo «Science v3».</li>
       </ul></div></div>
@@ -417,81 +434,70 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
   <ul>
     <li>Por qué no se llega a 1000: la investigación de robots seguidores tarda 30 s por unidad y gasta el doble, y las que usan agrícola esperan cuando varias seguidas vacían la reserva de Nauvis.</li>
     <li>Si investigas sobre todo una cosa, sube antes su ciencia. Por ejemplo, la productividad de combustible de cohete usa agrícola.</li>
-    <li>«Máquinas como las tuyas»: lo que dan hoy tus máquinas a tope, dividido entre las que tienes. Con más módulos o con balizas hacen falta menos.</li>
-    <li>Cómo se midió cada paso: una prueba de 10 horas en el juego con la rotación de las 20 investigaciones infinitas sin Aquilo. Las fábricas son cofres que rellena un script hasta lo que tu fábrica puede hacer a tope en ese paso. Los silos, las naves y los Biolab Blocks son los del diseño; en Gleba eso incluye el bloque de 4 silos de ciencia agrícola por cinta, que tú no tienes. Para las básicas supone 195 de Vulcanus y unas 300 de Nauvis hasta el paso 2.</li>
-    <li>Biolaboratorios trabajando en cada paso: 57, 73, 81, 85, 88, 86 y 89 % del tiempo.</li>
+    <li>«Hoy a tope» sale de simular tu save quitando de Nauvis toda la ciencia que llega (sección «Tu partida hoy»). «Máquinas como las tuyas»: lo que dan hoy tus máquinas a tope, dividido entre las que tienes. Con más módulos o con balizas hacen falta menos.</li>
+    <li>Cómo se midió cada paso: una prueba de 10 horas en el juego (2.1.26) con 27 biolaboratorios como los tuyos, salvo donde dice otra cosa. Cada planeta da como máximo lo que da tu partida en ese paso. Las fábricas son cofres que rellena un script; los silos, las naves y los Biolab Blocks son los del diseño, y en Gleba eso incluye el bloque de 4 silos de ciencia agrícola por cinta, que tú no tienes. Las pruebas no tienen productividad de piezas de cohete; tú tienes +10 %, así que tus silos van un poco mejor.</li>
+    <li>Por qué este orden: después de las básicas probé cada arreglo por separado. La metalúrgica subió de 75 a 83 %, la agrícola a 77 %, y la electromagnética y la tercera plataforma se quedaron en 75 %. Con 27 biolaboratorios, Fulgora ya da bastante electromagnética: 240 por minuto, y solo la usan 4 de las 20 investigaciones. Subirla a 600 da 1 punto más al final (88 % en vez de 87 %).</li>
   </ul>
 </section>
 
 <section>
   <h2>Cuánto producir para 1000 por minuto</h2>
-  <p class="lede">Cuánto hay que producir de cada cosa para que tus laboratorios gasten 1000 por minuto de cada ciencia. Con estas cifras puedes montar la fábrica con el blueprint que quieras. Supone productividad 3 normal en toda máquina que la admite, la productividad propia de cada máquina (fundición, planta EM y biocámara +50 %) y tu investigación. Cuenta la ciencia y sus cohetes, uno por cada 1000 frascos: 7 por minuto en Vulcanus y 1 en Fulgora y en Gleba. Lo que exportas va aparte. Con los módulos de los bloques de Nilaus las cifras suben; están en «Qué da cada bloque de Nilaus».</p>
-  <span class="lbl">Lo que tu fábrica puede hacer a tope</span>
-  <div class="tw"><table class="tbl">
-    <tr><th>Ciencia</th><th class="n">A tope /min</th><th class="n">De 1000</th><th>Qué lo limita</th></tr>
-    <tr><td><img src="icons/Electromagnetic_science_pack.png" alt="">Electromagnética</td><td class="n">82</td><td class="n">8 %</td><td>4 plantas EM de ciencia y 4 de supercondensador, con productividad 2 y sin balizas que les den velocidad. El electrolito da 1640 de los 15 000 que hacen falta. Tus taladros darían unas 23 500 de chatarra, pero solo 18 recicladores la procesan: unas 6900.</td></tr>
-    <tr><td><img src="icons/Automation_science_pack.png" alt="">Cada básica, solo Vulcanus</td><td class="n">195</td><td class="n">20 %</td><td>1 bloque de Nilaus por ciencia. Con las ensambladoras de Nauvis, de 500 a 630; no he comprobado que las cadenas de Nauvis den para tanto.</td></tr>
-    <tr><td><img src="icons/Space_science_pack.png" alt="">Espacial</td><td class="n">250</td><td class="n">25 %</td><td>1 plataforma Space Science v2; hacen falta 4.</td></tr>
-    <tr><td><img src="icons/Metallurgic_science_pack.png" alt="">Metalúrgica</td><td class="n">353</td><td class="n">35 %</td><td>4 fundiciones de ciencia. El carburo de wolframio da para unas 400.</td></tr>
-    <tr><td><img src="icons/Agricultural_science_pack.png" alt="">Agrícola</td><td class="n">unas 410</td><td class="n">41 %</td><td>Las biocámaras de ciencia darían 852, pero los huevos solo dan 236 por minuto (5 de las 7 biocámaras de huevos están apagadas por circuito). La fruta está al límite: 4 torres dan unas 1880 por minuto y ya usas 1579.</td></tr>
-    <tr><td><img src="icons/Biolab.png" alt="">Biolaboratorios</td><td class="n">unos 600</td><td class="n">60 %</td><td>27 de los unos 45 que hacen falta.</td></tr>
-  </table></div>
-  <p style="font-size:.88rem">«A tope» es lo que dan las máquinas que tienes con su velocidad real en tu save (módulos y balizas), sin parar nunca. Es un máximo: si a una máquina le falta un ingrediente, da menos. La agrícola es la que hoy frena tu investigación, porque en Nauvis no queda, pero la que más lejos está de 1000 es la electromagnética, y después las básicas de Vulcanus.</p>
-  <p class="note">«Hoy» es lo producido en la última hora (entre paréntesis, la media de 10 horas) y sale de tu save. Es lo que se gastó, no lo que podrías hacer: muchas máquinas están paradas con la salida llena. Los fluidos no salen en las estadísticas del juego.</p>
+  <p class="lede">Cuánto hay que producir de cada cosa para que tus laboratorios gasten 1000 por minuto de cada ciencia. Con estas cifras puedes montar la fábrica con el blueprint que quieras. Supone productividad 3 normal en toda máquina que la admite, la productividad propia de cada máquina (fundición, planta EM y biocámara +50 %) y tu investigación del 6 de diciembre. Cuenta la ciencia y sus cohetes, uno por cada 1000 frascos: 7 por minuto en Vulcanus y 1 en Fulgora y en Gleba. Lo que exportas va aparte. Con los módulos de los bloques de Nilaus las cifras suben; están en «Qué da cada bloque de Nilaus». Lo que tu partida da hoy a tope, y qué lo frena, está en «Tu partida hoy».</p>
+  <p class="note">«Hoy» es lo producido en la última hora de tu save del 6 de diciembre (entre paréntesis, la media de 10 horas). Es lo que se gastó, no lo que podrías hacer: muchas máquinas están paradas con la salida llena. Los fluidos no salen en las estadísticas del juego.</p>
   <div class="tw"><table class="tbl">
     <tr><th>Objeto</th><th class="n">Hace falta /min</th><th class="n">Hoy /min</th><th>Máquinas hoy</th></tr>
     <tr class="pl"><td colspan="4"><img src="icons/Vulcanus.png" alt="">Vulcanus (las 6 básicas también pueden ir en Nauvis)</td></tr>
-    <tr><td>Cada ciencia básica: roja, verde, militar, azul, morada, amarilla</td><td class="n">1000</td><td class="n">102 a 188 · Nauvis 57 a 159</td><td>1 bloque de cada una: 195 a tope</td></tr>
-    <tr><td>Ciencia metalúrgica</td><td class="n">1000</td><td class="n">0 (25)</td><td>4 fundiciones: 2 con la salida llena y 2 sin ingrediente</td></tr>
-    <tr><td>Circuito azul (250 para cohetes)</td><td class="n">726</td><td class="n">162 · Nauvis 270</td><td>8 plantas EM</td></tr>
-    <tr><td>Circuito rojo</td><td class="n">3660</td><td class="n">1150 · Nauvis 1580</td><td>40 plantas EM, 25 con la salida llena</td></tr>
-    <tr><td>Circuito verde</td><td class="n">12 000</td><td class="n">3400 · Nauvis 6130</td><td>17 plantas EM y 2 ensambladoras</td></tr>
-    <tr><td>Estructura de baja densidad (250 para cohetes)</td><td class="n">964</td><td class="n">210 · Nauvis 151</td><td>8 fundiciones</td></tr>
-    <tr><td>Combustible de cohete</td><td class="n">250</td><td class="n">60 · Nauvis 76</td><td>24 ensambladoras, 19 con la salida llena</td></tr>
-    <tr><td>Combustible sólido (del aceite ligero)</td><td class="n">1390</td><td class="n">365 · Nauvis 495</td><td>14 plantas químicas</td></tr>
-    <tr><td>Plástico (1930 para la estructura)</td><td class="n">5590</td><td class="n">1730 · Nauvis 2230</td><td>24 plantas químicas, 19 con la salida llena</td></tr>
-    <tr><td>Acero</td><td class="n">6900</td><td class="n">3190 · Nauvis 2300</td><td>11 fundiciones</td></tr>
-    <tr><td>Raíles (para la morada)</td><td class="n">7140</td><td class="n">814 · Nauvis 1200</td><td>5 ensambladoras</td></tr>
-    <tr><td>Ladrillo</td><td class="n">5950</td><td class="n">806 · Nauvis 658</td><td>17 hornos</td></tr>
-    <tr><td>Cable de cobre</td><td class="n">25 300</td><td class="n">8320 · Nauvis 14 500</td><td>14 fundiciones</td></tr>
-    <tr><td>Carburo de wolframio</td><td class="n">1580</td><td class="n">14 (55)</td><td>4 ensambladoras con la salida llena</td></tr>
-    <tr><td>Placa de wolframio</td><td class="n">1050</td><td class="n">126 (112)</td><td>16 fundiciones, 14 con la salida llena</td></tr>
-    <tr><td>Carbono</td><td class="n">1130</td><td class="n">12 (49)</td><td>4 plantas químicas con la salida llena</td></tr>
-    <tr><td>Mineral de wolframio</td><td class="n">4470</td><td class="n">314 (382)</td><td></td></tr>
-    <tr><td>Hierro fundido y cobre fundido</td><td class="n">203 000 y 242 000</td><td class="n">—</td><td>26 y 22 fundiciones</td></tr>
-    <tr><td>Gas de petróleo, aceite ligero, lubricante</td><td class="n">39 000, 12 100, 1800</td><td class="n">—</td><td></td></tr>
-    <tr><td>Ácido sulfúrico (28 600 para la metalúrgica)</td><td class="n">35 400</td><td class="n">—</td><td></td></tr>
+    <tr><td>Cada ciencia básica: roja, verde, militar, azul, morada, amarilla</td><td class="n">1000</td><td class="n">84 a 195 · Nauvis 129 a 291</td><td>1 bloque de cada una: 195 a tope</td></tr>
+    <tr><td>Ciencia metalúrgica</td><td class="n">1000</td><td class="n">99 (55)</td><td>4 fundiciones: 2 con la salida llena y 2 sin cobre fundido</td></tr>
+    <tr><td>Circuito azul (233 para cohetes)</td><td class="n">710</td><td class="n">269 · Nauvis 501</td><td>8 plantas EM</td></tr>
+    <tr><td>Circuito rojo</td><td class="n">3620</td><td class="n">1190 · Nauvis 2290</td><td>40 plantas EM, 28 con la salida llena</td></tr>
+    <tr><td>Circuito verde</td><td class="n">11 560</td><td class="n">4140 · Nauvis 9500</td><td>17 plantas EM y 2 ensambladoras</td></tr>
+    <tr><td>Estructura de baja densidad (233 para cohetes)</td><td class="n">948</td><td class="n">157 · Nauvis 232</td><td>8 fundiciones</td></tr>
+    <tr><td>Combustible de cohete</td><td class="n">233</td><td class="n">54 · Nauvis 38</td><td>24 ensambladoras, 19 con la salida llena</td></tr>
+    <tr><td>Combustible sólido (del aceite ligero)</td><td class="n">1230</td><td class="n">308 · Nauvis 235</td><td>14 plantas químicas</td></tr>
+    <tr><td>Plástico (1900 para la estructura)</td><td class="n">5520</td><td class="n">1640 · Nauvis 2820</td><td>24 plantas químicas, 22 con la salida llena</td></tr>
+    <tr><td>Acero</td><td class="n">6900</td><td class="n">3330 · Nauvis 2610</td><td>11 fundiciones</td></tr>
+    <tr><td>Raíles (para la morada)</td><td class="n">7140</td><td class="n">973 · Nauvis 1500</td><td>5 ensambladoras</td></tr>
+    <tr><td>Ladrillo</td><td class="n">5950</td><td class="n">788 · Nauvis 1080</td><td>17 hornos</td></tr>
+    <tr><td>Cable de cobre</td><td class="n">24 600</td><td class="n">9640 · Nauvis 21 480</td><td>14 fundiciones</td></tr>
+    <tr><td>Carburo de wolframio</td><td class="n">1580</td><td class="n">172 (103)</td><td>4 ensambladoras con la salida llena</td></tr>
+    <tr><td>Placa de wolframio</td><td class="n">1050</td><td class="n">151 (143)</td><td>16 fundiciones, 15 con la salida llena</td></tr>
+    <tr><td>Carbono</td><td class="n">1130</td><td class="n">147 (87)</td><td>4 plantas químicas con la salida llena</td></tr>
+    <tr><td>Mineral de wolframio</td><td class="n">4470</td><td class="n">557 (496)</td><td></td></tr>
+    <tr><td>Hierro fundido y cobre fundido</td><td class="n">201 600 y 239 400</td><td class="n">—</td><td>26 y 22 fundiciones</td></tr>
+    <tr><td>Gas de petróleo, aceite ligero, lubricante</td><td class="n">34 800, 10 700, 1800</td><td class="n">—</td><td></td></tr>
+    <tr><td>Ácido sulfúrico (28 600 para la metalúrgica)</td><td class="n">35 300</td><td class="n">—</td><td></td></tr>
     <tr class="pl"><td colspan="4"><img src="icons/Fulgora.png" alt="">Fulgora</td></tr>
-    <tr><td>Ciencia electromagnética</td><td class="n">1000</td><td class="n">21 (39); guarda 19 200</td><td>4 plantas EM con la salida llena</td></tr>
-    <tr><td>Supercondensador</td><td class="n">500</td><td class="n">17 (22)</td><td>4 plantas EM con la salida llena</td></tr>
-    <tr><td>Acumulador</td><td class="n">500</td><td class="n">12 (21)</td><td>4 plantas EM apagadas por circuito</td></tr>
-    <tr><td>Superconductor</td><td class="n">500</td><td class="n">189 (47)</td><td>4 plantas EM con la salida llena</td></tr>
-    <tr><td>Placa de holmio</td><td class="n">625</td><td class="n">128 (81)</td><td>1 fundición</td></tr>
-    <tr><td>Electrolito y solución de holmio</td><td class="n">15 000 y 26 600</td><td class="n">—</td><td>4 plantas EM y 8 plantas químicas</td></tr>
-    <tr><td>Chatarra (el cable se acaba primero)</td><td class="n">26 300</td><td class="n">5515 (4940)</td><td>187 taladros, que darían unas 23 500; solo 18 recicladores la procesan</td></tr>
-    <tr><td>De esa chatarra: baterías, cable, mineral de holmio</td><td class="n">1920, 1500, 409</td><td class="n">419, 895, 107</td><td></td></tr>
+    <tr><td>Ciencia electromagnética</td><td class="n">1000</td><td class="n">82 (109); guarda 40 496</td><td>12 plantas EM, 8 con la salida llena</td></tr>
+    <tr><td>Supercondensador</td><td class="n">500</td><td class="n">214 (99)</td><td>9 plantas EM, 2 sin baterías</td></tr>
+    <tr><td>Acumulador</td><td class="n">500</td><td class="n">46 (63)</td><td>8 plantas EM: 4 con la salida llena y 4 apagadas por circuito</td></tr>
+    <tr><td>Superconductor</td><td class="n">500</td><td class="n">220 (201)</td><td>8 plantas EM, 7 con la salida llena</td></tr>
+    <tr><td>Placa de holmio</td><td class="n">625</td><td class="n">275 (200)</td><td>4 fundiciones con la salida llena</td></tr>
+    <tr><td>Electrolito y solución de holmio</td><td class="n">15 000 y 26 600</td><td class="n">—</td><td>9 plantas EM y 22 plantas químicas</td></tr>
+    <tr><td>Chatarra (el cable se acaba primero)</td><td class="n">26 300</td><td class="n">6609 (5433)</td><td>25 recicladores, que darían unas 9860; 187 taladros, que darían unas 23 500</td></tr>
+    <tr><td>De esa chatarra: baterías, cable, mineral de holmio</td><td class="n">1920, 1500, 409</td><td class="n">486, 965, 122</td><td></td></tr>
     <tr><td>Aceite pesado</td><td class="n">7500</td><td class="n">—</td><td></td></tr>
-    <tr><td>Plástico importado, para el superconductor</td><td class="n">unas 49</td><td class="n">—</td><td>el resto, 76, sale de reciclar estructura de baja densidad</td></tr>
+    <tr><td>Plástico importado, para el superconductor</td><td class="n">unas 52</td><td class="n">—</td><td>el resto, 73, sale de reciclar estructura de baja densidad</td></tr>
     <tr class="pl"><td colspan="4"><img src="icons/Gleba.png" alt="">Gleba</td></tr>
-    <tr><td>Ciencia agrícola</td><td class="n">1000</td><td class="n">133 (133)</td><td>6 biocámaras, 4 con la salida llena</td></tr>
-    <tr><td>Huevo de pentápodo</td><td class="n">526</td><td class="n">81 (80)</td><td>7 biocámaras, 5 apagadas por circuito</td></tr>
-    <tr><td>Bioflujo (1 para tu nido)</td><td class="n">1105</td><td class="n">358 (367)</td><td>4 biocámaras con la salida llena</td></tr>
-    <tr><td>Nutrientes, sin lo que queman las biocámaras</td><td class="n">8310</td><td class="n">3360 (3350)</td><td>14 biocámaras</td></tr>
-    <tr><td>Yumako y jellynut, sin el combustible de las biocámaras</td><td class="n">574 y 291</td><td class="n">832 y 747, también para plástico, fibra de carbono y combustible</td><td>4 torres agrícolas</td></tr>
-    <tr><td>Circuito azul y estructura de baja densidad, para el cohete</td><td class="n">36 y 36</td><td class="n">0 y 6</td><td>el circuito se importa; la estructura, importada o hecha allí</td></tr>
+    <tr><td>Ciencia agrícola</td><td class="n">1000</td><td class="n">420 (167)</td><td>6 biocámaras, 3 sin huevos</td></tr>
+    <tr><td>Huevo de pentápodo</td><td class="n">526</td><td class="n">222 (97)</td><td>7 biocámaras</td></tr>
+    <tr><td>Bioflujo (1 para tu nido)</td><td class="n">1102</td><td class="n">907 (440)</td><td>4 biocámaras</td></tr>
+    <tr><td>Nutrientes, sin lo que queman las biocámaras</td><td class="n">8310</td><td class="n">7065 (3879)</td><td>14 biocámaras</td></tr>
+    <tr><td>Yumako y jellynut, sin el combustible de las biocámaras</td><td class="n">572 y 284</td><td class="n">1235 y 1271, también para plástico, fibra de carbono y combustible</td><td>7 torres agrícolas</td></tr>
+    <tr><td>Circuito azul y estructura de baja densidad, para el cohete</td><td class="n">33 y 33</td><td class="n">0 y 16</td><td>el circuito se importa; la estructura, importada o hecha allí</td></tr>
     <tr class="pl"><td colspan="4"><img src="icons/Nauvis.png" alt="">Nauvis y órbita</td></tr>
-    <tr><td>Ciencia espacial</td><td class="n">1000</td><td class="n">123 (70)</td><td>1 plataforma Space Science v2</td></tr>
+    <tr><td>Ciencia espacial</td><td class="n">1000</td><td class="n">392 (110)</td><td>2 plataformas Space Science v2</td></tr>
     <tr><td>En las plataformas: placa de hierro, carbono, hielo</td><td class="n">286, 143, 143</td><td class="n">—</td><td></td></tr>
-    <tr><td>Calcita, de Vulcanus, para el acero</td><td class="n">unas 87 si Nauvis hace todo el acero de las 6 básicas</td><td class="n">30 gastadas (5)</td><td>8 fundiciones que funden mineral de hierro y 40 que hacen acero</td></tr>
+    <tr><td>Calcita, de Vulcanus, para el acero</td><td class="n">unas 87 si Nauvis hace todo el acero de las 6 básicas</td><td class="n">33 gastadas (15)</td><td>8 fundiciones que funden mineral de hierro y 40 que hacen acero</td></tr>
     <tr><td>Biolaboratorios como los tuyos</td><td class="n">unos 45</td><td class="n">27</td><td></td></tr>
   </table></div>
   <ul>
     <li>Con menos módulos de productividad hace falta más de cada ingrediente. Con los módulos de los bloques de Nilaus (productividad 2 en los silos y en las ensambladoras de Vulcanus, y el libro de Fulgora con velocidad 3) salen 822 de circuito azul, 1092 de estructura de baja densidad y 36 100 de chatarra.</li>
     <li>Las seis básicas están calculadas con las recetas de Vulcanus. En Nauvis, con hornos en vez de fundiciones, hacen falta más placas.</li>
-    <li>En Fulgora, la placa de hierro sale de reciclar engranajes y la de cobre de reciclar estructura de baja densidad. El circuito azul, la estructura, el combustible sólido, el hielo y la piedra salen de la chatarra.</li>
+    <li>En Fulgora, la placa de hierro sale de reciclar engranajes y la de cobre de reciclar estructura de baja densidad. El circuito azul, la estructura, el combustible sólido, el hielo y la piedra salen de la chatarra. Cada frasco electromagnético gasta unas 1,9 baterías, y la chatarra da un 7,6 % de baterías con tu investigación.</li>
     <li>La planta EM da su +50 % también en recetas que no admiten módulos de productividad, como el acumulador (medido en el juego).</li>
-    <li>Calcita en Nauvis: tus fundiciones la gastan al fundir mineral de hierro para el acero. Una calcita da 950 de hierro fundido, y eso da unas 79 placas de acero con tu investigación. Las 6 básicas a 1000 por minuto gastan unas 6900 de acero. Tu plataforma de aterrizaje pide 1000 de calcita a Vulcanus: duran unos 33 minutos al ritmo de hoy y unos 11 a 87 por minuto. Si la exportadora de Vulcanus tarda más en volver, sube ese objetivo. Las demás exportaciones son material de construcción: se piden como stock y no tienen ritmo fijo.</li>
-    <li>Calculado con las recetas del juego (2.1.25), sin probar a este ritmo en el juego.</li>
+    <li>Calcita en Nauvis: tus fundiciones la gastan al fundir mineral de hierro para el acero. Una calcita da 950 de hierro fundido, y eso da unas 79 placas de acero con tu investigación. Las 6 básicas a 1000 por minuto gastan unas 6900 de acero. Tu plataforma de aterrizaje pide 1000 de calcita a Vulcanus: duran unos 30 minutos al ritmo de tu save del 6 de diciembre (33 por minuto en la última hora) y unos 11 a 87 por minuto. Si la exportadora de Vulcanus tarda más en volver, sube ese objetivo. Las demás exportaciones son material de construcción: se piden como stock y no tienen ritmo fijo.</li>
+    <li>Calculado con las recetas del juego (2.1.26), sin probar a este ritmo en el juego.</li>
   </ul>
 </section>
 
@@ -522,7 +528,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 
 <section>
   <h2>Qué da cada bloque de Nilaus</h2>
-  <p class="lede">Para tu partida, con productividad 3 y lo que hace hoy tu save, mira «Cuánto producir para 1000 por minuto». Aquí, los bloques de Nilaus con sus propios módulos, por cada 1000 frascos por minuto de cada ciencia que gasten tus laboratorios. Todo escala en línea recta: para 500, la mitad. Sale de las recetas oficiales (2.1.25) y de los módulos y balizas de cada blueprint de Nilaus. El cálculo da casi las mismas cifras que Nilaus pone en el nombre de sus bloques: la metalúrgica da 224 y no 227, porque el carbono no llega, y Science Plastic da 1598, no 1560. Fulgora va con módulos de velocidad 3, como el libro «Fulgora Start, velocidad 3».</p>
+  <p class="lede">Para tu partida, con productividad 3 y lo que hace hoy tu save, mira «Cuánto producir para 1000 por minuto». Aquí, los bloques de Nilaus con sus propios módulos, por cada 1000 frascos por minuto de cada ciencia que gasten tus laboratorios. Todo escala en línea recta: para 500, la mitad. Sale de las recetas oficiales (2.1.26, con las mismas cifras que en 2.1.25) y de los módulos y balizas de cada blueprint de Nilaus. El cálculo da casi las mismas cifras que Nilaus pone en el nombre de sus bloques: la metalúrgica da 224 y no 227, porque el carbono no llega, y Science Plastic da 1598, no 1560. Fulgora va con módulos de velocidad 3, como el libro «Fulgora Start, velocidad 3».</p>
   <span class="lbl">Flujos por minuto</span>
   <div class="tw"><table class="tbl">
     <tr><th>Planeta</th><th class="n">Ciencia</th><th class="n">Cohetes</th><th>Qué más gasta</th></tr>
@@ -537,11 +543,11 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
       <tr class="pl"><td colspan="4"><img src="icons/Vulcanus.png" alt="">Vulcanus</td></tr>
       <tr><td>Bloque de cada ciencia: roja, verde, militar, azul, morada, amarilla</td><td class="n">195 /min</td><td class="n">5,1</td><td class="n">igual</td></tr>
       <tr><td>Orange Science (metalúrgica)</td><td class="n">224 /min</td><td class="n">4,5</td><td class="n">igual</td></tr>
-      <tr><td>Science Plastic: también da el plástico del Blue Circuit Block</td><td class="n">1598 /min</td><td class="n">3,0</td><td class="n">2004 /min · 2,3</td></tr>
+      <tr><td>Science Plastic: también da el plástico del Blue Circuit Block</td><td class="n">1598 /min</td><td class="n">3,0</td><td class="n">2275 /min · 2,0</td></tr>
       <tr><td>Science Rockets (4 silos): cada bloque carga una sola ciencia</td><td class="n">unos 2,3 cohetes/min (medido)</td><td class="n">1 por ciencia (7)</td><td class="n">igual</td></tr>
-      <tr><td>Blue Circuit Block</td><td class="n">unos 480 /min</td><td class="n">1,7</td><td class="n">587 /min · 1,4</td></tr>
-      <tr><td>Low Density Structure</td><td class="n">376 /min</td><td class="n">2,9</td><td class="n">505 /min · 2,2</td></tr>
-      <tr><td>Rocket Fuel</td><td class="n">unos 190 /min</td><td class="n">1,5</td><td class="n">255 /min · 1,1</td></tr>
+      <tr><td>Blue Circuit Block</td><td class="n">unos 480 /min</td><td class="n">1,7</td><td class="n">613 /min · 1,3</td></tr>
+      <tr><td>Low Density Structure</td><td class="n">376 /min</td><td class="n">2,9</td><td class="n">505 /min · 2,1</td></tr>
+      <tr><td>Rocket Fuel</td><td class="n">unos 190 /min</td><td class="n">1,5</td><td class="n">270 /min · 1,0</td></tr>
       <tr class="pl"><td colspan="4"><img src="icons/Fulgora.png" alt="">Fulgora</td></tr>
       <tr><td>HUB Block (Full): ciencia electromagnética</td><td class="n">108 /min</td><td class="n">9,3</td><td class="n">igual</td></tr>
       <tr><td>Landing Block (Full): electrolito y solución de holmio</td><td class="n">2160 /min de electrolito</td><td class="n">7,9</td><td class="n">igual</td></tr>
@@ -550,9 +556,9 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
       <tr class="pl"><td colspan="4"><img src="icons/Gleba.png" alt="">Gleba</td></tr>
       <tr><td>Bioflux &amp; Science Block: ciencia agrícola</td><td class="n">unos 395 /min</td><td class="n">2,5</td><td class="n">igual</td></tr>
       <tr><td>Rocket Silo for Agri Science (4 silos)</td><td class="n">más de 1200 /min (medido; frenó la nave)</td><td class="n">1 basta</td><td class="n">igual</td></tr>
-      <tr><td>Bacterial Ore, Rocket Fuel &amp; Plastic: combustible</td><td class="n">526 /min</td><td class="n">0,1</td><td class="n">647 /min · 0,06</td></tr>
+      <tr><td>Bacterial Ore, Rocket Fuel &amp; Plastic: combustible</td><td class="n">526 /min</td><td class="n">0,1</td><td class="n">677 /min · 0,06</td></tr>
       <tr><td>Yumako Farm Block (4 torres)</td><td class="n">1880 /min</td><td class="n">0,51</td><td class="n">0,51</td></tr>
-      <tr><td>Jellynut Farm Block (4 torres)</td><td class="n">1880 /min</td><td class="n">0,26</td><td class="n">0,25</td></tr>
+      <tr><td>Jellynut Farm Block (4 torres)</td><td class="n">1880 /min</td><td class="n">0,26</td><td class="n">0,24</td></tr>
       <tr class="pl"><td colspan="4"><img src="icons/Nauvis.png" alt="">Nauvis</td></tr>
       <tr><td>Biolab Block en calidad normal: gasta de cada ciencia</td><td class="n">unos 200 /min trabajando, 157 de media (medido)</td><td class="n">5</td><td class="n">igual</td></tr>
       <tr><td>Space Science v2 (plataforma en órbita): ciencia espacial</td><td class="n">250 /min</td><td class="n">4</td><td class="n">igual</td></tr>
@@ -572,8 +578,9 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     <tr><td>3</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Nave compartida, 1 plataforma</td><td class="n">62 %</td></tr>
     <tr><td>3</td><td>Productividad de investigación</td><td>Nave compartida, 1 plataforma</td><td class="n">82 %</td></tr>
     <tr><td>3</td><td>Productividad de investigación</td><td>Naves separadas, 2 plataformas</td><td class="n">95 %</td></tr>
-    <tr><td>3</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Naves separadas, 3 plataformas, cada ciencia a 600 (paso 5 del plan)</td><td class="n">88 %</td></tr>
-    <tr><td>5</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Naves separadas, 4 plataformas (paso 6)</td><td class="n">86 %</td></tr>
+    <tr><td>3</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Naves separadas, 3 plataformas, cada ciencia a 600 (2.1.25 y 2.1.26)</td><td class="n">88 %</td></tr>
+    <tr><td>3</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Lo mismo con la electromagnética a 240, como tu Fulgora (paso 5 del plan)</td><td class="n">87 %</td></tr>
+    <tr><td>5</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Naves separadas, 4 plataformas, todo a 1000 (paso 6): 86 % en 2.1.25</td><td class="n">88 %</td></tr>
     <tr><td>5</td><td>Rotación de las 20 infinitas sin Aquilo</td><td>Lo mismo, con pedidos de ciencia a 8000 (paso 7)</td><td class="n">89 %</td></tr>
   </table></div>
   <p style="font-size:.88rem">Cada planeta hace como máximo 1000 de cada ciencia por minuto, salvo donde pone 600. El 95 % es con una sola investigación que tarda 120 s por unidad y gasta la mitad; en rotación, la de robots seguidores gasta el doble y no se pasa del 88 o 89 %.</p>
@@ -588,11 +595,11 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
   <div class="steps">
     <div class="step"><img src="icons/Electromagnetic_science_pack.png" alt=""><p><b>Fulgora es el cuello de botella.</b> Un HUB Block da 108 por minuto (82 con la velocidad 2 del original) y gasta unas 7400 de chatarra. Un juego de bloques de Vulcanus da 195 y uno de Gleba unos 395.</p></div>
     <div class="step"><img src="icons/Biolab.png" alt=""><p><b>Un Biolab Block en calidad normal gasta unos 200 por minuto</b> de cada ciencia con tecnologías de 60 s. Con productividad de investigación (120 s) gasta unos 105; con robots seguidores (30 s), unos 400 (calculado). Medido con productividad 3 en los biolaboratorios, velocidad 3 en las balizas y la velocidad de investigación al máximo (+250 %, los seis niveles); sin esa investigación gastaría unos 58. Sin la productividad de laboratorio de Aquilo, como en tu partida, gastó lo mismo. Con las reservas llenas trabajó el 78 % del tiempo.</p></div>
-    <div class="step"><img src="icons/Rocket_silo.png" alt=""><p><b>Cada cohete son 40 de cada pieza</b> (43 en Nauvis), no 50: los 4 módulos de productividad 2 del silo dan un 24 % más. Un silo de Science Rockets tarda unos 103 s por cohete, contando la fabricación de las piezas: unos 0,58 cohetes por minuto. Con toda la investigación hecha, que suma un 10 % de productividad de piezas (tecnología de Aquilo), tardó 96 s; sin ella, como en tu partida, salieron un 7 % menos de cohetes mientras los silos iban a tope. Un bloque de 4 silos mueve unos 2300 frascos por minuto. Con un bloque por ciencia, cada bloque trabaja al 43 % para dar 1000 por minuto. Sin límite llegaron 1341 por minuto de cada una, y sin productividad de piezas lo mismo: frenó la nave, no los silos. Bastarían 3 bloques solo si cada silo cargara cualquier ciencia.</p></div>
+    <div class="step"><img src="icons/Rocket_silo.png" alt=""><p><b>Cada cohete son 40 de cada pieza</b> (43 en Nauvis), no 50: los 4 módulos de productividad 2 del silo dan un 24 % más. Un silo de Science Rockets tarda unos 103 s por cohete, contando la fabricación de las piezas: unos 0,58 cohetes por minuto. Con un 10 % de productividad de piezas, el nivel 1 de esa investigación, que ya tienes, tardó 96 s; sin ella salieron un 7 % menos de cohetes mientras los silos iban a tope. Un bloque de 4 silos mueve unos 2300 frascos por minuto. Con un bloque por ciencia, cada bloque trabaja al 43 % para dar 1000 por minuto. Sin límite llegaron 1341 por minuto de cada una, y sin productividad de piezas lo mismo: frenó la nave, no los silos. Bastarían 3 bloques solo si cada silo cargara cualquier ciencia.</p></div>
     <div class="step"><img src="icons/Agricultural_science_pack.png" alt=""><p><b>La ciencia agrícola llega a unos 320 por minuto con 1000 por viaje.</b> Con 4000 en la nave y en Nauvis el techo sube a 1166. Tres Biolab Blocks piden unos 600. Los blueprints ya llevan 4000.</p></div>
     <div class="step"><img src="icons/Space_science_pack.png" alt=""><p><b>Cada plataforma Space Science v2 da 250 por minuto</b>, medido en el juego en órbita de Nauvis. Los asteroides le bastan. Se para al llegar a 8000 en el hub.</p></div>
     <div class="step"><img src="icons/Space_science_pack.png" alt=""><p><b>La ciencia espacial es lo primero que se queda corto.</b> Una plataforma da 250 por minuto y un Biolab Block gasta unos 200: con 3 bloques hacen falta 3 plataformas, y con 5 bastan 4 (medido). Con 3 bloques y una plataforma, 7 de las 13 tecnologías con espacial bajan al 41 %. La usan 13 de las 20 infinitas sin Aquilo: todo lo militar, salud, productividad de asteroides y velocidad de robots.</p></div>
-    <div class="step"><img src="icons/Electromagnetic_science_pack.png" alt=""><p><b>Una nave para Gleba y otra para Fulgora.</b> Con una sola nave para los dos, la nave solo va a Fulgora cuando le sobra agrícola a bordo. Si la agrícola se gasta entera en Nauvis, como en tu partida, casi no va a Fulgora. Con laboratorios a 1000 por minuto, una sola nave dio 420 y dos naves 805.</p></div>
+    <div class="step"><img src="icons/Electromagnetic_science_pack.png" alt=""><p><b>Una nave para Gleba y otra para Fulgora.</b> Con una sola nave para los dos, la nave solo va a Fulgora cuando le sobra agrícola a bordo. Si la agrícola se gasta entera en Nauvis, como en tu save del 3 de diciembre, casi no va a Fulgora. Con laboratorios a 1000 por minuto, una sola nave dio 420 y dos naves 805.</p></div>
   </div>
   <ul>
     <li>Las listas de exportación no están aquí: son stock, no ritmo. Se llenan una vez.</li>
@@ -607,7 +614,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
     <li>Chatarra de Fulgora: 64 de los 74 recicladores del bloque procesan chatarra. Los otros 10 reciben solo combustible sólido, hielo o engranajes por insertadores con filtro. Los taladros van sin investigación de productividad minera.</li>
     <li>Tren de chatarra: los taladros cargan directamente en los vagones, dos por vagón. Es un tren de 1 locomotora y 4 vagones: 8000 de chatarra, lleno en 64 s con velocidad 3 (40 huecos por vagón y pilas de 50). Mientras no hay tren, los taladros paran.</li>
     <li>Ciencia agrícola: el huevo de pentápodo solo aplica la productividad a uno de sus dos huevos, y las biocámaras queman nutrientes como combustible. Electromagnética: el Landing Block (Full) es el único bloque que hace electrolito, solución de holmio, placa de holmio y circuito verde para el HUB Block.</li>
-    <li>«Bloques por 1000/min» supone cero investigación de productividad. «Con tu investigación» usa la de tu save: estructura de baja densidad +60 %, circuito azul y combustible de cohete +40 %, plástico +30 %, reciclaje de chatarra +90 % y minería +110 % (el combustible está investigando su nivel 5). Con ella Vulcanus gasta unas 4660 de plástico por minuto, Fulgora necesita unas 36 100 de chatarra (el cable sigue siendo lo primero que se acaba; unas 3900 por HUB Block) y Gleba importa unas 18 de estructura de baja densidad en vez de 24. Sin comprobar en el juego: si el Recycling Block y los trenes de chatarra dan abasto con casi el doble de productos por cada chatarra.</li>
+    <li>«Bloques por 1000/min» supone cero investigación de productividad. «Con tu investigación» usa la de tu save del 6 de diciembre: estructura de baja densidad +60 %, circuito azul, combustible de cohete y plástico +50 %, piezas de cohete +10 %, reciclaje de chatarra +90 % y minería +110 %. Con ella Vulcanus gasta unas 4600 de plástico por minuto y 261 de cada pieza para 7 cohetes, Fulgora necesita unas 36 100 de chatarra (el cable sigue siendo lo primero que se acaba; unas 3900 por HUB Block) y Gleba importa unas 15 de estructura de baja densidad en vez de 24. Sin comprobar en el juego: si el Recycling Block y los trenes de chatarra dan abasto con casi el doble de productos por cada chatarra.</li>
     <li>Blue Circuit Block está limitado por el cable de cobre. Rocket Fuel, por el aceite ligero: sus 5 refinerías dan para unos 190 por minuto, no para los 242 de las ensambladoras.</li>
     <li>Circuito de aceite comprobado en Science Plastic, Plastic Block, Low Density Structure y Blue Science: la licuefacción de carbón da gas de sobra (un 7 % en el plástico).</li>
     <li>Plástico, contando la productividad de cada bloque: 1,34 por frasco azul, 2,49 por frasco morado y 1,23 por circuito azul. Low Density Structure fabrica su propio plástico.</li>
@@ -642,9 +649,10 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
 <section>
   <h2>Sin comprobar</h2>
   <ul>
-    <li>Probado en el juego (Factorio 2.1.25, sin ventana, en una partida de pruebas aparte): importación de los blueprints, construcción de las naves, fórmula de los cuatro aterrizajes, interrupciones de la nave de ciencia, tiempos de viaje, plataforma de ciencia espacial, granjas de Gleba, y partidas de 10 horas con todo junto, menos la Ammo Factory, con hasta cinco Biolab Blocks y cuatro plataformas de ciencia espacial. El acopio de Vulcanus lo has probado tú y también va en esa partida.</li>
-    <li>Sin probar en el juego: la Ammo Factory y el grupo Resupply v2; Aquilo y la nave de prometio (su ciencia la puso el script); las fábricas reales de cada planeta; los silos de Fulgora y de ciencia agrícola a pleno ritmo.</li>
-    <li>Las pruebas tenían toda la investigación hecha: +250 % de velocidad de investigación, +10 % de productividad de laboratorio y +10 % de productividad de piezas de cohete. Las dos últimas son de Aquilo. La de silos sin límite y las de tres Biolab Blocks se repitieron sin esas dos, como en tu partida: llegó la misma ciencia y los biolaboratorios trabajaron el mismo tiempo (62 % y 82 %).</li>
+    <li>Probado en el juego (Factorio 2.1.25, y 2.1.26 desde el 6 de diciembre, sin ventana, en una partida de pruebas aparte): importación de los blueprints, construcción de las naves, fórmula de los cuatro aterrizajes, interrupciones de la nave de ciencia, tiempos de viaje, plataforma de ciencia espacial, granjas de Gleba, y partidas de 10 horas con todo junto, menos la Ammo Factory, con hasta cinco Biolab Blocks y cuatro plataformas de ciencia espacial. El acopio de Vulcanus lo has probado tú y también va en esa partida.</li>
+    <li>Sin probar en el juego: la Ammo Factory y el grupo Resupply v2; Aquilo y la nave de prometio (su ciencia la puso el script); los silos de Fulgora y de ciencia agrícola a pleno ritmo. En las pruebas de 10 horas las fábricas son cofres que rellena un script.</li>
+    <li>Tu partida se simuló aparte, con una copia de tu save que no se guarda: 2 horas con la rotación de investigaciones, y 91 minutos retirando de Nauvis toda la ciencia para medir lo que da cada cadena a tope. No cambia nada en tu partida.</li>
+    <li>Las pruebas tenían toda la investigación hecha: +250 % de velocidad de investigación, +10 % de productividad de laboratorio y +10 % de productividad de piezas de cohete. Las dos últimas son de Aquilo. La de silos sin límite y las de tres Biolab Blocks se repitieron sin esas dos (tu partida no tiene productividad de laboratorio, y la de piezas la tienes desde el 6 de diciembre): llegó la misma ciencia y los biolaboratorios trabajaron el mismo tiempo (62 % y 82 %).</li>
     <li>Ningún hilo de 2.1 compara esquemas de rutas con números, y nadie ha reseñado los cascos de Nilaus para 2.1.</li>
     <li>El libro de Vulcanus es del episodio 21 y el de Fulgora del 18. Sus listas finales salen de los grupos compartidos del episodio 34; la de Nauvis, del libro de Gleba (episodio 25).</li>
   </ul>
@@ -673,7 +681,7 @@ footer{color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;ga
   <span>Blueprints de Nilaus para 2.1, enlazados desde <a href="https://www.patreon.com/Nilaus/posts/factorio-2-1-is-161940339">su Patreon</a>: <a href="https://factoriobin.com/post/w5ojsu">Spaceships</a>, <a href="https://factoriobin.com/post/pxaehz">Nauvis Start</a>, <a href="https://factoriobin.com/post/1yosd2">Nauvis Return</a>, <a href="https://factoriobin.com/post/62klot">Vulcanus</a>, <a href="https://factoriobin.com/post/vhfw99">Fulgora</a>, <a href="https://factoriobin.com/post/v9xmac">Gleba</a>, y los libros Return de <a href="https://factoriobin.com/post/01mp65">Vulcanus</a>, <a href="https://factoriobin.com/post/v95rnr">Fulgora</a> y <a href="https://factoriobin.com/post/vjyd0p">Gleba</a>.</span>
   <span>Recetas, pesos, pilas y caducidad: <a href="https://github.com/wube/factorio-data">wube/factorio-data</a> (2.1.25). Mecánicas: wiki de Factorio, páginas <a href="https://wiki.factorio.com/Space_platform">Space platform</a>, <a href="https://wiki.factorio.com/Captive_biter_spawner">Captive biter spawner</a>, <a href="https://wiki.factorio.com/Cargo_landing_pad">Cargo landing pad</a>, <a href="https://wiki.factorio.com/Cargo_bay">Cargo bay</a>, <a href="https://wiki.factorio.com/Rocket_silo">Rocket silo</a>, <a href="https://wiki.factorio.com/Agricultural_science_pack">Agricultural science pack</a>.</span>
   <span>Comunidad: <a href="https://forums.factorio.com/119181">foro oficial, condición de las interrupciones</a>, <a href="https://forums.factorio.com/viewtopic.php?p=705895">descarga en el planeta de carga</a>, <a href="https://forums.factorio.com/viewtopic.php?p=705164">fórmula de la plataforma</a>, <a href="https://www.reddit.com/r/factorio/comments/1xrdd99/">Reddit, plataformas de acopio</a>, <a href="https://www.reddit.com/r/factorio/comments/1xqz5qi/">Reddit, ciencia en Vulcanus</a>, y el canal #factorio del Discord de Nilaus (mensajes de julio a noviembre de 2026).</span>
-  <span>Iconos: <a href="https://wiki.factorio.com">wiki de Factorio</a>, © Wube Software. Revisado el 30 de noviembre de 2026, juego 2.1.25. Prueba de 10 horas en el juego: 30 de noviembre de 2026, juego 2.1.25.</span>
+  <span>Iconos: <a href="https://wiki.factorio.com">wiki de Factorio</a>, © Wube Software. Revisado el 30 de noviembre de 2026, juego 2.1.25. Prueba de 10 horas en el juego: 30 de noviembre de 2026, juego 2.1.25. Actualizado el 6 de diciembre de 2026 con tu save de ese día y el juego 2.1.26.</span>
 </footer>
 </div>
 
@@ -714,7 +722,7 @@ const findings = [
   ['done','metal','Tres naves de ciencia: Vulcanus, Gleba y Fulgora','Jugadores de 2.1 en el Discord de Nilaus: con varias interrupciones, la nave solo visita el primer planeta de la lista cuando la ciencia se gasta más rápido que el viaje. En nuestra prueba con laboratorios a 1000 por minuto, la nave compartida sí fue a los dos: 82 veces a Gleba y 97 a Fulgora.','Decisión: una nave fija Nauvis ↔ Vulcanus, y la nave de Nilaus separada en dos, una para Gleba y otra para Fulgora.'],
   ['done','hub','Plataforma de acopio sobre Vulcanus','Acumula las siete ciencias y la nave carga de plataforma a plataforma, gratis y en segundos. Es la recomendación más votada en Reddit para 2.1.','Decisión: solo sobre Vulcanus. Funciona en tu partida y en la prueba de 10 horas. Marcha atrás: cambiar el origen del pedido de la nave a "Planeta".'],
   ['done','agri','Ciencia agrícola: 4000 en la nave y en Nauvis','Medido en 10 horas: con 1000 por viaje llegan unos 320 por minuto. Con 4000 en los dos sitios el techo es 1166 y los laboratorios pasan del 22 % al 89 % en las tecnologías que dependen de la agrícola. Con solo la nave a 4000 se quedan en un 52 a 61 %.','Blueprints hechos y probados en el juego: 4000 en la nave y en Nauvis, como el original de Nilaus. Los dos grupos se llaman ahora «Gleba + Fulgora v3» y «Science v3», para que no los pise un grupo anterior con 1000. A cambio, la agrícola espera más en Nauvis cuando investigas algo que no la usa.'],
-  ['chg','space','Plataformas de ciencia espacial según tus Biolab Blocks','Una Space Science v2 da 250 por minuto y un bloque gasta unos 200. Con 3 bloques y una plataforma, 7 de las 13 tecnologías infinitas que usan espacial bajan al 41 %.','Añade plataformas hasta cubrir lo que gastan tus bloques: 3 plataformas para 3 bloques y 4 para 5. Medido en rotación con naves separadas: 3 bloques y 3 plataformas, 88 %; 5 bloques y 4 plataformas, 86 %, y 89 % con pedidos de ciencia a 8000.'],
+  ['chg','space','Plataformas de ciencia espacial según tus Biolab Blocks','Una Space Science v2 da 250 por minuto y un bloque gasta unos 200. Con 3 bloques y una plataforma, 7 de las 13 tecnologías infinitas que usan espacial bajan al 41 %.','Añade plataformas hasta cubrir lo que gastan tus bloques: 3 plataformas para 3 bloques y 4 para 5. Medido en rotación con naves separadas: 3 bloques y 3 plataformas, 88 %; 5 bloques y 4 plataformas, 88 % (86 % en 2.1.25), y 89 % con pedidos de ciencia a 8000.'],
   ['done','silo','Fórmula nueva en la plataforma de aterrizaje','Los Landing Block de Vulcanus, Fulgora y Gleba restan dos veces lo que hay dentro de la plataforma. El de Nauvis Return ya lo corrige: la plataforma suma su contenido al cable de pedidos.','Blueprints hechos: objetivo − red + contenido. El decisor pasa a "cada ≠ 0" y la plataforma lee su contenido. Ningún cable cambia.'],
   ['done','turbo','30 s en cada parada de entrega','Un jugador vio a su exportadora de Gleba pasar por Nauvis sin bajar el bioflujo. Una nave con las condiciones ya cumplidas puede irse tras 1 tick.','Decisión: 30 s en vez de 10 s. Medium Freighter para Vulcanus y Gleba; Light para Fulgora y Nauvis.'],
   ['done','arty','Artillería fuera; Fulgora con velocidad 3','Vulcanus exportaba torretas que no fabrica. Fulgora usa módulos de velocidad 2 que nadie exporta.','Decisión: borrar la torreta del grupo "Vulcanus →" y usar el libro «Fulgora Start, velocidad 3», que ya lleva el cambio.'],
@@ -724,7 +732,7 @@ const findings = [
   ['done','hub','Blueprints probados en el juego','Los 12 se importan sin errores en Factorio 2.1.25. Las naves se construyen enteras en una plataforma real y el hub recibe grupos, horario e interrupciones. Las cuatro plataformas de aterrizaje piden el objetivo menos lo que hay fuera de ellas.','Los grupos con contenido llevan «v2» o «v3» en el nombre, o un nombre nuevo, así que no chocan con los de Nilaus que ya tengas en la partida. Tras pegar, mira que cada grupo tiene contenido.'],
   ['done','hub','La plataforma de acopio entrega lo que pide: lo has probado tú y funciona','La nave de ciencia pide las siete ciencias con origen "Plataformas" y el acopio se las entrega.','Lo has probado en tu partida: la nave de ciencia carga del acopio.'],
   ['done','metal','La espera de la nave sobre Vulcanus: probado por ti con el acopio','"Todos los pedidos satisfechos" cuenta los pedidos al planeta actual. Con origen "Plataformas" lo has probado tú con el acopio y funciona.','Si alguna vez sale vacía, cambia la espera por "ciencia ≥ objetivo o 60 s".'],
-  ['done','em','Una nave para Gleba y otra para Fulgora','Con una sola nave, la interrupción de Gleba va primero. En tu partida la agrícola se gasta entera, la nave casi no va a Fulgora y allí se quedan 19 200 de electromagnética. Con laboratorios a 1000 por minuto, una sola nave dio 420 y dos naves 805. La petición «desechos 0» no dispara la interrupción; una petición de construcción pendiente sí.','Decisión tuya: dos naves. Los blueprints «Nave de ciencia de Gleba» y «Nave de ciencia de Fulgora» se importan y se construyen enteros en el juego, con su pedido y su interrupción. Las pruebas de 10 horas del plan separaron la nave compartida con un script: los mismos pedidos y las mismas interrupciones.'],
+  ['done','em','Una nave para Gleba y otra para Fulgora','Con una sola nave, la interrupción de Gleba va primero. En tu save del 3 de diciembre la agrícola se gastaba entera, la nave casi no iba a Fulgora y allí se quedaban 19 200 de electromagnética. Con laboratorios a 1000 por minuto, una sola nave dio 420 y dos naves 805. La petición «desechos 0» no dispara la interrupción; una petición de construcción pendiente sí.','Decisión tuya, ya hecha en tu partida: dos naves. Los blueprints «Nave de ciencia de Gleba» y «Nave de ciencia de Fulgora» se importan y se construyen enteros en el juego, con su pedido y su interrupción. Las pruebas de 10 horas del plan separaron la nave compartida con un script: los mismos pedidos y las mismas interrupciones.'],
   ['risk','auto','Ciencia básica en Vulcanus','La mayoría en Reddit lo desaconseja por el transporte ("It\'s a trap"); una minoría amplia lo defiende. En el Discord le dicen a Nilaus que no da para 18 biolaboratorios. En nuestra prueba, los 7 bloques de silos entregaron 1000 por minuto de cada una: da para 5 Biolab Blocks.','Decisión: mantenerla en Vulcanus, como Nilaus.'],
   ['done','rfuel','Cuatro objetos con varios exportadores','Combustible de cohete, estructura de baja densidad, circuito rojo y azul. Las naves siguen llevando los duplicados, como Nilaus, pero ningún aterrizaje pide lo que exporta su propio planeta.','Resuelto con las listas recortadas por destino.'],
   ['risk','sup','Stock que nadie usa','Cada lista va a todos los planetas, menos lo que exporta el destino. Un jugador de 2.1 critica las listas fijas: "the inventory is always overflowing and there are still items missing".','Decisión: mantener una lista por origen, recortada por destino.']

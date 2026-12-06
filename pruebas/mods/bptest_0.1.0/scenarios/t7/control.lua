@@ -15,8 +15,23 @@ local UCAP = {
   {electromagnetic = 600, agricultural = 600, metallurgic = 600, basic = 600},
   {electromagnetic = 82, agricultural = 410, metallurgic = 353, basic = 600},
   {electromagnetic = 82, agricultural = 600, metallurgic = 600, basic = 600},
+  -- u8 to u13: steps from the save of 6 December 2026. u8 is what reached Nauvis per minute in a 3-hour run of that
+  -- save with the science drained at Nauvis (lectura-save/save-2026-12-06/resumen-drenaje.txt).
+  {electromagnetic = 240, agricultural = 437, metallurgic = 132, automation = 430, logistic = 363, military = 425, chemical = 233, production = 326, utility = 486},
+  {electromagnetic = 240, agricultural = 437, metallurgic = 132, automation = 430, logistic = 363, military = 425, chemical = 600, production = 326, utility = 486},
+  {electromagnetic = 240, agricultural = 437, metallurgic = 132, basic = 600},
+  {electromagnetic = 240, agricultural = 437, metallurgic = 600, basic = 600},
+  {electromagnetic = 600, agricultural = 437, metallurgic = 600, basic = 600},
+  {electromagnetic = 600, agricultural = 600, metallurgic = 600, basic = 600},
+  -- u14, u15: one more fix on top of u10, to compare with u11 (metallurgic) and with ss3 on u10
+  {electromagnetic = 600, agricultural = 437, metallurgic = 132, basic = 600},
+  {electromagnetic = 240, agricultural = 600, metallurgic = 132, basic = 600},
+  -- u16: final state with Fulgora as on 6 December (electromagnetic 240), everything else at the run's limit
+  {electromagnetic = 240, agricultural = 1000, metallurgic = 1000, basic = 1000},
+  -- u17: basics, metallurgic and agricultural at 600, Fulgora as on 6 December
+  {electromagnetic = 240, agricultural = 600, metallurgic = 600, basic = 600},
 }
-local UC = UCAP[tonumber(tag:match("u(%d)")) or 0]
+local UC = UCAP[tonumber(tag:match("u(%d+)")) or 0]
 local BASICS = {automation = true, logistic = true, military = true, chemical = true, production = true, utility = true}
 local function RT(it)
   if UC then
