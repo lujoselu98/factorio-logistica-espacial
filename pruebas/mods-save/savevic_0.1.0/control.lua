@@ -10,6 +10,11 @@
 --  4. Nauvis landing pad: a new request group for the same parts (plan E instead hands them from ship to ship).
 --  5. From plan D on: a new platform at Nauvis with the guide's Victory Ship blueprint as ghosts, built by the real game.
 -- Every minute it writes Aquilo stock, part production, Aquilo power and water, and the state of the new ship.
+-- VICDIAG lines (every minute and at each state change of the new ship): modules placed, quality of what was built,
+-- fusion cells in the hub and the reactors, and cells burnt on the ship.
+-- vic_bp.lua holds the blueprint published on the page (docs/bp/nave-victoria.txt), with the ammo targets already divided by 5,
+-- so lower_targets changes nothing. Run H (savevic_H_pagina.txt) used the blueprint with Nilaus's targets and LOW = 5;
+-- run H2 (savevic_H2_calidad_y_pilas.txt) used this one.
 local OUT = "savevic.txt"
 local VARIANT = "H"  -- plan G, cryogenic science stays off until the victory
 local CRYO_OFF = true  -- the player stops the 4 cryogenic science plants until the parts are made
@@ -140,10 +145,36 @@ end
 script.on_event(defines.events.on_rocket_launched, function(e)
   if e.rocket_silo and e.rocket_silo.valid and e.rocket_silo.surface.name == "nauvis" then st.launches = (st.launches or 0) + 1 end
 end)
+-- Extra check (run ft27): module insert plans, quality of what was built, fusion cells in hub and reactors, cells burnt.
+local function vic_diag(pf)
+  local s2 = pf.surface
+  local proxies = s2.count_entities_filtered{type = "item-request-proxy"}
+  local mods = {}
+  for _, e in pairs(s2.find_entities_filtered{type = {"assembling-machine", "furnace", "beacon"}}) do
+    local mi = e.get_module_inventory()
+    if mi then for _, c in pairs(mi.get_contents()) do local k = c.name .. "/" .. (c.quality or "normal"); mods[k] = (mods[k] or 0) + c.count end end
+  end
+  local ml = {} for k, v in pairs(mods) do ml[#ml + 1] = k .. "=" .. v end table.sort(ml)
+  local q = {}
+  for _, e in pairs(s2.find_entities_filtered{type = {"asteroid-collector", "railgun-turret", "fusion-reactor", "fusion-generator", "thruster", "ammo-turret"}}) do
+    local k = e.name .. "/" .. e.quality.name; q[k] = (q[k] or 0) + 1
+  end
+  local ql = {} for k, v in pairs(q) do ql[#ql + 1] = k .. "=" .. v end table.sort(ql)
+  local fuel, burning = {}, 0
+  for _, r in pairs(s2.find_entities_filtered{name = "fusion-reactor"}) do
+    local fi = r.get_fuel_inventory(); fuel[#fuel + 1] = tostring(fi and fi.get_item_count("fusion-power-cell") or "?")
+    if r.burner then burning = burning + r.burner.remaining_burning_fuel end
+  end
+  local fs = game.forces.player.get_item_production_statistics(s2)
+  return string.format("      VICDIAG item-request-proxies %d | modules in ship %s | built quality %s | hub cells %d barrels %d | reactor fuel slots %s, burning %.1f GJ | cells consumed on ship %d",
+    proxies, table.concat(ml, " "), table.concat(ql, " "), pf.hub.get_item_count("fusion-power-cell"), pf.hub.get_item_count("fluoroketone-cold-barrel"),
+    table.concat(fuel, "/"), burning / 1e9, fs.get_output_count("fusion-power-cell"))
+end
 script.on_event(defines.events.on_space_platform_changed_state, function(e)
   if st.vic and e.platform == st.vic then
     local lv = e.platform.last_visited_space_location
     P(string.format("   Victoria state at min %.1f: %s (location %s, last visited %s) | game.finished=%s", (game.tick - st.start) / 3600, tostring(SN[e.platform.state]), tostring(e.platform.space_location and e.platform.space_location.name), tostring(lv and lv.name), tostring(game.finished)))
+    if e.platform.valid and e.platform.hub then P(vic_diag(e.platform)) end
   end
 end)
 
@@ -215,6 +246,7 @@ script.on_event(defines.events.on_tick, function(ev)
         P("      Nauvis made since start: " .. table.concat(nvm, " "))
         P(string.format("      Victoria %-20s %-24s ghosts %d tiles %d | rockets launched on Nauvis %d | fusion generators working %d | game.finished=%s | missing: %s",
           tostring(SN[pf.state]), tostring(pf.space_location and pf.space_location.name or (pf.space_connection and pf.space_connection.name)), ghosts, tg, st.launches or 0, gen, tostring(game.finished), table.concat(top, " "):sub(1, 300)))
+        P(vic_diag(pf))
       end
     end
     for _, n in pairs({"aquilo", "Aquilo 2"}) do

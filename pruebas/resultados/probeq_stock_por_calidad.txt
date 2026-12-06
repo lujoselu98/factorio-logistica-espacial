@@ -1,0 +1,224 @@
+== nauvis: logistic network stock | made ever (production statistics) by quality
+  asteroid-collector         stock normal=1083 uncommon=22 rare=11          made normal=1096 uncommon=129 rare=12
+  speed-module-3             stock normal=138                               made 
+  efficiency-module-3        stock normal=496 rare=103 epic=5               made normal=2894 uncommon=614 rare=103 epic=5
+  productivity-module-3      stock normal=390 rare=74 epic=4 legendary=1    made normal=4826 uncommon=572 rare=74 epic=4 legendary=1
+  fusion-power-cell          stock                                          made 
+  fluoroketone-cold-barrel   stock                                          made 
+  thruster                   stock normal=483                               made normal=573
+  crusher                    stock normal=486                               made normal=628
+  gun-turret                 stock normal=50                                made normal=610
+  rocket-turret              stock normal=22                                made normal=68
+  railgun-turret             stock                                          made 
+  fusion-reactor             stock                                          made 
+  fusion-generator           stock                                          made 
+  cargo-bay                  stock normal=592 uncommon=47 rare=5            made normal=985 uncommon=47 rare=5
+  foundry                    stock normal=20                                made 
+  cryogenic-plant            stock normal=4                                 made 
+  assembling-machine-3       stock normal=3644                              made normal=4511
+  chemical-plant             stock normal=50                                made normal=342
+  beacon                     stock normal=1312                              made normal=2562
+  bulk-inserter              stock normal=1346                              made normal=6106
+  stack-inserter             stock normal=100                               made 
+  long-handed-inserter       stock normal=109                               made normal=1945
+  turbo-transport-belt       stock normal=1030                              made 
+  turbo-underground-belt     stock normal=200                               made 
+  turbo-splitter             stock normal=318                               made 
+  pipe                       stock normal=1443                              made normal=853408
+  pipe-to-ground             stock normal=1652                              made normal=4348
+  pump                       stock normal=50                                made normal=206
+  storage-tank               stock normal=50                                made normal=284
+  radar                      stock normal=52                                made normal=275
+  small-lamp                 stock normal=56                                made normal=930
+  solar-panel                stock normal=6001 uncommon=15 rare=12 epic=3   made normal=10635 uncommon=562 rare=56 epic=3
+  decider-combinator         stock normal=51                                made normal=619
+  arithmetic-combinator      stock normal=50                                made normal=288
+  constant-combinator        stock normal=50                                made normal=406
+  space-platform-foundation  stock normal=2000                              made normal=32661
+== aquilo: logistic network stock | made ever (production statistics) by quality
+  asteroid-collector         stock                                          made 
+  speed-module-3             stock normal=2                                 made 
+  efficiency-module-3        stock normal=129                               made 
+  productivity-module-3      stock normal=2                                 made 
+  fusion-power-cell          stock normal=619                               made normal=619
+  fluoroketone-cold-barrel   stock normal=359                               made 
+  thruster                   stock                                          made 
+  crusher                    stock                                          made 
+  gun-turret                 stock                                          made 
+  rocket-turret              stock                                          made 
+  railgun-turret             stock                                          made 
+  fusion-reactor             stock                                          made 
+  fusion-generator           stock                                          made 
+  cargo-bay                  stock normal=11                                made 
+  foundry                    stock normal=20                                made 
+  cryogenic-plant            stock normal=28 uncommon=4 rare=1              made normal=56 uncommon=6 rare=1
+  assembling-machine-3       stock normal=90                                made 
+  chemical-plant             stock normal=43                                made 
+  beacon                     stock normal=49                                made 
+  bulk-inserter              stock normal=385                               made 
+  stack-inserter             stock normal=97                                made 
+  long-handed-inserter       stock normal=341 rare=39                       made 
+  turbo-transport-belt       stock normal=497                               made 
+  turbo-underground-belt     stock normal=198                               made 
+  turbo-splitter             stock normal=50                                made 
+  pipe                       stock normal=128                               made normal=285
+  pipe-to-ground             stock normal=113                               made 
+  pump                       stock normal=59                                made 
+  storage-tank               stock normal=55                                made 
+  radar                      stock normal=4                                 made normal=5
+  small-lamp                 stock normal=56                                made 
+  solar-panel                stock rare=41                                  made 
+  decider-combinator         stock normal=50                                made 
+  arithmetic-combinator      stock normal=50                                made 
+  constant-combinator        stock normal=52                                made 
+  space-platform-foundation  stock                                          made 
+  maker nauvis   long-handed-inserter       recipe quality normal    at 171.5,57.5 modules [] circuit_enable=true status=61
+  maker nauvis   radar                      recipe quality normal    at 175.5,57.5 modules [] circuit_enable=true status=61
+  maker nauvis   bulk-inserter              recipe quality normal    at 179.5,51.5 modules [] circuit_enable=true status=61
+  maker nauvis   gun-turret                 recipe quality normal    at 184.5,39.5 modules [] circuit_enable=true status=61
+  maker nauvis   decider-combinator         recipe quality normal    at 188.5,51.5 modules [] circuit_enable=nil status=32
+  maker nauvis   constant-combinator        recipe quality normal    at 188.5,57.5 modules [] circuit_enable=true status=61
+  maker nauvis   small-lamp                 recipe quality normal    at 192.5,39.5 modules [] circuit_enable=true status=61
+  maker nauvis   arithmetic-combinator      recipe quality normal    at 192.5,57.5 modules [] circuit_enable=true status=61
+  maker nauvis   pipe                       recipe quality normal    at 203.5,27.5 modules [] circuit_enable=nil status=32
+  maker nauvis   pipe                       recipe quality normal    at 206.5,27.5 modules [] circuit_enable=nil status=32
+  maker nauvis   pipe-to-ground             recipe quality normal    at 203.5,33.5 modules [] circuit_enable=true status=61
+  maker nauvis   pump                       recipe quality normal    at 203.5,51.5 modules [] circuit_enable=true status=61
+  maker nauvis   storage-tank               recipe quality normal    at 206.5,33.5 modules [] circuit_enable=true status=61
+  maker nauvis   chemical-plant             recipe quality normal    at 210.5,57.5 modules [] circuit_enable=true status=61
+  maker nauvis   rocket-turret              recipe quality normal    at 197.5,139.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-78.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-74.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-71.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-67.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-64.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-78.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-74.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-71.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-67.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-64.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-60.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-57.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-53.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-50.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-46.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-43.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 263.5,-39.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-60.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-57.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-53.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-50.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-46.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-43.5 modules [] circuit_enable=nil status=32
+  maker nauvis   space-platform-foundation  recipe quality normal    at 275.5,-39.5 modules [] circuit_enable=nil status=32
+  maker nauvis   pipe                       recipe quality normal    at 270.5,20.5 modules [] circuit_enable=nil status=1
+  maker nauvis   pipe                       recipe quality normal    at 273.5,17.5 modules [] circuit_enable=nil status=1
+  maker nauvis   pipe                       recipe quality normal    at 290.5,24.5 modules [speed-module-2/normalx3] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,24.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,27.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,31.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,34.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,38.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,41.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,45.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,48.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,52.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   solar-panel                recipe quality normal    at 317.5,55.5 modules [quality-module-3/normalx4] circuit_enable=nil status=32
+  maker nauvis   pipe                       recipe quality normal    at 324.5,16.5 modules [] circuit_enable=nil status=32
+  maker nauvis   thruster                   recipe quality normal    at 324.5,30.5 modules [] circuit_enable=true status=32
+  maker nauvis   assembling-machine-3       recipe quality normal    at 347.5,23.5 modules [speed-module/normalx2] circuit_enable=true status=32
+  maker nauvis   cargo-bay                  recipe quality normal    at 324.5,34.5 modules [quality-module-2/normalx4] circuit_enable=true status=32
+  maker nauvis   crusher                    recipe quality normal    at 324.5,37.5 modules [] circuit_enable=true status=32
+  maker nauvis   asteroid-collector         recipe quality normal    at 324.5,41.5 modules [quality-module-2/rarex4] circuit_enable=true status=32
+  maker nauvis   beacon                     recipe quality normal    at 347.5,46.5 modules [speed-module/normalx4] circuit_enable=true status=1
+  maker nauvis   pipe                       recipe quality normal    at 460.5,48.5 modules [] circuit_enable=nil status=1
+  maker nauvis   pipe                       recipe quality normal    at 460.5,77.5 modules [] circuit_enable=nil status=32
+  maker nauvis   efficiency-module-3        recipe quality normal    at 532.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality normal    at 532.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality normal    at 532.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality rare      at 532.0,61.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker nauvis   efficiency-module-3        recipe quality normal    at 540.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality normal    at 540.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality normal    at 540.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   efficiency-module-3        recipe quality uncommon  at 540.0,61.0 modules [quality-module-3/normalx5] circuit_enable=true status=31
+  maker nauvis   efficiency-module-3        recipe quality epic      at 532.0,66.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker nauvis   productivity-module-3      recipe quality normal    at 546.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 546.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 546.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 554.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 554.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 554.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality uncommon  at 554.0,61.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 560.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 560.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 560.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality rare      at 560.0,61.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker nauvis   productivity-module-3      recipe quality normal    at 568.0,46.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 568.0,51.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality normal    at 568.0,56.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality uncommon  at 568.0,61.0 modules [quality-module-3/normalx5] circuit_enable=true status=1
+  maker nauvis   productivity-module-3      recipe quality epic      at 560.0,66.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker aquilo   fusion-power-cell          recipe quality normal    at -57.5,61.5 modules [productivity-module-3/normalx8] circuit_enable=false status=31
+  maker aquilo   railgun-turret             recipe quality normal    at -49.5,61.5 modules [quality-module-3/normalx8] circuit_enable=true status=61
+  maker aquilo   fusion-reactor             recipe quality normal    at -57.5,67.5 modules [efficiency-module-3/normalx2] circuit_enable=true status=61
+  maker aquilo   cryogenic-plant            recipe quality normal    at -57.5,73.5 modules [quality-module-3/normalx8] circuit_enable=true status=61
+  maker aquilo   fusion-generator           recipe quality normal    at -49.5,67.5 modules [efficiency-module-3/normalx2] circuit_enable=true status=61
+  maker aquilo   fluoroketone-cold-barrel   recipe quality normal    at -45.5,73.5 modules [] circuit_enable=nil status=30
+  maker aquilo   cryogenic-plant            recipe quality normal    at 8.5,24.5 modules [quality-module-3/normalx4] circuit_enable=true status=31
+  maker vulcanus speed-module-3             recipe quality normal    at -204.0,-40.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality normal    at -204.0,-32.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality normal    at -199.0,-40.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality normal    at -199.0,-32.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality normal    at -194.0,-40.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality normal    at -194.0,-32.0 modules [quality-module-3/normalx5] circuit_enable=true status=61
+  maker vulcanus speed-module-3             recipe quality uncommon  at -189.0,-40.0 modules [quality-module-3/normalx5] circuit_enable=true status=31
+  maker vulcanus speed-module-3             recipe quality rare      at -189.0,-32.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker vulcanus speed-module-3             recipe quality epic      at -184.0,-32.0 modules [quality-module-3/normalx5] circuit_enable=nil status=31
+  maker vulcanus radar                      recipe quality normal    at -156.5,-60.5 modules [] circuit_enable=nil status=32
+  maker vulcanus speed-module-3             recipe quality normal    at -87.0,-97.0 modules [speed-module-3/normalx5] circuit_enable=nil status=32
+  maker vulcanus speed-module-3             recipe quality normal    at -83.0,-97.0 modules [speed-module-3/normalx5] circuit_enable=nil status=32
+  maker vulcanus speed-module-3             recipe quality normal    at -86.0,-85.0 modules [speed-module-3/normalx5] circuit_enable=nil status=32
+  maker vulcanus speed-module-3             recipe quality normal    at -82.0,-85.0 modules [speed-module-3/normalx5] circuit_enable=nil status=32
+  maker vulcanus turbo-underground-belt     recipe quality normal    at -2.5,-97.5 modules [] circuit_enable=nil status=32
+  maker vulcanus turbo-transport-belt       recipe quality normal    at -2.5,-89.5 modules [] circuit_enable=nil status=32
+  maker vulcanus turbo-splitter             recipe quality normal    at -2.5,-81.5 modules [] circuit_enable=nil status=32
+  maker vulcanus constant-combinator        recipe quality normal    at 29.5,-51.5 modules [] circuit_enable=true status=61
+  maker vulcanus decider-combinator         recipe quality normal    at 32.5,-51.5 modules [] circuit_enable=true status=61
+  maker vulcanus small-lamp                 recipe quality normal    at 32.5,-46.5 modules [] circuit_enable=true status=61
+  maker vulcanus arithmetic-combinator      recipe quality normal    at 35.5,-51.5 modules [] circuit_enable=true status=61
+  maker vulcanus beacon                     recipe quality normal    at 35.5,-46.5 modules [] circuit_enable=true status=61
+  maker vulcanus assembling-machine-3       recipe quality normal    at 38.5,-51.5 modules [] circuit_enable=true status=61
+  maker vulcanus bulk-inserter              recipe quality normal    at 41.5,-61.5 modules [] circuit_enable=true status=61
+  maker vulcanus long-handed-inserter       recipe quality normal    at 41.5,-46.5 modules [] circuit_enable=true status=61
+  maker vulcanus gun-turret                 recipe quality normal    at 53.5,-61.5 modules [] circuit_enable=true status=61
+  maker vulcanus storage-tank               recipe quality normal    at 53.5,-56.5 modules [] circuit_enable=true status=32
+  maker vulcanus chemical-plant             recipe quality normal    at 56.5,-56.5 modules [] circuit_enable=true status=61
+  maker vulcanus pump                       recipe quality normal    at 59.5,-56.5 modules [] circuit_enable=true status=61
+  maker vulcanus radar                      recipe quality normal    at 65.5,-61.5 modules [] circuit_enable=true status=61
+  maker vulcanus foundry                    recipe quality normal    at 69.5,-60.5 modules [] circuit_enable=true status=61
+  maker fulgora  beacon                     recipe quality normal    at 180.0,211.0 modules [efficiency-module-2/normalx2] circuit_enable=true status=61
+  maker fulgora  bulk-inserter              recipe quality normal    at 191.5,202.5 modules [] circuit_enable=true status=61
+  maker fulgora  long-handed-inserter       recipe quality normal    at 191.5,217.5 modules [] circuit_enable=true status=61
+  maker fulgora  assembling-machine-3       recipe quality normal    at 194.5,212.5 modules [] circuit_enable=true status=61
+  maker fulgora  constant-combinator        recipe quality normal    at 197.5,202.5 modules [] circuit_enable=true status=61
+  maker fulgora  storage-tank               recipe quality normal    at 197.5,207.5 modules [] circuit_enable=false status=32
+  maker fulgora  decider-combinator         recipe quality normal    at 200.5,202.5 modules [] circuit_enable=true status=61
+  maker fulgora  chemical-plant             recipe quality normal    at 200.5,207.5 modules [] circuit_enable=true status=61
+  maker fulgora  arithmetic-combinator      recipe quality normal    at 203.5,202.5 modules [] circuit_enable=true status=61
+  maker fulgora  pump                       recipe quality normal    at 203.5,207.5 modules [] circuit_enable=true status=61
+  maker fulgora  small-lamp                 recipe quality normal    at 209.5,202.5 modules [] circuit_enable=true status=61
+  maker fulgora  radar                      recipe quality normal    at 212.5,207.5 modules [] circuit_enable=true status=61
+  maker fulgora  pipe-to-ground             recipe quality normal    at 218.5,212.5 modules [] circuit_enable=true status=61
+  maker fulgora  pipe                       recipe quality normal    at 218.5,217.5 modules [] circuit_enable=nil status=32
+  maker fulgora  long-handed-inserter       recipe quality rare      at 222.5,221.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker fulgora  pipe                       recipe quality normal    at 223.5,210.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker fulgora  long-handed-inserter       recipe quality uncommon  at 225.5,218.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker fulgora  pipe                       recipe quality uncommon  at 227.5,213.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker fulgora  pipe                       recipe quality rare      at 230.5,210.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker fulgora  long-handed-inserter       recipe quality normal    at 229.5,221.5 modules [quality-module-3/normalx4] circuit_enable=false status=31
+  maker gleba    long-handed-inserter       recipe quality normal    at 182.5,-12.5 modules [] circuit_enable=true status=61
+  maker gleba    stack-inserter             recipe quality normal    at 185.5,-12.5 modules [] circuit_enable=true status=61
+  maker gleba    small-lamp                 recipe quality normal    at 188.5,-7.5 modules [] circuit_enable=true status=61
+  maker gleba    bulk-inserter              recipe quality normal    at 182.5,2.5 modules [] circuit_enable=true status=61
+  maker gleba    radar                      recipe quality normal    at 200.5,-2.5 modules [] circuit_enable=true status=61
+done

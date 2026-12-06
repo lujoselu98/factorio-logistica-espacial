@@ -1,0 +1,1 @@
+{"name": "probeq", "version": "0.1.0", "title": "read-only probe: stock and makers of the Victory Ship items by quality", "author": "test", "factorio_version": "2.1", "dependencies": ["base", "space-age"]}
