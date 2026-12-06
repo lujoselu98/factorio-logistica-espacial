@@ -1,0 +1,50 @@
+1. ship aquilo: carbon-fiber 1000 from gleba added; parts group from aquilo added
+   Aquilo 2 before leaving: 48 gun turrets holding 0 magazines; hub magazines 1206
+2. ship Aquilo 2: switched on [planet=fulgora][virtual-signal=right-arrow][planet=aquilo] | [planet=gleba][virtual-signal=right-arrow][planet=aquilo]; unpaused
+3. Aquilo machine railgun-turret @-49.5,61.5: circuit condition removed
+3. Aquilo machine fusion-reactor @-57.5,67.5: circuit condition removed
+3. Aquilo machine fusion-generator @-49.5,67.5: circuit condition removed
+4. Nauvis landing pad: parts group from aquilo added
+min   1 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  on_the_path          nauvis-gleba             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   2 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  on_the_path          gleba-aquilo             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   3 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2 NO LONGER EXISTS (destroyed) at min 3
+min   4 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 1000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min   5 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   nauvis                   hub SC 1000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min   6 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   nauvis                   hub SC 1000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min   7 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 1000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min   8 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 872 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min   9 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 872 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min  10 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 872 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min  11 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 872 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min  12 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 872 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+min  13 | Aquilo net SC 448 CF 240 Ho 836 LiPl 1101 QP 0 rail 0 reac 0 gen 0 cells 519 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  14 | Aquilo net SC 292 CF 672 Ho 820 LiPl 1034 QP 0 rail 0 reac 0 gen 0 cells 523 | QP made 32 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  15 | Aquilo net SC 216 CF 632 Ho 808 LiPl 926 QP 0 rail 0 reac 0 gen 0 cells 528 | QP made 72 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  16 | Aquilo net SC 124 CF 576 Ho 792 LiPl 853 QP 0 rail 0 reac 0 gen 0 cells 532 | QP made 112 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  17 | Aquilo net SC 48 CF 536 Ho 776 LiPl 740 QP 0 rail 0 reac 0 gen 0 cells 536 | QP made 158 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  18 | Aquilo net SC 0 CF 496 Ho 760 LiPl 680 QP -2 rail 0 reac 0 gen 0 cells 541 | QP made 200 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  19 | Aquilo net SC 0 CF 464 Ho 744 LiPl 642 QP 0 rail 0 reac 0 gen 1 cells 544 | QP made 240 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+min  20 | Aquilo net SC 0 CF 424 Ho 732 LiPl 646 QP 0 rail 0 reac 0 gen 1 cells 549 | QP made 280 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 1000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 100

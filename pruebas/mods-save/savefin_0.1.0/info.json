@@ -1,0 +1,1 @@
+{"name": "savefin", "version": "0.1.0", "title": "endgame state (read only)", "author": "test", "factorio_version": "2.1", "dependencies": ["base", "space-age"]}

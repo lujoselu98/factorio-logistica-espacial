@@ -1,0 +1,502 @@
+   (variant C) superconductor request on ship aquilo raised to 2500
+1. ship aquilo: carbon-fiber 1000 from gleba added; parts group from aquilo added
+2. ship Aquilo 2 left paused at Nauvis
+3. Aquilo machine railgun-turret @-49.5,61.5: circuit condition removed
+3. Aquilo machine fusion-reactor @-57.5,67.5: circuit condition removed
+3. Aquilo machine fusion-generator @-49.5,67.5: circuit condition removed
+4. Nauvis landing pad: parts group from aquilo added
+5. Victoria platform created at Nauvis; blueprint import=0
+   Victoria state at min 0.0: waiting_at_station (location nauvis, last visited nauvis) | game.finished=false
+   ghosts: 1105 entities, 3166 tiles; schedule nauvis-gleba-aquilo-solar-system-edge
+min   1 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1101 tiles 2819 | rockets launched on Nauvis 14 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 cargo-bay=4 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   2 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1096 tiles 2158 | rockets launched on Nauvis 30 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   3 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1091 tiles 1246 | rockets launched on Nauvis 40 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   4 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1091 tiles 696 | rockets launched on Nauvis 56 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    waiting_at_station   fulgora                  hub SC 2000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   5 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1089 tiles 29 | rockets launched on Nauvis 70 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   6 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 26
+      Victoria: ammo targets divided by 5 in its constant combinator
+      Victoria waiting_at_station   nauvis                   ghosts 907 tiles 0 | rockets launched on Nauvis 79 | fusion generators working 0 | game.finished=false | missing: bulk-inserter=177 fusion-generator=8 fusion-reactor=2 gun-turret=81 pipe=129 railgun-turret=6 turbo-transport-belt=408 turbo-underground-belt=96
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   7 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 8
+      Victoria waiting_at_station   nauvis                   ghosts 648 tiles 0 | rockets launched on Nauvis 89 | fusion generators working 0 | game.finished=false | missing: bulk-inserter=2 fusion-generator=8 fusion-reactor=2 gun-turret=30 pipe=129 railgun-turret=6 turbo-transport-belt=391 turbo-underground-belt=80
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   8 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 282 tiles 0 | rockets launched on Nauvis 95 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=20 railgun-turret=6 turbo-transport-belt=246
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   9 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  10 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  11 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  12 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 101 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  13 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  14 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  15 | Aquilo net SC 1288 CF 72 Ho 844 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 519 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 781 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  16 | Aquilo net SC 1628 CF 524 Ho 824 LiPl 1067 QP -2 rail 0 reac 0 gen 0 cells 522 | QP made 18 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 641 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  17 | Aquilo net SC 1624 CF 632 Ho 812 LiPl 955 QP 0 rail 0 reac 0 gen 0 cells 526 | QP made 50 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 633 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  18 | Aquilo net SC 1536 CF 592 Ho 796 LiPl 889 QP 0 rail 0 reac 0 gen 0 cells 530 | QP made 90 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 633 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  19 | Aquilo net SC 1460 CF 576 Ho 784 LiPl 847 QP -2 rail 0 reac 0 gen 0 cells 534 | QP made 132 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 633 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  20 | Aquilo net SC 1428 CF 524 Ho 768 LiPl 743 QP -4 rail 0 reac 0 gen 0 cells 539 | QP made 176 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   gleba                    hub SC 633 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  21 | Aquilo net SC 1312 CF 480 Ho 756 LiPl 748 QP 0 rail 0 reac 0 gen 1 cells 543 | QP made 216 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-fulgora            hub SC 633 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  22 | Aquilo net SC 1288 CF 440 Ho 740 LiPl 687 QP -2 rail 0 reac 0 gen 1 cells 546 | QP made 258 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   fulgora                  hub SC 633 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  23 | Aquilo net SC 1264 CF 392 Ho 720 LiPl 680 QP -2 rail 0 reac 0 gen 1 cells 551 | QP made 300 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2633 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  24 | Aquilo net SC 1240 CF 344 Ho 708 LiPl 631 QP -2 rail 0 reac 0 gen 1 cells 555 | QP made 342 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 105 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   nauvis                   hub SC 2633 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  25 | Aquilo net SC 1224 CF 328 Ho 692 LiPl 644 QP 0 rail 0 reac 0 gen 1 cells 560 | QP made 384 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 108 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2633 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  26 | Aquilo net SC 1052 CF 264 Ho 680 LiPl 647 QP 0 rail 1 reac 0 gen 2 cells 564 | QP made 424 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2511 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  27 | Aquilo net SC 1028 CF 216 Ho 664 LiPl 588 QP 0 rail 1 reac 0 gen 2 cells 568 | QP made 464 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2511 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  28 | Aquilo net SC 1008 CF 172 Ho 648 LiPl 579 QP 0 rail 1 reac 0 gen 2 cells 573 | QP made 506 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2511 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  29 | Aquilo net SC 988 CF 132 Ho 632 LiPl 532 QP -2 rail 1 reac 0 gen 2 cells 577 | QP made 550 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2511 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  30 | Aquilo net SC 868 CF 80 Ho 616 LiPl 524 QP 0 rail 1 reac 0 gen 3 cells 582 | QP made 592 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2511 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  31 | Aquilo net SC 860 CF 292 Ho 1384 LiPl 497 QP 0 rail 0 reac 0 gen 0 cells 567 | QP made 632 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 1719 CF 72 Ho 220 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  32 | Aquilo net SC 1536 CF 840 Ho 1268 LiPl 487 QP 0 rail 0 reac 0 gen 0 cells 470 | QP made 664 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 111 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 919 CF 0 Ho 200 rail 1 reac 0 gen 3 cells 19
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  33 | Aquilo net SC 2392 CF 964 Ho 1368 LiPl 476 QP 0 rail 0 reac 0 gen 0 cells 474 | QP made 696 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 919 CF 0 Ho 192 rail 1 reac 0 gen 3 cells 19
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  34 | Aquilo net SC 2324 CF 932 Ho 1380 LiPl 414 QP 0 rail 0 reac 0 gen 1 cells 478 | QP made 736 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 919 CF 0 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  35 | Aquilo net SC 2220 CF 900 Ho 1368 LiPl 436 QP 0 rail 1 reac 0 gen 1 cells 481 | QP made 776 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 919 CF 0 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  36 | Aquilo net SC 2196 CF 852 Ho 1352 LiPl 377 QP 0 rail 1 reac 0 gen 1 cells 486 | QP made 816 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   gleba                    hub SC 919 CF 0 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  37 | Aquilo net SC 2032 CF 808 Ho 1336 LiPl 366 QP -2 rail 1 reac 1 gen 1 cells 490 | QP made 860 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   gleba                    hub SC 919 CF 0 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  38 | Aquilo net SC 1856 CF 764 Ho 1324 LiPl 361 QP 0 rail 1 reac 1 gen 2 cells 495 | QP made 904 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-fulgora            hub SC 919 CF 1000 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  39 | Aquilo net SC 1832 CF 716 Ho 1304 LiPl 309 QP 0 rail 1 reac 1 gen 2 cells 499 | QP made 944 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   fulgora                  hub SC 919 CF 1000 Ho 184 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  40 | Aquilo net SC 1812 CF 672 Ho 1292 LiPl 311 QP 0 rail 1 reac 1 gen 2 cells 503 | QP made 984 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3103 CF 1000 Ho 1000 rail 1 reac 0 gen 3 cells 119
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  41 | Aquilo net SC 1728 CF 656 Ho 1276 LiPl 276 QP -2 rail 1 reac 1 gen 3 cells 508 | QP made 1026 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 6
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 112 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   nauvis                   hub SC 3103 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  42 | Aquilo net SC 1620 CF 584 Ho 1260 LiPl 269 QP -2 rail 2 reac 1 gen 3 cells 512 | QP made 1072 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 14
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3103 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  43 | Aquilo net SC 1596 CF 540 Ho 1248 LiPl 223 QP 0 rail 2 reac 1 gen 3 cells 517 | QP made 1112 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   vulcanus                 hub SC 3090 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  44 | Aquilo net SC 1580 CF 500 Ho 1232 LiPl 249 QP 0 rail 2 reac 1 gen 3 cells 521 | QP made 1152 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   vulcanus                 hub SC 3079 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  45 | Aquilo net SC 1456 CF 456 Ho 1216 LiPl 263 QP 0 rail 2 reac 1 gen 4 cells 525 | QP made 1194 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3079 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  46 | Aquilo net SC 1436 CF 404 Ho 1200 LiPl 228 QP -2 rail 2 reac 1 gen 4 cells 530 | QP made 1240 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 3079 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  47 | Aquilo net SC 1416 CF 388 Ho 1184 LiPl 275 QP 0 rail 2 reac 1 gen 4 cells 533 | QP made 1280 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 3079 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  48 | Aquilo net SC 1396 CF 344 Ho 1172 LiPl 228 QP 0 rail 1 reac 0 gen 4 cells 538 | QP made 1320 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   aquilo                   hub SC 2479 CF 368 Ho 792 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-generator: 8 made after 49 min; circuit condition back on (machine stops)
+min  49 | Aquilo net SC 1924 CF 988 Ho 1412 LiPl 246 QP 0 rail 0 reac 0 gen 0 cells 542 | QP made 1360 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 119 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   aquilo                   hub SC 1999 CF 0 Ho 424 rail 1 reac 1 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  50 | Aquilo net SC 2288 CF 1232 Ho 1856 LiPl 253 QP 0 rail 1 reac 0 gen 0 cells 544 | QP made 1392 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 119 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1999 CF 0 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  51 | Aquilo net SC 2272 CF 1192 Ho 1860 LiPl 214 QP 0 rail 1 reac 0 gen 0 cells 549 | QP made 1432 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 119 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1999 CF 0 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  52 | Aquilo net SC 2252 CF 1176 Ho 1844 LiPl 267 QP 0 rail 1 reac 0 gen 0 cells 553 | QP made 1472 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 119 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1999 CF 0 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  53 | Aquilo net SC 2232 CF 1132 Ho 1828 LiPl 234 QP 0 rail 1 reac 0 gen 0 cells 558 | QP made 1512 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 120 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   gleba                    hub SC 1999 CF 0 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  54 | Aquilo net SC 2208 CF 1084 Ho 1812 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 562 | QP made 1558 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 120 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-fulgora            hub SC 1999 CF 1000 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-reactor: 2 made after 55 min; circuit condition back on (machine stops)
+min  55 | Aquilo net SC 2096 CF 1040 Ho 1800 LiPl 208 QP 0 rail 1 reac 1 gen 0 cells 566 | QP made 1600 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 120 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   fulgora                  hub SC 1999 CF 1000 Ho 272 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  56 | Aquilo net SC 1968 CF 996 Ho 1784 LiPl 228 QP 0 rail 1 reac 1 gen 0 cells 571 | QP made 1640 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 120 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2500 CF 1000 Ho 1771 rail 2 reac 1 gen 5 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  57 | Aquilo net SC 1892 CF 928 Ho 1772 LiPl 240 QP 0 rail 2 reac 1 gen 0 cells 575 | QP made 1680 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 120 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   nauvis                   hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  58 | Aquilo net SC 1872 CF 908 Ho 1752 LiPl 229 QP -4 rail 2 reac 1 gen 0 cells 580 | QP made 1726 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 127 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   nauvis                   hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  59 | Aquilo net SC 1852 CF 864 Ho 1736 LiPl 258 QP 0 rail 2 reac 1 gen 0 cells 584 | QP made 1768 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 7 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-generator=3 fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  60 | Aquilo net SC 1828 CF 816 Ho 1724 LiPl 216 QP 0 rail 2 reac 1 gen 0 cells 588 | QP made 1808 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    waiting_at_station   vulcanus                 hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  61 | Aquilo net SC 1808 CF 772 Ho 1708 LiPl 233 QP 0 rail 2 reac 1 gen 0 cells 593 | QP made 1848 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  62 | Aquilo net SC 1792 CF 732 Ho 1696 LiPl 214 QP 0 rail 2 reac 1 gen 0 cells 596 | QP made 1894 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   railgun-turret: 6 made after 63 min; circuit condition back on (machine stops)
+min  63 | Aquilo net SC 1728 CF 696 Ho 1680 LiPl 236 QP 0 rail 3 reac 1 gen 0 cells 600 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 130 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  64 | Aquilo net SC 1728 CF 696 Ho 1680 LiPl 236 QP 0 rail 3 reac 1 gen 0 cells 600 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 130 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1771 rail 0 reac 0 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  65 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 130 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    waiting_at_station   aquilo                   hub SC 2228 CF 696 Ho 1579 rail 1 reac 1 gen 0 cells 69
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  66 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 130 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  67 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 130 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  68 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 131 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-aquilo             hub SC 2228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  69 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 131 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          gleba-fulgora            hub SC 2228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  70 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 133 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    waiting_at_station   fulgora                  hub SC 2228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  71 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 133 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3228 CF 696 Ho 1579 rail 2 reac 1 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  72 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels -2
+      Victoria waiting_at_station   nauvis                   ghosts 4 tiles 0 | rockets launched on Nauvis 134 | fusion generators working 0 | game.finished=false | missing: fusion-reactor=1 railgun-turret=3
+      aquilo    waiting_at_station   nauvis                   hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 80
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  73 | Aquilo net SC 2000 CF 1000 Ho 1872 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  74 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   vulcanus                 hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  75 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  76 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  77 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  78 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  79 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   aquilo                   hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  80 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  81 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 140 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  82 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   gleba                    hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  83 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   gleba                    hub SC 3228 CF 696 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  84 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-fulgora            hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  85 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 94 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 36
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  86 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   nauvis                   hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  87 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 142 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  88 | Aquilo net SC 272 CF 304 Ho 320 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 142 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  89 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 143 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  90 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 1 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 143 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  91 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 0 reac 0 gen 0 cells 569 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 143 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  92 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 143 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   aquilo                   hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  93 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  94 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  95 | Aquilo net SC 0 CF 0 Ho 0 LiPl 236 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   gleba                    hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  96 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-fulgora            hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  97 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  98 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  99 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 100 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 101 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 102 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 103 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   aquilo                   hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 104 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 105 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 106 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   gleba                    hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 107 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-fulgora            hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 108 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 146 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-fulgora            hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 109 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 147 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 110 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 147 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   nauvis                   hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 111 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 112 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 113 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 114 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 115 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 116 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   aquilo                   hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 117 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 118 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-aquilo             hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 119 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 150 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   gleba                    hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 120 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 150 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          gleba-fulgora            hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 121 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 150 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    waiting_at_station   fulgora                  hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 122 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1920 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      Victoria waiting_at_station   nauvis                   ghosts 1 tiles 0 | rockets launched on Nauvis 150 | fusion generators working 8 | game.finished=false | missing: railgun-turret=1
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3228 CF 1196 Ho 1579 rail 0 reac 0 gen 0 cells 30
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0

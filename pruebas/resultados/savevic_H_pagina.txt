@@ -1,0 +1,959 @@
+   (variant C) superconductor request on ship aquilo raised to 2500
+1. ship aquilo: carbon-fiber 1000 from gleba added; parts group from aquilo added
+2. ship Aquilo 2 left paused at Nauvis
+3b. railgun turret machine: 8 quality modules taken out
+3. Aquilo machine railgun-turret @-49.5,61.5: circuit condition removed
+3. Aquilo machine fusion-reactor @-57.5,67.5: circuit condition removed
+3. Aquilo machine fusion-generator @-49.5,67.5: circuit condition removed
+3c. 4 cryogenic science plants stopped until the parts are made
+4. Nauvis landing pad: parts group from aquilo added
+5. Victoria platform created at Nauvis; blueprint import=0
+   Victoria state at min 0.0: waiting_at_station (location nauvis, last visited nauvis) | game.finished=false
+   ghosts: 1105 entities, 3166 tiles; schedule nauvis-gleba-aquilo-solar-system-edge
+min   1 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 1: turbines 16.4 MW, machines 10.0 MW | ice +0/-0 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +0/-0 | solid-fuel +0/-0 | water +0/-0 | steam +0/-0 | ammonia +0/-0 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+100
+      Victoria waiting_at_station   nauvis                   ghosts 1101 tiles 2819 | rockets launched on Nauvis 14 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 cargo-bay=4 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   2 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 2: turbines 11.4 MW, machines 8.0 MW | ice +250/-274 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +8/-10 | solid-fuel +40/-40 | water +1080/-907 | steam +7072/-7070 | ammonia +2500/-2465 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+280
+      Victoria waiting_at_station   nauvis                   ghosts 1096 tiles 2158 | rockets launched on Nauvis 30 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   3 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 3: turbines 13.6 MW, machines 8.9 MW | ice +615/-596 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +18/-20 | solid-fuel +100/-100 | water +1420/-1339 | steam +8396/-8396 | ammonia +6150/-6155 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+460
+      Victoria waiting_at_station   nauvis                   ghosts 1091 tiles 1246 | rockets launched on Nauvis 40 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   4 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 4: turbines 15.2 MW, machines 9.5 MW | ice +855/-867 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +27/-23 | solid-fuel +136/-140 | water +1520/-1642 | steam +9420/-9420 | ammonia +8550/-8560 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+640
+      Victoria waiting_at_station   nauvis                   ghosts 1091 tiles 696 | rockets launched on Nauvis 56 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    waiting_at_station   fulgora                  hub SC 2000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   5 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 5: turbines 15.4 MW, machines 9.6 MW | ice +820/-790 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +25/-27 | solid-fuel +152/-140 | water +1660/-1650 | steam +9503/-9513 | ammonia +8200/-8755 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+820 asteroid-collector+2 thruster+2
+      Victoria waiting_at_station   nauvis                   ghosts 1089 tiles 29 | rockets launched on Nauvis 70 | fusion generators working 0 | game.finished=false | missing: arithmetic-combinator=4 assembling-machine-3=14 asteroid-collector=10 beacon=9 bulk-inserter=177 chemical-plant=8 constant-combinator=2 crusher=12 cryogenic-plant=3 decider-combinator=5 foundry=6 fusion-generator=8 fusion-reactor=2 gun-turret=81 long-handed-inserter=18 pipe-to-ground=18 pipe=131 pum
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   6 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 26
+      AQUILO min 6: turbines 12.5 MW, machines 8.4 MW | ice +470/-508 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +16/-16 | solid-fuel +56/-70 | water +1040/-1125 | steam +7754/-7746 | ammonia +4700/-4145 | fluoroketone-cold +0/-0 | power problems: none
+      Victoria: ammo targets divided by 5 in its constant combinator
+      Nauvis made since start: space-platform-foundation+1000 gun-turret+6 rocket-turret+5 asteroid-collector+7 thruster+6 crusher+4
+      Victoria waiting_at_station   nauvis                   ghosts 907 tiles 0 | rockets launched on Nauvis 79 | fusion generators working 0 | game.finished=false | missing: bulk-inserter=177 fusion-generator=8 fusion-reactor=2 gun-turret=81 pipe=129 railgun-turret=6 turbo-transport-belt=408 turbo-underground-belt=96
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   7 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 8
+      AQUILO min 7: turbines 14.5 MW, machines 9.3 MW | ice +735/-710 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +21/-17 | solid-fuel +128/-120 | water +1580/-1495 | steam +8959/-8963 | ammonia +7350/-7485 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+1180 gun-turret+16 rocket-turret+7 asteroid-collector+10 thruster+9 crusher+9
+      Victoria waiting_at_station   nauvis                   ghosts 648 tiles 0 | rockets launched on Nauvis 89 | fusion generators working 0 | game.finished=false | missing: bulk-inserter=2 fusion-generator=8 fusion-reactor=2 gun-turret=30 pipe=129 railgun-turret=6 turbo-transport-belt=391 turbo-underground-belt=80
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   8 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 8: turbines 11.8 MW, machines 7.9 MW | ice +370/-399 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +13/-21 | solid-fuel +44/-60 | water +1080/-1032 | steam +7324/-7318 | ammonia +3700/-3510 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+1360 gun-turret+25 rocket-turret+8 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 282 tiles 0 | rockets launched on Nauvis 95 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=20 railgun-turret=6 turbo-transport-belt=246
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   9 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 9: turbines 14.3 MW, machines 9.0 MW | ice +735/-715 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +22/-16 | solid-fuel +120/-120 | water +1480/-1485 | steam +8854/-8857 | ammonia +7350/-7380 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+1540 gun-turret+34 rocket-turret+10 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  10 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 10: turbines 14.5 MW, machines 9.1 MW | ice +795/-790 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +25/-25 | solid-fuel +128/-130 | water +1520/-1544 | steam +8946/-8944 | ammonia +7950/-7970 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+1720 gun-turret+44 rocket-turret+12 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  11 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 11: turbines 14.9 MW, machines 9.3 MW | ice +810/-812 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +25/-24 | solid-fuel +136/-130 | water +1820/-1570 | steam +9209/-9212 | ammonia +8100/-8075 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+1900 gun-turret+53 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 100 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  12 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 12: turbines 13.0 MW, machines 8.5 MW | ice +550/-553 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +17/-18 | solid-fuel +88/-90 | water +920/-1253 | steam +8031/-8028 | ammonia +5500/-5520 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+2080 gun-turret+63 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 32 tiles 0 | rockets launched on Nauvis 101 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 gun-turret=16 railgun-turret=6
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  13 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 13: turbines 12.6 MW, machines 8.4 MW | ice +495/-496 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +15/-15 | solid-fuel +84/-80 | water +1260/-1178 | steam +7788/-7791 | ammonia +4950/-4960 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+2260 gun-turret+72 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  14 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 14: turbines 16.2 MW, machines 9.7 MW | ice +1005/-989 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +31/-31 | solid-fuel +171/-170 | water +1900/-1851 | steam +10019/-10026 | ammonia +10050/-10480 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+2440 gun-turret+81 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2873 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  15 | Aquilo net SC 1288 CF 72 Ho 844 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 519 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 15: turbines 15.6 MW, machines 9.7 MW | ice +350/-381 | lithium-plate +0/-0 | cryogenic-science-pack +0/-0 | rocket-fuel +10/-15 | solid-fuel +45/-50 | water +920/-1215 | steam +9659/-9673 | ammonia +3500/-3060 | fluoroketone-cold +0/-0 | power problems: none
+      Nauvis made since start: space-platform-foundation+2620 gun-turret+90 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 781 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  16 | Aquilo net SC 1628 CF 528 Ho 824 LiPl 1073 QP 0 rail 0 reac 0 gen 0 cells 523 | QP made 22 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 16: turbines 131.7 MW, machines 73.1 MW | ice +2020/-1988 | lithium-plate +67/-129 | cryogenic-science-pack +0/-0 | rocket-fuel +58/-78 | solid-fuel +345/-333 | water +7780/-9737 | steam +81378/-81417 | ammonia +20200/-21590 | fluoroketone-cold +0/-195 | power problems: none
+      Nauvis made since start: space-platform-foundation+2800 gun-turret+100 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 629 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  17 | Aquilo net SC 1612 CF 632 Ho 812 LiPl 1011 QP 0 rail 0 reac 0 gen 0 cells 526 | QP made 62 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 17: turbines 143.2 MW, machines 99.7 MW | ice +3430/-3390 | lithium-plate +72/-126 | cryogenic-science-pack +0/-0 | rocket-fuel +126/-103 | solid-fuel +695/-677 | water +10520/-12113 | steam +88634/-88614 | ammonia +34300/-42660 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+2954 gun-turret+109 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 585 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  18 | Aquilo net SC 1568 CF 584 Ho 792 LiPl 938 QP 0 rail 0 reac 0 gen 0 cells 531 | QP made 108 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 18: turbines 108.8 MW, machines 85.2 MW | ice +3435/-3422 | lithium-plate +71/-145 | cryogenic-science-pack +0/-0 | rocket-fuel +79/-86 | solid-fuel +448/-452 | water +9300/-8879 | steam +67293/-67298 | ammonia +34350/-28725 | fluoroketone-cold +0/-235 | power problems: none
+      Nauvis made since start: space-platform-foundation+3046 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 585 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  19 | Aquilo net SC 1488 CF 560 Ho 780 LiPl 892 QP -2 rail 0 reac 0 gen 0 cells 535 | QP made 150 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 19: turbines 104.2 MW, machines 81.4 MW | ice +2285/-2378 | lithium-plate +70/-128 | cryogenic-science-pack +0/-0 | rocket-fuel +55/-46 | solid-fuel +276/-294 | water +8660/-7798 | steam +64488/-64473 | ammonia +22850/-18730 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3097 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 585 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  20 | Aquilo net SC 1428 CF 520 Ho 764 LiPl 810 QP 0 rail 0 reac 0 gen 0 cells 539 | QP made 190 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 20: turbines 100.7 MW, machines 79.5 MW | ice +1535/-1550 | lithium-plate +72/-114 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-39 | solid-fuel +252/-243 | water +8200/-7330 | steam +62305/-62315 | ammonia +15350/-15860 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3127 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   gleba                    hub SC 585 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  21 | Aquilo net SC 1328 CF 480 Ho 748 LiPl 799 QP 0 rail 0 reac 0 gen 1 cells 544 | QP made 230 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 21: turbines 98.2 MW, machines 78.4 MW | ice +1305/-1400 | lithium-plate +72/-71 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-38 | solid-fuel +180/-192 | water +8040/-6927 | steam +60777/-60770 | ammonia +13050/-12635 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3141 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-fulgora            hub SC 585 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  22 | Aquilo net SC 1284 CF 428 Ho 736 LiPl 800 QP -2 rail 0 reac 0 gen 1 cells 548 | QP made 272 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 22: turbines 99.0 MW, machines 79.3 MW | ice +1385/-1392 | lithium-plate +72/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +35/-42 | solid-fuel +232/-212 | water +7020/-7073 | steam +61236/-61237 | ammonia +13850/-14120 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3157 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   fulgora                  hub SC 585 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  23 | Aquilo net SC 1264 CF 384 Ho 720 LiPl 780 QP -2 rail 0 reac 0 gen 1 cells 553 | QP made 316 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 23: turbines 100.6 MW, machines 80.7 MW | ice +1965/-1902 | lithium-plate +70/-75 | cryogenic-science-pack +0/-0 | rocket-fuel +54/-46 | solid-fuel +300/-305 | water +7560/-7621 | steam +62216/-62221 | ammonia +19650/-19615 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 102 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2585 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  24 | Aquilo net SC 1248 CF 344 Ho 704 LiPl 786 QP 0 rail 0 reac 0 gen 1 cells 557 | QP made 358 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      AQUILO min 24: turbines 98.0 MW, machines 79.5 MW | ice +1805/-1769 | lithium-plate +72/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-48 | solid-fuel +280/-281 | water +7360/-7363 | steam +60635/-60633 | ammonia +18050/-18125 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 105 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   nauvis                   hub SC 2585 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  25 | Aquilo net SC 1200 CF 316 Ho 688 LiPl 797 QP 0 rail 0 reac 0 gen 1 cells 561 | QP made 398 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 25: turbines 96.7 MW, machines 78.4 MW | ice +1505/-1517 | lithium-plate +69/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-36 | solid-fuel +209/-230 | water +7240/-7030 | steam +59805/-59798 | ammonia +15050/-14765 | fluoroketone-cold +0/-280 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 108 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2585 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  26 | Aquilo net SC 1148 CF 252 Ho 672 LiPl 794 QP 0 rail 1 reac 0 gen 1 cells 566 | QP made 438 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 26: turbines 101.5 MW, machines 79.3 MW | ice +1735/-1694 | lithium-plate +75/-79 | cryogenic-science-pack +0/-0 | rocket-fuel +46/-49 | solid-fuel +286/-270 | water +7280/-7525 | steam +62756/-62761 | ammonia +17350/-17700 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2585 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  27 | Aquilo net SC 1032 CF 212 Ho 660 LiPl 789 QP -2 rail 1 reac 0 gen 2 cells 570 | QP made 480 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 27: turbines 98.9 MW, machines 77.6 MW | ice +1055/-1122 | lithium-plate +72/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +27/-29 | solid-fuel +161/-160 | water +6800/-6817 | steam +61173/-61177 | ammonia +10550/-10710 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   vulcanus                 hub SC 2584 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  28 | Aquilo net SC 1008 CF 160 Ho 644 LiPl 777 QP -2 rail 1 reac 0 gen 2 cells 575 | QP made 524 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 28: turbines 96.2 MW, machines 78.2 MW | ice +1525/-1526 | lithium-plate +70/-83 | cryogenic-science-pack +0/-0 | rocket-fuel +39/-44 | solid-fuel +232/-229 | water +7020/-7002 | steam +59522/-59521 | ammonia +15250/-15070 | fluoroketone-cold +0/-230 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2584 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  29 | Aquilo net SC 988 CF 116 Ho 632 LiPl 774 QP 0 rail 1 reac 0 gen 2 cells 579 | QP made 566 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 29: turbines 97.1 MW, machines 78.6 MW | ice +1660/-1644 | lithium-plate +70/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +46/-40 | solid-fuel +249/-260 | water +7240/-7208 | steam +60087/-60086 | ammonia +16600/-16680 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 110 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2584 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  30 | Aquilo net SC 912 CF 76 Ho 612 LiPl 764 QP 0 rail 1 reac 0 gen 3 cells 582 | QP made 606 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 30: turbines 96.7 MW, machines 78.2 MW | ice +1400/-1401 | lithium-plate +73/-74 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-39 | solid-fuel +228/-220 | water +6880/-6984 | steam +59842/-59842 | ammonia +14000/-14475 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 111 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 2584 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  31 | Aquilo net SC 848 CF 56 Ho 596 LiPl 785 QP -2 rail 0 reac 0 gen 0 cells 570 | QP made 648 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 31: turbines 99.9 MW, machines 78.2 MW | ice +1465/-1510 | lithium-plate +71/-73 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-38 | solid-fuel +199/-209 | water +7340/-7130 | steam +61809/-61802 | ammonia +14650/-13695 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 111 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 1808 CF 60 Ho 208 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  32 | Aquilo net SC 1260 CF 680 Ho 1428 LiPl 782 QP 0 rail 0 reac 0 gen 0 cells 474 | QP made 690 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 32: turbines 142.5 MW, machines 93.1 MW | ice +2235/-2148 | lithium-plate +71/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +64/-87 | solid-fuel +395/-370 | water +8620/-10562 | steam +88124/-88150 | ammonia +22350/-23860 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 1176 CF 32 Ho 0 rail 1 reac 0 gen 3 cells 17
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  33 | Aquilo net SC 2400 CF 884 Ho 1524 LiPl 767 QP -4 rail 1 reac 0 gen 0 cells 479 | QP made 734 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 33: turbines 154.3 MW, machines 89.3 MW | ice +3430/-3378 | lithium-plate +73/-75 | cryogenic-science-pack +0/-0 | rocket-fuel +115/-92 | solid-fuel +605/-620 | water +10220/-12547 | steam +95475/-95472 | ammonia +34300/-38940 | fluoroketone-cold +0/-290 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   aquilo                   hub SC 788 CF 24 Ho 0 rail 1 reac 0 gen 3 cells 17
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  34 | Aquilo net SC 2436 CF 884 Ho 1556 LiPl 772 QP 0 rail 1 reac 0 gen 1 cells 483 | QP made 774 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 34: turbines 127.6 MW, machines 92.1 MW | ice +3430/-3407 | lithium-plate +69/-74 | cryogenic-science-pack +0/-0 | rocket-fuel +86/-84 | solid-fuel +464/-469 | water +9480/-10146 | steam +78963/-78948 | ammonia +34300/-29655 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 788 CF 4 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  35 | Aquilo net SC 2408 CF 848 Ho 1540 LiPl 765 QP -2 rail 1 reac 0 gen 1 cells 487 | QP made 816 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 35: turbines 104.8 MW, machines 82.7 MW | ice +2600/-2621 | lithium-plate +72/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +71/-73 | solid-fuel +414/-400 | water +8960/-8382 | steam +64829/-64832 | ammonia +26000/-25570 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 788 CF 4 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  36 | Aquilo net SC 2276 CF 804 Ho 1520 LiPl 750 QP -2 rail 1 reac 1 gen 1 cells 492 | QP made 858 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 36: turbines 98.1 MW, machines 78.5 MW | ice +1535/-1646 | lithium-plate +73/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-39 | solid-fuel +209/-220 | water +8440/-7067 | steam +60673/-60668 | ammonia +15350/-14365 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-aquilo             hub SC 788 CF 4 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  37 | Aquilo net SC 2116 CF 788 Ho 1508 LiPl 774 QP -2 rail 1 reac 1 gen 2 cells 496 | QP made 902 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 37: turbines 102.7 MW, machines 78.5 MW | ice +1465/-1501 | lithium-plate +71/-70 | cryogenic-science-pack +0/-0 | rocket-fuel +39/-37 | solid-fuel +229/-230 | water +8160/-7402 | steam +63529/-63530 | ammonia +14650/-14990 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   gleba                    hub SC 788 CF 4 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  38 | Aquilo net SC 2044 CF 736 Ho 1492 LiPl 762 QP 0 rail 1 reac 1 gen 2 cells 501 | QP made 942 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 38: turbines 98.2 MW, machines 74.7 MW | ice +1540/-1593 | lithium-plate +70/-79 | cryogenic-science-pack +0/-0 | rocket-fuel +44/-43 | solid-fuel +224/-229 | water +8340/-7176 | steam +60764/-60752 | ammonia +15400/-14930 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          gleba-fulgora            hub SC 788 CF 1004 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  39 | Aquilo net SC 2024 CF 692 Ho 1480 LiPl 756 QP -2 rail 1 reac 1 gen 2 cells 505 | QP made 984 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 39: turbines 89.5 MW, machines 72.0 MW | ice +1330/-1386 | lithium-plate +73/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-37 | solid-fuel +200/-203 | water +7640/-6534 | steam +55341/-55343 | ammonia +13300/-13310 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   fulgora                  hub SC 788 CF 1004 Ho 0 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  40 | Aquilo net SC 1980 CF 652 Ho 1464 LiPl 756 QP -2 rail 1 reac 1 gen 2 cells 509 | QP made 1026 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 40: turbines 89.3 MW, machines 72.6 MW | ice +1405/-1394 | lithium-plate +70/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +39/-45 | solid-fuel +236/-213 | water +6420/-6574 | steam +55240/-55242 | ammonia +14050/-14230 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2788 CF 1004 Ho 1000 rail 1 reac 0 gen 3 cells 117
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  41 | Aquilo net SC 1832 CF 580 Ho 1448 LiPl 750 QP 0 rail 2 reac 1 gen 3 cells 514 | QP made 1070 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 41: turbines 95.8 MW, machines 73.3 MW | ice +1585/-1595 | lithium-plate +84/-75 | cryogenic-science-pack +0/-0 | rocket-fuel +47/-41 | solid-fuel +220/-244 | water +7340/-7123 | steam +59239/-59239 | ammonia +15850/-15635 | fluoroketone-cold +0/-290 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 113 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    waiting_at_station   nauvis                   hub SC 2788 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  42 | Aquilo net SC 1812 CF 536 Ho 1432 LiPl 771 QP 0 rail 2 reac 1 gen 3 cells 517 | QP made 1110 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 42: turbines 91.3 MW, machines 73.5 MW | ice +1565/-1526 | lithium-plate +92/-74 | cryogenic-science-pack +0/-0 | rocket-fuel +44/-43 | solid-fuel +252/-244 | water +6720/-6849 | steam +56499/-56500 | ammonia +15650/-15960 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 16 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2788 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  43 | Aquilo net SC 1792 CF 520 Ho 1416 LiPl 809 QP 0 rail 2 reac 1 gen 3 cells 522 | QP made 1152 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 43: turbines 89.0 MW, machines 72.3 MW | ice +1295/-1307 | lithium-plate +96/-73 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-36 | solid-fuel +196/-192 | water +6460/-6457 | steam +55071/-55075 | ammonia +12950/-12800 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   vulcanus                 hub SC 2788 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  44 | Aquilo net SC 1668 CF 476 Ho 1404 LiPl 832 QP 0 rail 2 reac 1 gen 4 cells 526 | QP made 1194 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 44: turbines 90.9 MW, machines 72.3 MW | ice +1120/-1154 | lithium-plate +96/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-36 | solid-fuel +172/-173 | water +6400/-6471 | steam +56217/-56216 | ammonia +11200/-11445 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   vulcanus                 hub SC 2781 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  45 | Aquilo net SC 1648 CF 424 Ho 1388 LiPl 851 QP 0 rail 2 reac 1 gen 4 cells 530 | QP made 1238 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 45: turbines 90.1 MW, machines 72.3 MW | ice +1300/-1342 | lithium-plate +92/-70 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-38 | solid-fuel +184/-193 | water +6640/-6524 | steam +55742/-55734 | ammonia +13000/-12615 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2781 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  46 | Aquilo net SC 1628 CF 384 Ho 1372 LiPl 855 QP 0 rail 2 reac 1 gen 4 cells 535 | QP made 1278 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 46: turbines 88.8 MW, machines 72.7 MW | ice +1350/-1359 | lithium-plate +92/-79 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-36 | solid-fuel +212/-203 | water +6560/-6492 | steam +54924/-54926 | ammonia +13500/-13545 | fluoroketone-cold +0/-220 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  47 | Aquilo net SC 1560 CF 344 Ho 1360 LiPl 888 QP 0 rail 2 reac 1 gen 4 cells 539 | QP made 1318 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 47: turbines 88.9 MW, machines 72.7 MW | ice +1340/-1343 | lithium-plate +100/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-44 | solid-fuel +207/-223 | water +6440/-6599 | steam +54995/-55005 | ammonia +13400/-14350 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 1004 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-generator: 8 normal made after 47 min; circuit condition back on (machine stops)
+min  48 | Aquilo net SC 1940 CF 272 Ho 1556 LiPl 901 QP -2 rail 2 reac 0 gen 5 cells 544 | QP made 1360 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 48: turbines 95.0 MW, machines 73.8 MW | ice +1525/-1516 | lithium-plate +98/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +43/-36 | solid-fuel +229/-214 | water +6980/-6929 | steam +58793/-58793 | ammonia +15250/-14290 | fluoroketone-cold +0/-325 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   aquilo                   hub SC 2277 CF 420 Ho 784 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  49 | Aquilo net SC 2336 CF 812 Ho 1636 LiPl 937 QP 0 rail 0 reac 0 gen 5 cells 548 | QP made 1404 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 49: turbines 142.0 MW, machines 88.7 MW | ice +1810/-1799 | lithium-plate +91/-70 | cryogenic-science-pack +0/-0 | rocket-fuel +58/-80 | solid-fuel +336/-323 | water +8480/-10378 | steam +87789/-87804 | ammonia +18100/-20870 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   aquilo                   hub SC 1689 CF 300 Ho 568 rail 1 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  50 | Aquilo net SC 2492 CF 916 Ho 1752 LiPl 960 QP 0 rail 0 reac 0 gen 5 cells 552 | QP made 1446 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 50: turbines 137.8 MW, machines 91.2 MW | ice +3430/-3176 | lithium-plate +94/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +120/-102 | solid-fuel +609/-623 | water +10340/-11622 | steam +85225/-85212 | ammonia +34300/-38985 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1689 CF 292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  51 | Aquilo net SC 2464 CF 872 Ho 1736 LiPl 969 QP 0 rail 0 reac 0 gen 5 cells 557 | QP made 1486 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 51: turbines 104.2 MW, machines 80.7 MW | ice +3430/-3351 | lithium-plate +98/-71 | cryogenic-science-pack +0/-0 | rocket-fuel +94/-94 | solid-fuel +527/-503 | water +9740/-8949 | steam +64490/-64487 | ammonia +34300/-32175 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1689 CF 292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  52 | Aquilo net SC 2444 CF 828 Ho 1724 LiPl 997 QP 0 rail 0 reac 0 gen 5 cells 561 | QP made 1528 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 52: turbines 88.8 MW, machines 73.0 MW | ice +1665/-1794 | lithium-plate +100/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-36 | solid-fuel +156/-173 | water +8040/-6341 | steam +54914/-54903 | ammonia +16650/-11300 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 117 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-aquilo             hub SC 1689 CF 292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  53 | Aquilo net SC 2428 CF 788 Ho 1708 LiPl 1006 QP -2 rail 0 reac 0 gen 5 cells 566 | QP made 1572 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 53: turbines 89.1 MW, machines 72.5 MW | ice +1445/-1457 | lithium-plate +86/-75 | cryogenic-science-pack +0/-0 | rocket-fuel +41/-39 | solid-fuel +228/-222 | water +7320/-6607 | steam +55077/-55083 | ammonia +14450/-14625 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 118 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   gleba                    hub SC 1689 CF 292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-reactor: 2 normal made after 54 min; circuit condition back on (machine stops)
+min  54 | Aquilo net SC 2332 CF 736 Ho 1692 LiPl 1019 QP 0 rail 0 reac 1 gen 5 cells 570 | QP made 1614 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 54: turbines 89.3 MW, machines 73.0 MW | ice +1425/-1411 | lithium-plate +96/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-44 | solid-fuel +216/-224 | water +6500/-6624 | steam +55247/-55244 | ammonia +14250/-14555 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 118 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          gleba-fulgora            hub SC 1689 CF 1292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  55 | Aquilo net SC 2132 CF 696 Ho 1676 LiPl 1073 QP 0 rail 1 reac 1 gen 5 cells 573 | QP made 1654 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 55: turbines 96.4 MW, machines 72.5 MW | ice +1195/-1283 | lithium-plate +101/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-32 | solid-fuel +168/-174 | water +7000/-6810 | steam +59603/-59603 | ammonia +11950/-11485 | fluoroketone-cold +0/-280 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 118 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   fulgora                  hub SC 1689 CF 1292 Ho 560 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  56 | Aquilo net SC 2112 CF 656 Ho 1660 LiPl 1091 QP -2 rail 1 reac 1 gen 5 cells 578 | QP made 1696 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 56: turbines 93.6 MW, machines 73.4 MW | ice +1670/-1610 | lithium-plate +98/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-47 | solid-fuel +268/-263 | water +7040/-7087 | steam +57871/-57869 | ammonia +16700/-17140 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 118 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3249 CF 1292 Ho 1000 rail 3 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  57 | Aquilo net SC 2088 CF 604 Ho 1648 LiPl 1094 QP -2 rail 1 reac 1 gen 5 cells 582 | QP made 1740 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 57: turbines 86.3 MW, machines 71.1 MW | ice +995/-1063 | lithium-plate +82/-70 | cryogenic-science-pack +0/-0 | rocket-fuel +29/-36 | solid-fuel +128/-143 | water +6100/-6039 | steam +53392/-53387 | ammonia +9950/-9470 | fluoroketone-cold +0/-190 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 15 tiles 0 | rockets launched on Nauvis 118 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=2 railgun-turret=5
+      aquilo    waiting_at_station   nauvis                   hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  58 | Aquilo net SC 2068 CF 560 Ho 1632 LiPl 1114 QP 0 rail 1 reac 1 gen 5 cells 587 | QP made 1782 | Nauvis net rail 0 reac 0 gen 3 cells 100 barrels 0
+      AQUILO min 58: turbines 86.9 MW, machines 72.0 MW | ice +1090/-1124 | lithium-plate +99/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +30/-35 | solid-fuel +180/-173 | water +6120/-6225 | steam +53751/-53758 | ammonia +10900/-11685 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 11 tiles 0 | rockets launched on Nauvis 126 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  59 | Aquilo net SC 2048 CF 520 Ho 1620 LiPl 1136 QP 0 rail 1 reac 1 gen 5 cells 591 | QP made 1822 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 59: turbines 92.2 MW, machines 73.7 MW | ice +1895/-1831 | lithium-plate +96/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +55/-41 | solid-fuel +288/-283 | water +7100/-7104 | steam +57047/-57043 | ammonia +18950/-18265 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 11 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 0 | game.finished=false | missing: fusion-generator=8 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  60 | Aquilo net SC 2028 CF 476 Ho 1600 LiPl 1160 QP -2 rail 1 reac 1 gen 5 cells 595 | QP made 1864 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 60: turbines 88.2 MW, machines 72.6 MW | ice +1335/-1331 | lithium-plate +100/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-40 | solid-fuel +212/-203 | water +6400/-6457 | steam +54577/-54579 | ammonia +13350/-13460 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   vulcanus                 hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   railgun-turret: 6 normal made after 61 min; circuit condition back on (machine stops)
+min  61 | Aquilo net SC 1956 CF 432 Ho 1584 LiPl 1184 QP 0 rail 2 reac 1 gen 5 cells 600 | QP made 1908 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 61: turbines 90.1 MW, machines 72.4 MW | ice +1135/-1161 | lithium-plate +85/-75 | cryogenic-science-pack +0/-0 | rocket-fuel +31/-34 | solid-fuel +168/-174 | water +6460/-6423 | steam +55733/-55735 | ammonia +11350/-11585 | fluoroketone-cold +0/-290 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  62 | Aquilo net SC 1936 CF 388 Ho 1572 LiPl 1205 QP -2 rail 2 reac 1 gen 5 cells 604 | QP made 1950 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 62: turbines 90.7 MW, machines 73.3 MW | ice +1455/-1448 | lithium-plate +99/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-41 | solid-fuel +237/-233 | water +6560/-6758 | steam +56080/-56082 | ammonia +14550/-15180 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          gleba-aquilo             hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  63 | Aquilo net SC 1920 CF 348 Ho 1556 LiPl 1226 QP 0 rail 2 reac 1 gen 5 cells 609 | QP made 1990 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 63: turbines 90.1 MW, machines 72.6 MW | ice +1445/-1475 | lithium-plate +98/-71 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-42 | solid-fuel +195/-203 | water +6820/-6577 | steam +55774/-55764 | ammonia +14450/-13350 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          gleba-aquilo             hub SC 3249 CF 1292 Ho 1000 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  64 | Aquilo net SC 1892 CF 296 Ho 1544 LiPl 1242 QP -2 rail 1 reac 0 gen 5 cells 613 | QP made 2032 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 64: turbines 89.2 MW, machines 72.9 MW | ice +1445/-1429 | lithium-plate +92/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +41/-40 | solid-fuel +228/-223 | water +6700/-6615 | steam +55159/-55162 | ammonia +14450/-14625 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   aquilo                   hub SC 3141 CF 668 Ho 788 rail 0 reac 0 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  65 | Aquilo net SC 1956 CF 736 Ho 1720 LiPl 1258 QP -2 rail 0 reac 0 gen 0 cells 617 | QP made 2074 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 65: turbines 122.1 MW, machines 85.6 MW | ice +1580/-1576 | lithium-plate +94/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +51/-70 | solid-fuel +284/-282 | water +7760/-8950 | steam +75506/-75531 | ammonia +15800/-18185 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   aquilo                   hub SC 2989 CF 0 Ho 516 rail 1 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  66 | Aquilo net SC 2116 CF 1504 Ho 1992 LiPl 1278 QP -2 rail 0 reac 0 gen 0 cells 622 | QP made 2118 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 66: turbines 144.3 MW, machines 88.8 MW | ice +3395/-3202 | lithium-plate +99/-83 | cryogenic-science-pack +0/-0 | rocket-fuel +117/-91 | solid-fuel +620/-614 | water +10200/-11976 | steam +89269/-89265 | ammonia +33950/-38805 | fluoroketone-cold +0/-230 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   aquilo                   hub SC 2989 CF 0 Ho 512 rail 2 reac 1 gen 0 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  67 | Aquilo net SC 2088 CF 1476 Ho 1988 LiPl 1324 QP 0 rail 0 reac 0 gen 0 cells 625 | QP made 2158 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 67: turbines 105.5 MW, machines 84.6 MW | ice +3200/-3230 | lithium-plate +99/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +75/-86 | solid-fuel +384/-393 | water +9220/-8476 | steam +65265/-65247 | ammonia +32000/-24925 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          gleba-aquilo             hub SC 2989 CF 0 Ho 508 rail 2 reac 1 gen 5 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  68 | Aquilo net SC 2068 CF 1432 Ho 1972 LiPl 1335 QP 0 rail 0 reac 0 gen 0 cells 630 | QP made 2200 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 68: turbines 98.7 MW, machines 76.6 MW | ice +2630/-2616 | lithium-plate +92/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +78/-66 | solid-fuel +404/-413 | water +9200/-8154 | steam +61040/-61040 | ammonia +26300/-26215 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          gleba-aquilo             hub SC 2989 CF 0 Ho 508 rail 2 reac 1 gen 5 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  69 | Aquilo net SC 2052 CF 1392 Ho 1960 LiPl 1350 QP -2 rail 0 reac 0 gen 0 cells 634 | QP made 2242 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 69: turbines 87.8 MW, machines 71.9 MW | ice +1215/-1299 | lithium-plate +88/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-37 | solid-fuel +184/-182 | water +7400/-6331 | steam +54312/-54312 | ammonia +12150/-12080 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 1 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          gleba-fulgora            hub SC 2989 CF 0 Ho 508 rail 2 reac 1 gen 5 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  70 | Aquilo net SC 2028 CF 1340 Ho 1944 LiPl 1368 QP -2 rail 0 reac 0 gen 0 cells 638 | QP made 2286 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 70: turbines 86.0 MW, machines 71.5 MW | ice +1020/-1064 | lithium-plate +100/-78 | cryogenic-science-pack +0/-0 | rocket-fuel +29/-33 | solid-fuel +148/-153 | water +6040/-6070 | steam +53202/-53194 | ammonia +10200/-10195 | fluoroketone-cold +0/-230 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 128 | fusion generators working 0 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   fulgora                  hub SC 2989 CF 0 Ho 508 rail 2 reac 1 gen 5 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  71 | Aquilo net SC 2004 CF 1296 Ho 1928 LiPl 1388 QP 0 rail 0 reac 0 gen 0 cells 643 | QP made 2326 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 71: turbines 90.4 MW, machines 73.3 MW | ice +1670/-1627 | lithium-plate +100/-71 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-45 | solid-fuel +264/-263 | water +6900/-6887 | steam +55874/-55885 | ammonia +16700/-17095 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2989 CF 0 Ho 1508 rail 2 reac 1 gen 5 cells 67
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  72 | Aquilo net SC 1988 CF 1256 Ho 1912 LiPl 1409 QP -2 rail 0 reac 0 gen 0 cells 647 | QP made 2368 | Nauvis net rail 0 reac 0 gen 0 cells 80 barrels 0
+      AQUILO min 72: turbines 87.4 MW, machines 72.1 MW | ice +1150/-1226 | lithium-plate +98/-76 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-34 | solid-fuel +168/-163 | water +6480/-6205 | steam +54051/-54048 | ammonia +11500/-10950 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 8 tiles 0 | rockets launched on Nauvis 129 | fusion generators working 0 | game.finished=false | missing: fusion-generator=5 fusion-reactor=1 railgun-turret=2
+      aquilo    waiting_at_station   nauvis                   hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 47
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  73 | Aquilo net SC 1964 CF 1236 Ho 1896 LiPl 1441 QP -2 rail 0 reac 0 gen 0 cells 652 | QP made 2410 | Nauvis net rail 0 reac 0 gen 0 cells 50 barrels 0
+      AQUILO min 73: turbines 88.0 MW, machines 72.0 MW | ice +1260/-1222 | lithium-plate +85/-73 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-35 | solid-fuel +204/-193 | water +6020/-6391 | steam +54410/-54410 | ammonia +12600/-12955 | fluoroketone-cold +0/-185 | power problems: none
+      Victoria fully built at min 73
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 136 | fusion generators working 6 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  74 | Aquilo net SC 1944 CF 1184 Ho 1884 LiPl 1464 QP -2 rail 0 reac 0 gen 0 cells 656 | QP made 2454 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 74: turbines 89.8 MW, machines 72.9 MW | ice +1455/-1465 | lithium-plate +95/-78 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-45 | solid-fuel +216/-223 | water +6740/-6654 | steam +55541/-55540 | ammonia +14550/-14440 | fluoroketone-cold +0/-230 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 137 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  75 | Aquilo net SC 1924 CF 1144 Ho 1868 LiPl 1482 QP 0 rail 0 reac 0 gen 0 cells 660 | QP made 2494 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 75: turbines 88.8 MW, machines 72.0 MW | ice +1230/-1294 | lithium-plate +99/-66 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-31 | solid-fuel +180/-183 | water +6660/-6391 | steam +54915/-54909 | ammonia +12300/-12070 | fluoroketone-cold +0/-180 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 137 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   vulcanus                 hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  76 | Aquilo net SC 1904 CF 1104 Ho 1852 LiPl 1502 QP 0 rail 0 reac 0 gen 0 cells 665 | QP made 2536 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 76: turbines 90.3 MW, machines 73.4 MW | ice +1635/-1556 | lithium-plate +101/-81 | cryogenic-science-pack +0/-0 | rocket-fuel +46/-43 | solid-fuel +266/-253 | water +6520/-6837 | steam +55873/-55882 | ammonia +16350/-16675 | fluoroketone-cold +0/-225 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 137 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  77 | Aquilo net SC 1880 CF 1052 Ho 1840 LiPl 1514 QP 10 rail 0 reac 0 gen 0 cells 669 | QP made 2578 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 77: turbines 85.4 MW, machines 71.7 MW | ice +1185/-1213 | lithium-plate +86/-68 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-38 | solid-fuel +162/-183 | water +6140/-6184 | steam +52846/-52843 | ammonia +11850/-11810 | fluoroketone-cold +0/-185 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 138 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  78 | Aquilo net SC 1860 CF 1032 Ho 1820 LiPl 1543 QP 54 rail 0 reac 0 gen 0 cells 674 | QP made 2622 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 78: turbines 84.6 MW, machines 71.7 MW | ice +1245/-1283 | lithium-plate +97/-67 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-38 | solid-fuel +184/-182 | water +6300/-6134 | steam +52344/-52338 | ammonia +12450/-12180 | fluoroketone-cold +0/-150 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 138 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2989 CF 0 Ho 1508 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  79 | Aquilo net SC 1844 CF 1016 Ho 1808 LiPl 1601 QP 96 rail 0 reac 0 gen 0 cells 593 | QP made 2662 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 79: turbines 86.0 MW, machines 72.6 MW | ice +1565/-1515 | lithium-plate +100/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +45/-40 | solid-fuel +244/-242 | water +6480/-6516 | steam +53164/-53169 | ammonia +15650/-15770 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 138 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2833 CF 0 Ho 1320 rail 0 reac 0 gen 0 cells 15
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  80 | Aquilo net SC 2080 CF 988 Ho 2028 LiPl 1630 QP 136 rail 0 reac 0 gen 0 cells 596 | QP made 2704 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 80: turbines 130.7 MW, machines 92.2 MW | ice +1955/-1910 | lithium-plate +83/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +55/-68 | solid-fuel +311/-310 | water +8340/-9529 | steam +80799/-80823 | ammonia +19550/-19885 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  81 | Aquilo net SC 2088 CF 968 Ho 2144 LiPl 1654 QP 178 rail 0 reac 0 gen 0 cells 601 | QP made 2746 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 81: turbines 149.6 MW, machines 89.4 MW | ice +3040/-2943 | lithium-plate +82/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +106/-101 | solid-fuel +621/-589 | water +9920/-12105 | steam +92552/-92554 | ammonia +30400/-37570 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  82 | Aquilo net SC 2084 CF 952 Ho 2132 LiPl 1682 QP 222 rail 0 reac 0 gen 0 cells 605 | QP made 2788 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 82: turbines 113.5 MW, machines 92.1 MW | ice +3435/-3389 | lithium-plate +78/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +84/-79 | solid-fuel +427/-460 | water +9340/-9221 | steam +70212/-70197 | ammonia +34350/-28770 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  83 | Aquilo net SC 2056 CF 924 Ho 2116 LiPl 1696 QP 264 rail 0 reac 0 gen 0 cells 610 | QP made 2830 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 83: turbines 100.7 MW, machines 82.7 MW | ice +2660/-2739 | lithium-plate +76/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +71/-68 | solid-fuel +397/-390 | water +9120/-8081 | steam +62314/-62308 | ammonia +26600/-24975 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  84 | Aquilo net SC 2036 CF 904 Ho 2100 LiPl 1730 QP 304 rail 0 reac 0 gen 0 cells 614 | QP made 2870 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 84: turbines 92.3 MW, machines 78.5 MW | ice +1515/-1562 | lithium-plate +73/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-36 | solid-fuel +240/-229 | water +8300/-6756 | steam +57061/-57059 | ammonia +15150/-15075 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  85 | Aquilo net SC 2020 CF 888 Ho 2084 LiPl 1762 QP 346 rail 0 reac 0 gen 0 cells 618 | QP made 2912 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 85: turbines 86.3 MW, machines 72.6 MW | ice +1595/-1592 | lithium-plate +88/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +47/-45 | solid-fuel +240/-252 | water +7200/-6587 | steam +53371/-53372 | ammonia +15950/-16225 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 139 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   gleba                    hub SC 2685 CF 0 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  86 | Aquilo net SC 1996 CF 860 Ho 2068 LiPl 1792 QP 390 rail 0 reac 0 gen 0 cells 623 | QP made 2956 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 86: turbines 83.2 MW, machines 71.6 MW | ice +1325/-1340 | lithium-plate +92/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-41 | solid-fuel +192/-191 | water +6300/-6098 | steam +51486/-51478 | ammonia +13250/-12655 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  87 | Aquilo net SC 1976 CF 840 Ho 2056 LiPl 1831 QP 432 rail 0 reac 0 gen 0 cells 627 | QP made 2998 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 87: turbines 80.9 MW, machines 70.6 MW | ice +860/-930 | lithium-plate +88/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +23/-30 | solid-fuel +128/-131 | water +5720/-5653 | steam +50030/-50035 | ammonia +8600/-8885 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  88 | Aquilo net SC 1956 CF 824 Ho 2040 LiPl 1871 QP 472 rail 0 reac 0 gen 0 cells 632 | QP made 3038 | Nauvis net rail 0 reac 0 gen 0 cells 82 barrels 0
+      AQUILO min 88: turbines 85.7 MW, machines 72.5 MW | ice +1590/-1535 | lithium-plate +101/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +45/-43 | solid-fuel +248/-242 | water +6220/-6498 | steam +52983/-52985 | ammonia +15900/-15915 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 141 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  89 | Aquilo net SC 1936 CF 804 Ho 2028 LiPl 1920 QP 514 rail 0 reac 0 gen 0 cells 636 | QP made 3080 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 89: turbines 84.0 MW, machines 71.8 MW | ice +1365/-1356 | lithium-plate +96/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-35 | solid-fuel +203/-212 | water +6420/-6243 | steam +51931/-51933 | ammonia +13650/-13740 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  90 | Aquilo net SC 1912 CF 780 Ho 2008 LiPl 1968 QP 558 rail 0 reac 0 gen 0 cells 640 | QP made 3124 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 90: turbines 82.8 MW, machines 71.2 MW | ice +1120/-1175 | lithium-plate +98/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-35 | solid-fuel +161/-161 | water +5960/-5925 | steam +51255/-51247 | ammonia +11200/-10760 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   vulcanus                 hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  91 | Aquilo net SC 1892 CF 760 Ho 1992 LiPl 2003 QP 600 rail 0 reac 0 gen 0 cells 645 | QP made 3166 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 91: turbines 83.2 MW, machines 71.4 MW | ice +1145/-1141 | lithium-plate +102/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +30/-35 | solid-fuel +188/-172 | water +5900/-5992 | steam +51424/-51431 | ammonia +11450/-11710 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   vulcanus                 hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  92 | Aquilo net SC 1876 CF 744 Ho 1980 LiPl 2055 QP 640 rail 0 reac 0 gen 0 cells 648 | QP made 3206 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 92: turbines 85.0 MW, machines 72.1 MW | ice +1455/-1414 | lithium-plate +98/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +43/-41 | solid-fuel +236/-241 | water +6200/-6459 | steam +52595/-52600 | ammonia +14550/-15580 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 145 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  93 | Aquilo net SC 1848 CF 716 Ho 1964 LiPl 2091 QP 682 rail 0 reac 0 gen 0 cells 653 | QP made 3248 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 93: turbines 83.7 MW, machines 71.5 MW | ice +1285/-1335 | lithium-plate +97/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-36 | solid-fuel +172/-172 | water +6320/-6028 | steam +51788/-51776 | ammonia +12850/-11530 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 147 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  94 | Aquilo net SC 1828 CF 696 Ho 1952 LiPl 2137 QP 724 rail 0 reac 0 gen 0 cells 657 | QP made 3292 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 94: turbines 82.6 MW, machines 70.8 MW | ice +1060/-1104 | lithium-plate +96/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +30/-29 | solid-fuel +152/-161 | water +6080/-5909 | steam +51098/-51097 | ammonia +10600/-10655 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 147 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2685 CF 1000 Ho 1140 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  95 | Aquilo net SC 1812 CF 680 Ho 1936 LiPl 2173 QP 768 rail 0 reac 0 gen 0 cells 584 | QP made 3334 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 95: turbines 87.2 MW, machines 73.3 MW | ice +1365/-1328 | lithium-plate +86/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-38 | solid-fuel +222/-215 | water +5960/-6442 | steam +53926/-53943 | ammonia +13650/-14115 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2497 CF 680 Ho 1076 rail 0 reac 0 gen 0 cells 50
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  96 | Aquilo net SC 2032 CF 1080 Ho 2024 LiPl 2199 QP 808 rail 0 reac 0 gen 0 cells 589 | QP made 3374 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 96: turbines 135.7 MW, machines 93.7 MW | ice +2380/-2298 | lithium-plate +89/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +69/-86 | solid-fuel +401/-390 | water +8980/-10244 | steam +83947/-83957 | ammonia +23800/-25070 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2309 CF 368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  97 | Aquilo net SC 2140 CF 1264 Ho 2012 LiPl 2232 QP 850 rail 0 reac 0 gen 0 cells 593 | QP made 3416 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 97: turbines 113.1 MW, machines 83.0 MW | ice +3435/-3330 | lithium-plate +80/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +106/-88 | solid-fuel +542/-564 | water +10020/-9746 | steam +69969/-69948 | ammonia +34350/-35305 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2309 CF 368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  98 | Aquilo net SC 2124 CF 1248 Ho 1996 LiPl 2263 QP 892 rail 0 reac 0 gen 0 cells 598 | QP made 3458 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 98: turbines 83.8 MW, machines 71.8 MW | ice +1520/-1617 | lithium-plate +87/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-37 | solid-fuel +187/-191 | water +7360/-6136 | steam +51869/-51867 | ammonia +15200/-12610 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2309 CF 368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  99 | Aquilo net SC 2100 CF 1220 Ho 1984 LiPl 2305 QP 936 rail 0 reac 0 gen 0 cells 602 | QP made 3502 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 99: turbines 84.4 MW, machines 72.1 MW | ice +1520/-1499 | lithium-plate +95/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +45/-43 | solid-fuel +228/-232 | water +6520/-6368 | steam +52182/-52178 | ammonia +15200/-15075 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   gleba                    hub SC 2309 CF 368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 100 | Aquilo net SC 2076 CF 1200 Ho 1968 LiPl 2361 QP 976 rail 0 reac 0 gen 0 cells 606 | QP made 3542 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 100: turbines 79.9 MW, machines 70.3 MW | ice +725/-822 | lithium-plate +102/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +19/-28 | solid-fuel +112/-102 | water +5420/-5443 | steam +49431/-49428 | ammonia +7250/-7255 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 148 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 2309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 101 | Aquilo net SC 2060 CF 1184 Ho 1952 LiPl 2398 QP 1018 rail 0 reac 0 gen 0 cells 611 | QP made 3584 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 101: turbines 84.0 MW, machines 72.1 MW | ice +1405/-1367 | lithium-plate +100/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-34 | solid-fuel +228/-221 | water +6140/-6296 | steam +51964/-51969 | ammonia +14050/-14575 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   fulgora                  hub SC 2309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 102 | Aquilo net SC 2036 CF 1160 Ho 1936 LiPl 2447 QP 1060 rail 0 reac 0 gen 0 cells 615 | QP made 3626 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 102: turbines 85.3 MW, machines 72.4 MW | ice +1485/-1463 | lithium-plate +97/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +43/-42 | solid-fuel +212/-222 | water +6460/-6379 | steam +52796/-52794 | ammonia +14850/-14395 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 103 | Aquilo net SC 2016 CF 1136 Ho 1920 LiPl 2481 QP 1104 rail 0 reac 0 gen 0 cells 620 | QP made 3670 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 22
+      AQUILO min 103: turbines 82.9 MW, machines 71.2 MW | ice +1095/-1151 | lithium-plate +102/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +30/-37 | solid-fuel +164/-161 | water +6000/-5928 | steam +51281/-51279 | ammonia +10950/-10890 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 149 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 104 | Aquilo net SC 1996 CF 1120 Ho 1908 LiPl 2520 QP 1144 rail 0 reac 0 gen 0 cells 624 | QP made 3710 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 104: turbines 83.0 MW, machines 71.4 MW | ice +1150/-1165 | lithium-plate +84/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-31 | solid-fuel +186/-181 | water +6080/-6031 | steam +51317/-51324 | ammonia +11500/-11995 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 151 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 105 | Aquilo net SC 1976 CF 1100 Ho 1892 LiPl 2570 QP 1186 rail 0 reac 0 gen 0 cells 627 | QP made 3752 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 105: turbines 83.5 MW, machines 71.6 MW | ice +1200/-1191 | lithium-plate +97/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-36 | solid-fuel +182/-182 | water +5880/-6062 | steam +51629/-51627 | ammonia +12000/-12050 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 151 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   vulcanus                 hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 106 | Aquilo net SC 1952 CF 1076 Ho 1876 LiPl 2612 QP 1228 rail 0 reac 0 gen 0 cells 632 | QP made 3794 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 106: turbines 86.5 MW, machines 72.6 MW | ice +1680/-1659 | lithium-plate +102/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-46 | solid-fuel +244/-251 | water +6740/-6599 | steam +53492/-53491 | ammonia +16800/-16320 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 151 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 107 | Aquilo net SC 1932 CF 1056 Ho 1864 LiPl 2657 QP 1272 rail 0 reac 0 gen 0 cells 636 | QP made 3838 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 107: turbines 82.6 MW, machines 71.1 MW | ice +935/-986 | lithium-plate +99/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +25/-30 | solid-fuel +144/-142 | water +5760/-5810 | steam +51108/-51111 | ammonia +9350/-9565 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 151 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 108 | Aquilo net SC 1916 CF 1040 Ho 1844 LiPl 2701 QP 1312 rail 0 reac 0 gen 0 cells 641 | QP made 3878 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 108: turbines 86.4 MW, machines 72.7 MW | ice +1575/-1518 | lithium-plate +96/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +47/-43 | solid-fuel +280/-251 | water +6440/-6593 | steam +53433/-53438 | ammonia +15750/-16725 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 152 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 109 | Aquilo net SC 1888 CF 1012 Ho 1832 LiPl 2747 QP 1354 rail 0 reac 0 gen 0 cells 645 | QP made 3920 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 109: turbines 82.7 MW, machines 71.2 MW | ice +1175/-1195 | lithium-plate +99/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +32/-36 | solid-fuel +166/-172 | water +6060/-5966 | steam +51168/-51169 | ammonia +11750/-11370 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 152 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3309 CF 1368 Ho 1032 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 110 | Aquilo net SC 1976 CF 996 Ho 2008 LiPl 2775 QP 1396 rail 0 reac 0 gen 0 cells 649 | QP made 3962 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 110: turbines 112.0 MW, machines 84.7 MW | ice +1725/-1700 | lithium-plate +84/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +49/-49 | solid-fuel +262/-268 | water +7620/-8178 | steam +69280/-69285 | ammonia +17250/-17215 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 152 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 3089 CF 1364 Ho 708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 111 | Aquilo net SC 2088 CF 980 Ho 2124 LiPl 2788 QP 1438 rail 0 reac 0 gen 0 cells 654 | QP made 4006 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 111: turbines 109.4 MW, machines 82.6 MW | ice +2725/-2611 | lithium-plate +69/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +76/-70 | solid-fuel +414/-419 | water +9200/-8765 | steam +67658/-67653 | ammonia +27250/-26685 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 152 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3073 CF 1364 Ho 708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 112 | Aquilo net SC 2060 CF 952 Ho 2112 LiPl 2817 QP 1480 rail 0 reac 0 gen 0 cells 658 | QP made 4046 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 112: turbines 89.7 MW, machines 78.1 MW | ice +1275/-1320 | lithium-plate +86/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-36 | solid-fuel +194/-200 | water +6620/-6449 | steam +55490/-55485 | ammonia +12750/-13085 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 152 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3073 CF 1364 Ho 708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 113 | Aquilo net SC 2040 CF 932 Ho 2096 LiPl 2841 QP 1520 rail 0 reac 0 gen 0 cells 663 | QP made 4088 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 113: turbines 91.4 MW, machines 78.1 MW | ice +1490/-1504 | lithium-plate +76/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +41/-41 | solid-fuel +208/-220 | water +6600/-6656 | steam +56566/-56564 | ammonia +14900/-14300 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 153 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 3073 CF 1364 Ho 708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 114 | Aquilo net SC 2024 CF 916 Ho 2080 LiPl 2867 QP 1562 rail 0 reac 0 gen 0 cells 667 | QP made 4130 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 114: turbines 84.6 MW, machines 71.9 MW | ice +1345/-1356 | lithium-plate +76/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-39 | solid-fuel +208/-203 | water +6220/-6233 | steam +52332/-52327 | ammonia +13450/-13400 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 153 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   fulgora                  hub SC 3073 CF 1364 Ho 708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 115 | Aquilo net SC 2000 CF 888 Ho 2064 LiPl 2913 QP 1606 rail 0 reac 0 gen 0 cells 671 | QP made 4174 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 115: turbines 83.1 MW, machines 71.6 MW | ice +1250/-1246 | lithium-plate +103/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-36 | solid-fuel +208/-191 | water +6280/-6091 | steam +51412/-51417 | ammonia +12500/-12800 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 153 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 116 | Aquilo net SC 1980 CF 868 Ho 2048 LiPl 2957 QP 1648 rail 0 reac 0 gen 0 cells 676 | QP made 4214 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 22
+      AQUILO min 116: turbines 84.8 MW, machines 71.9 MW | ice +1365/-1354 | lithium-plate +99/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-38 | solid-fuel +208/-211 | water +6140/-6293 | steam +52433/-52431 | ammonia +13650/-13850 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 153 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 117 | Aquilo net SC 1960 CF 852 Ho 2036 LiPl 3003 QP 1688 rail 0 reac 0 gen 0 cells 679 | QP made 4254 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 117: turbines 84.7 MW, machines 71.9 MW | ice +1410/-1403 | lithium-plate +97/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-38 | solid-fuel +208/-212 | water +6300/-6292 | steam +52421/-52420 | ammonia +14100/-13850 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 154 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 118 | Aquilo net SC 1940 CF 832 Ho 2020 LiPl 3045 QP 1730 rail 0 reac 0 gen 0 cells 684 | QP made 4296 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 118: turbines 83.1 MW, machines 71.2 MW | ice +1215/-1229 | lithium-plate +101/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +35/-37 | solid-fuel +172/-181 | water +6120/-6043 | steam +51435/-51432 | ammonia +12150/-11980 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 154 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   vulcanus                 hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 119 | Aquilo net SC 1916 CF 808 Ho 2008 LiPl 3083 QP 1774 rail 0 reac 0 gen 0 cells 688 | QP made 4340 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 119: turbines 83.5 MW, machines 71.5 MW | ice +1175/-1191 | lithium-plate +85/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-32 | solid-fuel +188/-182 | water +6060/-6065 | steam +51652/-51658 | ammonia +11750/-12075 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 120 | Aquilo net SC 1896 CF 788 Ho 1988 LiPl 3119 QP 1816 rail 0 reac 0 gen 0 cells 692 | QP made 4382 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 120: turbines 86.6 MW, machines 72.4 MW | ice +1645/-1618 | lithium-plate +93/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-47 | solid-fuel +248/-252 | water +6500/-6605 | steam +53554/-53553 | ammonia +16450/-16315 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 121 | Aquilo net SC 1880 CF 772 Ho 1972 LiPl 3168 QP 1856 rail 0 reac 0 gen 0 cells 697 | QP made 4422 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 121: turbines 83.5 MW, machines 71.6 MW | ice +1230/-1209 | lithium-plate +102/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-32 | solid-fuel +192/-201 | water +6080/-6163 | steam +51634/-51635 | ammonia +12300/-13205 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 122 | Aquilo net SC 1852 CF 744 Ho 1960 LiPl 3217 QP 1898 rail 0 reac 0 gen 0 cells 701 | QP made 4464 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 122: turbines 82.1 MW, machines 71.1 MW | ice +1015/-1098 | lithium-plate +98/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +27/-35 | solid-fuel +136/-132 | water +6020/-5729 | steam +50793/-50787 | ammonia +10150/-8975 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 3073 CF 1364 Ho 1708 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 123 | Aquilo net SC 1988 CF 944 Ho 2008 LiPl 3248 QP 1942 rail 0 reac 0 gen 0 cells 706 | QP made 4508 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 123: turbines 97.2 MW, machines 72.5 MW | ice +1535/-1504 | lithium-plate +96/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +44/-40 | solid-fuel +244/-241 | water +6800/-7213 | steam +60132/-60145 | ammonia +15350/-15820 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2781 CF 864 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 124 | Aquilo net SC 2108 CF 1208 Ho 2012 LiPl 3299 QP 1984 rail 0 reac 0 gen 0 cells 710 | QP made 4550 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 124: turbines 95.8 MW, machines 72.3 MW | ice +1335/-1354 | lithium-plate +99/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-41 | solid-fuel +220/-202 | water +7120/-6929 | steam +59291/-59285 | ammonia +13350/-13485 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 155 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 864 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 125 | Aquilo net SC 2080 CF 1180 Ho 1996 LiPl 3348 QP 2024 rail 0 reac 0 gen 0 cells 714 | QP made 4590 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 125: turbines 83.7 MW, machines 72.1 MW | ice +1435/-1425 | lithium-plate +100/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +43/-39 | solid-fuel +222/-221 | water +6260/-6277 | steam +51779/-51779 | ammonia +14350/-14415 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 156 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 864 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 126 | Aquilo net SC 2060 CF 1160 Ho 1976 LiPl 3388 QP 2066 rail 0 reac 0 gen 0 cells 719 | QP made 4632 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 126: turbines 83.2 MW, machines 71.7 MW | ice +1265/-1270 | lithium-plate +98/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-36 | solid-fuel +178/-191 | water +6220/-6098 | steam +51485/-51483 | ammonia +12650/-12555 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 156 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   gleba                    hub SC 2781 CF 864 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 127 | Aquilo net SC 2044 CF 1144 Ho 1964 LiPl 3433 QP 2108 rail 0 reac 0 gen 0 cells 723 | QP made 4676 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 127: turbines 82.7 MW, machines 71.4 MW | ice +1185/-1213 | lithium-plate +95/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-36 | solid-fuel +168/-172 | water +5900/-5969 | steam +51193/-51186 | ammonia +11850/-11385 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 156 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 128 | Aquilo net SC 2020 CF 1116 Ho 1948 LiPl 3462 QP 2152 rail 0 reac 0 gen 0 cells 728 | QP made 4718 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 128: turbines 82.7 MW, machines 71.2 MW | ice +1205/-1223 | lithium-plate +91/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +35/-33 | solid-fuel +180/-181 | water +6020/-6013 | steam +51133/-51135 | ammonia +12050/-12020 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 157 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 129 | Aquilo net SC 1996 CF 1096 Ho 1936 LiPl 3511 QP 2192 rail 0 reac 0 gen 0 cells 732 | QP made 4758 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 129: turbines 85.7 MW, machines 72.4 MW | ice +1475/-1457 | lithium-plate +96/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-46 | solid-fuel +235/-232 | water +6480/-6447 | steam +52970/-52979 | ammonia +14750/-15165 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 157 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 130 | Aquilo net SC 1980 CF 1080 Ho 1920 LiPl 3559 QP 2234 rail 0 reac 0 gen 0 cells 735 | QP made 4800 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 130: turbines 83.1 MW, machines 71.2 MW | ice +1170/-1193 | lithium-plate +102/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-30 | solid-fuel +157/-172 | water +6020/-5988 | steam +51387/-51378 | ammonia +11700/-11265 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 131 | Aquilo net SC 1956 CF 1056 Ho 1904 LiPl 3608 QP 2276 rail 0 reac 0 gen 0 cells 740 | QP made 4842 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 131: turbines 85.0 MW, machines 72.2 MW | ice +1510/-1477 | lithium-plate +100/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +44/-40 | solid-fuel +232/-231 | water +6440/-6407 | steam +52579/-52579 | ammonia +15100/-15120 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 132 | Aquilo net SC 1936 CF 1032 Ho 1888 LiPl 3651 QP 2320 rail 0 reac 0 gen 0 cells 744 | QP made 4886 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 132: turbines 84.0 MW, machines 71.7 MW | ice +1225/-1241 | lithium-plate +97/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +34/-40 | solid-fuel +196/-182 | water +5960/-6096 | steam +51960/-51961 | ammonia +12250/-12215 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 133 | Aquilo net SC 1916 CF 1016 Ho 1872 LiPl 3683 QP 2360 rail 0 reac 0 gen 0 cells 749 | QP made 4926 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 133: turbines 83.2 MW, machines 71.3 MW | ice +1165/-1169 | lithium-plate +98/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-34 | solid-fuel +188/-181 | water +6060/-6044 | steam +51442/-51445 | ammonia +11650/-12175 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 134 | Aquilo net SC 1896 CF 996 Ho 1860 LiPl 3743 QP 2402 rail 0 reac 0 gen 0 cells 753 | QP made 4968 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 134: turbines 84.9 MW, machines 72.2 MW | ice +1445/-1430 | lithium-plate +99/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +41/-39 | solid-fuel +224/-222 | water +6240/-6353 | steam +52530/-52534 | ammonia +14450/-14480 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2781 CF 1364 Ho 1628 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 135 | Aquilo net SC 1872 CF 972 Ho 1844 LiPl 3783 QP 2444 rail 0 reac 0 gen 0 cells 757 | QP made 5010 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 135: turbines 83.8 MW, machines 71.5 MW | ice +1240/-1271 | lithium-plate +98/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-38 | solid-fuel +168/-181 | water +6160/-6083 | steam +51837/-51833 | ammonia +12400/-11835 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2653 CF 1336 Ho 1472 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 136 | Aquilo net SC 2052 CF 984 Ho 2076 LiPl 3800 QP 2488 rail 0 reac 0 gen 0 cells 762 | QP made 5054 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 136: turbines 115.8 MW, machines 85.9 MW | ice +1935/-1892 | lithium-plate +80/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +53/-53 | solid-fuel +308/-300 | water +8240/-8562 | steam +71626/-71635 | ammonia +19350/-19455 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 137 | Aquilo net SC 2084 CF 968 Ho 2112 LiPl 3833 QP 2528 rail 0 reac 0 gen 0 cells 766 | QP made 5094 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 137: turbines 103.1 MW, machines 82.2 MW | ice +2485/-2397 | lithium-plate +77/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +71/-66 | solid-fuel +400/-399 | water +8520/-8278 | steam +63780/-63777 | ammonia +24850/-25420 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 138 | Aquilo net SC 2056 CF 940 Ho 2092 LiPl 3849 QP 2570 rail 0 reac 0 gen 0 cells 771 | QP made 5136 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 138: turbines 92.4 MW, machines 78.7 MW | ice +1695/-1734 | lithium-plate +76/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +45/-45 | solid-fuel +244/-250 | water +7080/-6865 | steam +57157/-57151 | ammonia +16950/-16270 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 139 | Aquilo net SC 2036 CF 920 Ho 2080 LiPl 3876 QP 2612 rail 0 reac 0 gen 0 cells 775 | QP made 5178 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 139: turbines 90.2 MW, machines 77.2 MW | ice +1370/-1351 | lithium-plate +78/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-33 | solid-fuel +216/-218 | water +6440/-6580 | steam +55802/-55803 | ammonia +13700/-14190 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 159 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 140 | Aquilo net SC 2020 CF 904 Ho 2064 LiPl 3908 QP 2656 rail 0 reac 0 gen 0 cells 779 | QP made 5222 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 140: turbines 81.7 MW, machines 70.7 MW | ice +990/-1041 | lithium-plate +84/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +28/-34 | solid-fuel +140/-152 | water +5820/-5805 | steam +50552/-50552 | ammonia +9900/-10055 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 160 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 141 | Aquilo net SC 1992 CF 876 Ho 2048 LiPl 3947 QP 2696 rail 0 reac 0 gen 0 cells 784 | QP made 5262 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 141: turbines 85.1 MW, machines 72.4 MW | ice +1480/-1462 | lithium-plate +100/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-40 | solid-fuel +248/-211 | water +6400/-6315 | steam +52653/-52652 | ammonia +14800/-14365 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria waiting_at_station   nauvis                   ghosts 0 tiles 0 | rockets launched on Nauvis 161 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   Victoria state at min 141.2: on_the_path (location nil, last visited nauvis) | game.finished=false
+min 142 | Aquilo net SC 1972 CF 856 Ho 2036 LiPl 3996 QP 2738 rail 0 reac 0 gen 0 cells 787 | QP made 5304 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 142: turbines 84.2 MW, machines 71.6 MW | ice +1265/-1268 | lithium-plate +99/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-35 | solid-fuel +172/-201 | water +6180/-6207 | steam +52076/-52078 | ammonia +12650/-12830 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          nauvis-gleba             ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   Victoria state at min 142.6: waiting_at_station (location gleba, last visited gleba) | game.finished=false
+   Victoria state at min 142.6: on_the_path (location nil, last visited gleba) | game.finished=false
+min 143 | Aquilo net SC 1956 CF 840 Ho 2020 LiPl 4039 QP 2780 rail 0 reac 0 gen 0 cells 792 | QP made 5346 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 143: turbines 85.4 MW, machines 72.4 MW | ice +1480/-1458 | lithium-plate +96/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +42/-41 | solid-fuel +232/-222 | water +6340/-6381 | steam +52812/-52812 | ammonia +14800/-14735 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          gleba-aquilo             ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 144 | Aquilo net SC 1932 CF 812 Ho 2004 LiPl 4068 QP 2824 rail 0 reac 0 gen 0 cells 796 | QP made 5390 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 144: turbines 83.7 MW, machines 71.5 MW | ice +1290/-1324 | lithium-plate +86/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-39 | solid-fuel +188/-191 | water +6300/-6125 | steam +51757/-51750 | ammonia +12900/-12575 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          gleba-aquilo             ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 145 | Aquilo net SC 1908 CF 792 Ho 1988 LiPl 4113 QP 2864 rail 0 reac 0 gen 0 cells 800 | QP made 5430 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 145: turbines 85.6 MW, machines 72.3 MW | ice +1435/-1412 | lithium-plate +95/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +43/-40 | solid-fuel +220/-222 | water +6400/-6394 | steam +52944/-52945 | ammonia +14350/-14435 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          gleba-aquilo             ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   Victoria state at min 145.7: waiting_at_station (location aquilo, last visited aquilo) | game.finished=false
+   Victoria state at min 145.7: on_the_path (location nil, last visited aquilo) | game.finished=false
+min 146 | Aquilo net SC 1892 CF 776 Ho 1972 LiPl 4154 QP 2904 rail 0 reac 0 gen 0 cells 805 | QP made 5472 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 146: turbines 82.7 MW, machines 71.4 MW | ice +1125/-1138 | lithium-plate +102/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +30/-32 | solid-fuel +180/-171 | water +5700/-5965 | steam +51158/-51165 | ammonia +11250/-11570 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 147 | Aquilo net SC 1868 CF 756 Ho 1960 LiPl 4208 QP 2946 rail 0 reac 0 gen 0 cells 809 | QP made 5514 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 147: turbines 83.7 MW, machines 71.8 MW | ice +1235/-1256 | lithium-plate +97/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +36/-37 | solid-fuel +188/-192 | water +6220/-6124 | steam +51743/-51740 | ammonia +12350/-12625 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 163 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2533 CF 1332 Ho 1332 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 148 | Aquilo net SC 1864 CF 740 Ho 1952 LiPl 4244 QP 2990 rail 0 reac 0 gen 0 cells 814 | QP made 5558 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 148: turbines 89.7 MW, machines 74.6 MW | ice +1245/-1247 | lithium-plate +96/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +33/-38 | solid-fuel +192/-179 | water +6240/-6400 | steam +55505/-55512 | ammonia +12450/-12070 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   aquilo                   hub SC 2393 CF 1084 Ho 1284 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 149 | Aquilo net SC 2096 CF 1208 Ho 2020 LiPl 4266 QP 3032 rail 0 reac 0 gen 0 cells 818 | QP made 5598 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 149: turbines 128.1 MW, machines 87.2 MW | ice +2365/-2296 | lithium-plate +78/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +68/-64 | solid-fuel +360/-369 | water +9020/-9674 | steam +79249/-79250 | ammonia +23650/-23440 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2249 CF 776 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 150 | Aquilo net SC 2096 CF 1252 Ho 2000 LiPl 4301 QP 3072 rail 0 reac 0 gen 0 cells 822 | QP made 5640 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 150: turbines 98.4 MW, machines 81.1 MW | ice +2225/-2202 | lithium-plate +79/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +61/-58 | solid-fuel +352/-350 | water +8520/-7735 | steam +60852/-60845 | ammonia +22250/-22415 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-aquilo             hub SC 2249 CF 776 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 151 | Aquilo net SC 2068 CF 1224 Ho 1984 LiPl 4315 QP 3114 rail 0 reac 0 gen 0 cells 827 | QP made 5680 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 151: turbines 90.7 MW, machines 78.2 MW | ice +1500/-1514 | lithium-plate +76/-55 | cryogenic-science-pack +0/-0 | rocket-fuel +40/-40 | solid-fuel +224/-230 | water +6640/-6661 | steam +56118/-56123 | ammonia +15000/-14995 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   gleba                    hub SC 2249 CF 776 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 152 | Aquilo net SC 2048 CF 1204 Ho 1972 LiPl 4334 QP 3158 rail 0 reac 0 gen 0 cells 831 | QP made 5724 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 152: turbines 88.3 MW, machines 75.1 MW | ice +1360/-1408 | lithium-plate +76/-54 | cryogenic-science-pack +0/-0 | rocket-fuel +38/-43 | solid-fuel +212/-212 | water +6500/-6463 | steam +54635/-54632 | ammonia +13600/-13895 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   gleba                    hub SC 2249 CF 776 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 153 | Aquilo net SC 2032 CF 1188 Ho 1956 LiPl 4366 QP 3200 rail 0 reac 0 gen 0 cells 836 | QP made 5766 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 153: turbines 83.4 MW, machines 71.4 MW | ice +1320/-1312 | lithium-plate +84/-57 | cryogenic-science-pack +0/-0 | rocket-fuel +37/-37 | solid-fuel +204/-201 | water +6200/-6158 | steam +51584/-51581 | ammonia +13200/-13355 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          gleba-fulgora            hub SC 2249 CF 1276 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 154 | Aquilo net SC 2004 CF 1160 Ho 1944 LiPl 4411 QP 3240 rail 0 reac 0 gen 0 cells 840 | QP made 5806 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 154: turbines 85.6 MW, machines 72.3 MW | ice +1620/-1604 | lithium-plate +99/-50 | cryogenic-science-pack +0/-0 | rocket-fuel +48/-43 | solid-fuel +228/-241 | water +6660/-6493 | steam +52937/-52935 | ammonia +16200/-15475 | fluoroketone-cold +0/-100 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 164 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   fulgora                  hub SC 2249 CF 1276 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 155 | Aquilo net SC 1984 CF 1140 Ho 1928 LiPl 4461 QP 3282 rail 0 reac 0 gen 0 cells 843 | QP made 5848 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 155: turbines 82.5 MW, machines 70.9 MW | ice +1005/-1030 | lithium-plate +101/-52 | cryogenic-science-pack +0/-0 | rocket-fuel +27/-30 | solid-fuel +152/-152 | water +5720/-5850 | steam +51003/-51005 | ammonia +10050/-10205 | fluoroketone-cold +0/-105 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 165 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3249 CF 1276 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 156 | Aquilo net SC 1968 CF 1124 Ho 1908 LiPl 4503 QP 3326 rail 0 reac 0 gen 0 cells 848 | QP made 5892 | Nauvis net rail 0 reac 0 gen 0 cells 132 barrels 0
+      AQUILO min 156: turbines 80.8 MW, machines 70.5 MW | ice +875/-956 | lithium-plate +98/-59 | cryogenic-science-pack +0/-0 | rocket-fuel +24/-34 | solid-fuel +128/-131 | water +5740/-5647 | steam +49972/-49974 | ammonia +8750/-8970 | fluoroketone-cold +0/-110 | power problems: none
+      Nauvis made since start: space-platform-foundation+3159 gun-turret+115 rocket-turret+14 asteroid-collector+10 thruster+9 crusher+12
+      Victoria on_the_path          aquilo-solar-system-edge ghosts 0 tiles 0 | rockets launched on Nauvis 168 | fusion generators working 8 | game.finished=false | missing: 
+      aquilo    waiting_at_station   nauvis                   hub SC 3249 CF 1276 Ho 1244 rail 0 reac 0 gen 0 cells 127
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   Victoria state at min 156.3: waiting_at_station (location solar-system-edge, last visited solar-system-edge) | game.finished=true

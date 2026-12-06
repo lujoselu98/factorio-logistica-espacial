@@ -1,0 +1,408 @@
+   (variant C) superconductor request on ship aquilo raised to 2500
+1. ship aquilo: carbon-fiber 1000 from gleba added; parts group from aquilo added
+2. ship Aquilo 2 left paused at Nauvis
+3. Aquilo machine railgun-turret @-49.5,61.5: circuit condition removed
+3. Aquilo machine fusion-reactor @-57.5,67.5: circuit condition removed
+3. Aquilo machine fusion-generator @-49.5,67.5: circuit condition removed
+4. Nauvis landing pad: parts group from aquilo added
+min   1 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   2 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   3 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   4 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   fulgora                  hub SC 2000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   5 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   6 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 26
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   7 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 26
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   8 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min   9 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 2901 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  10 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2901 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  11 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2901 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  12 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 619 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2901 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  13 | Aquilo net SC 0 CF 0 Ho 0 LiPl 1097 QP 0 rail 0 reac 0 gen 0 cells 519 | QP made 0 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 901 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  14 | Aquilo net SC 1581 CF 600 Ho 832 LiPl 1077 QP -2 rail 0 reac 0 gen 0 cells 521 | QP made 14 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  15 | Aquilo net SC 2265 CF 668 Ho 816 LiPl 977 QP 0 rail 0 reac 0 gen 0 cells 525 | QP made 40 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  16 | Aquilo net SC 2217 CF 620 Ho 804 LiPl 920 QP -2 rail 0 reac 0 gen 0 cells 528 | QP made 78 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  17 | Aquilo net SC 2137 CF 580 Ho 788 LiPl 854 QP 0 rail 0 reac 0 gen 0 cells 533 | QP made 116 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  18 | Aquilo net SC 2077 CF 536 Ho 772 LiPl 731 QP -4 rail 0 reac 0 gen 0 cells 537 | QP made 160 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  19 | Aquilo net SC 2057 CF 492 Ho 760 LiPl 733 QP 0 rail 0 reac 0 gen 0 cells 541 | QP made 200 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  20 | Aquilo net SC 1933 CF 444 Ho 740 LiPl 674 QP 0 rail 0 reac 0 gen 1 cells 546 | QP made 240 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  21 | Aquilo net SC 1913 CF 424 Ho 728 LiPl 686 QP -2 rail 0 reac 0 gen 1 cells 550 | QP made 284 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    waiting_at_station   fulgora                  hub SC 0 CF 1000 Ho 0 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  22 | Aquilo net SC 1897 CF 384 Ho 712 LiPl 683 QP 0 rail 0 reac 0 gen 1 cells 555 | QP made 324 | Nauvis net rail 0 reac 0 gen 0 cells 0 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 100
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  23 | Aquilo net SC 1869 CF 332 Ho 696 LiPl 627 QP 0 rail 0 reac 0 gen 1 cells 559 | QP made 364 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 2
+      aquilo    waiting_at_station   nauvis                   hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  24 | Aquilo net SC 1769 CF 268 Ho 684 LiPl 632 QP -2 rail 1 reac 0 gen 1 cells 563 | QP made 408 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 6
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3000 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  25 | Aquilo net SC 1681 CF 228 Ho 668 LiPl 567 QP -2 rail 1 reac 0 gen 2 cells 567 | QP made 448 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 2833 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  26 | Aquilo net SC 1657 CF 176 Ho 652 LiPl 564 QP -4 rail 1 reac 0 gen 2 cells 571 | QP made 492 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 2833 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  27 | Aquilo net SC 1637 CF 160 Ho 636 LiPl 534 QP 0 rail 1 reac 0 gen 2 cells 576 | QP made 532 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2833 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  28 | Aquilo net SC 1577 CF 116 Ho 620 LiPl 524 QP 0 rail 1 reac 0 gen 2 cells 580 | QP made 572 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2833 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  29 | Aquilo net SC 1501 CF 76 Ho 608 LiPl 485 QP 0 rail 1 reac 0 gen 3 cells 584 | QP made 612 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2833 CF 1000 Ho 1000 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  30 | Aquilo net SC 1988 CF 932 Ho 896 LiPl 467 QP -2 rail 0 reac 0 gen 0 cells 569 | QP made 656 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 2318 CF 92 Ho 196 rail 0 reac 0 gen 0 cells 0
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  31 | Aquilo net SC 1884 CF 724 Ho 1420 LiPl 464 QP -2 rail 0 reac 0 gen 0 cells 473 | QP made 692 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 2142 CF 0 Ho 0 rail 1 reac 0 gen 3 cells 20
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  32 | Aquilo net SC 2136 CF 936 Ho 1564 LiPl 426 QP 0 rail 1 reac 0 gen 0 cells 476 | QP made 724 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 2090 CF 0 Ho 0 rail 1 reac 0 gen 3 cells 20
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  33 | Aquilo net SC 2020 CF 904 Ho 1556 LiPl 409 QP 0 rail 1 reac 0 gen 1 cells 480 | QP made 764 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2090 CF 0 Ho 0 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  34 | Aquilo net SC 2000 CF 864 Ho 1540 LiPl 415 QP 0 rail 1 reac 0 gen 1 cells 484 | QP made 804 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2090 CF 0 Ho 0 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  35 | Aquilo net SC 1912 CF 812 Ho 1520 LiPl 352 QP 0 rail 1 reac 0 gen 2 cells 489 | QP made 844 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 2090 CF 0 Ho 0 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  36 | Aquilo net SC 1856 CF 772 Ho 1508 LiPl 360 QP 0 rail 1 reac 0 gen 2 cells 493 | QP made 884 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 2090 CF 1000 Ho 0 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  37 | Aquilo net SC 1692 CF 728 Ho 1492 LiPl 298 QP -2 rail 1 reac 1 gen 2 cells 497 | QP made 932 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 2090 CF 1000 Ho 0 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  38 | Aquilo net SC 1608 CF 700 Ho 1480 LiPl 309 QP 0 rail 1 reac 1 gen 2 cells 502 | QP made 972 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2500 CF 1000 Ho 1590 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  39 | Aquilo net SC 1448 CF 660 Ho 1464 LiPl 264 QP 0 rail 2 reac 1 gen 3 cells 505 | QP made 1012 | Nauvis net rail 0 reac 0 gen 0 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 2500 CF 1000 Ho 1590 rail 1 reac 0 gen 3 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  40 | Aquilo net SC 1420 CF 596 Ho 1448 LiPl 250 QP 0 rail 2 reac 1 gen 3 cells 510 | QP made 1052 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 16
+      aquilo    waiting_at_station   nauvis                   hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  41 | Aquilo net SC 1396 CF 544 Ho 1432 LiPl 268 QP -2 rail 2 reac 1 gen 3 cells 514 | QP made 1100 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  42 | Aquilo net SC 1376 CF 504 Ho 1416 LiPl 222 QP 0 rail 2 reac 1 gen 3 cells 518 | QP made 1140 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  43 | Aquilo net SC 1332 CF 460 Ho 1404 LiPl 235 QP 0 rail 2 reac 1 gen 4 cells 523 | QP made 1180 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  44 | Aquilo net SC 1240 CF 444 Ho 1388 LiPl 244 QP 0 rail 2 reac 1 gen 4 cells 527 | QP made 1220 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  45 | Aquilo net SC 1212 CF 392 Ho 1372 LiPl 246 QP -2 rail 2 reac 1 gen 4 cells 532 | QP made 1268 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  46 | Aquilo net SC 1144 CF 344 Ho 1360 LiPl 215 QP 0 rail 2 reac 1 gen 4 cells 536 | QP made 1308 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 2500 CF 1000 Ho 1590 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-generator: 8 made after 47 min; circuit condition back on (machine stops)
+min  47 | Aquilo net SC 2148 CF 820 Ho 1384 LiPl 242 QP 0 rail -3 reac 0 gen 0 cells 540 | QP made 1348 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 816 CF 188 Ho 1170 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  48 | Aquilo net SC 2608 CF 984 Ho 2124 LiPl 234 QP 0 rail 0 reac 0 gen 0 cells 543 | QP made 1380 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 812 CF 168 Ho 554 rail 1 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  49 | Aquilo net SC 2684 CF 1064 Ho 2356 LiPl 230 QP 0 rail 0 reac 0 gen 0 cells 547 | QP made 1412 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 812 CF 168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  50 | Aquilo net SC 2656 CF 1012 Ho 2340 LiPl 246 QP 0 rail 0 reac 0 gen 0 cells 551 | QP made 1452 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 812 CF 168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  51 | Aquilo net SC 2640 CF 968 Ho 2324 LiPl 205 QP -2 rail 0 reac 0 gen 0 cells 556 | QP made 1500 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 812 CF 168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  52 | Aquilo net SC 2620 CF 928 Ho 2312 LiPl 229 QP 0 rail 0 reac 0 gen 0 cells 560 | QP made 1540 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 812 CF 168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  53 | Aquilo net SC 2592 CF 876 Ho 2296 LiPl 240 QP 0 rail 0 reac 0 gen 0 cells 564 | QP made 1580 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 812 CF 1168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  54 | Aquilo net SC 2524 CF 840 Ho 2280 LiPl 235 QP 0 rail 1 reac 0 gen 0 cells 568 | QP made 1620 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    waiting_at_station   fulgora                  hub SC 812 CF 1168 Ho 554 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  55 | Aquilo net SC 2472 CF 796 Ho 2268 LiPl 251 QP -4 rail 1 reac 0 gen 0 cells 572 | QP made 1668 | Nauvis net rail 1 reac 0 gen 3 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1168 Ho 1000 rail 2 reac 1 gen 5 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+   fusion-reactor: 2 made after 55 min; circuit condition back on (machine stops)
+min  56 | Aquilo net SC 2308 CF 744 Ho 2248 LiPl 220 QP 0 rail 1 reac 1 gen 0 cells 577 | QP made 1708 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 10
+      aquilo    waiting_at_station   nauvis                   hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  57 | Aquilo net SC 2260 CF 704 Ho 2236 LiPl 240 QP 0 rail 1 reac 1 gen 0 cells 581 | QP made 1748 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 2
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  58 | Aquilo net SC 2240 CF 660 Ho 2220 LiPl 201 QP 0 rail 1 reac 1 gen 0 cells 586 | QP made 1788 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  59 | Aquilo net SC 2220 CF 608 Ho 2204 LiPl 222 QP -2 rail 1 reac 1 gen 0 cells 590 | QP made 1836 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  60 | Aquilo net SC 2148 CF 572 Ho 2192 LiPl 257 QP 0 rail 1 reac 1 gen 0 cells 594 | QP made 1876 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  61 | Aquilo net SC 2132 CF 532 Ho 2176 LiPl 223 QP 0 rail 1 reac 1 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  62 | Aquilo net SC 2132 CF 532 Ho 2176 LiPl 223 QP 0 rail 1 reac 1 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1168 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  63 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  64 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  65 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  66 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  67 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  68 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  69 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 3 reac 1 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 700 Ho 1000 rail 1 reac 1 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  70 | Aquilo net SC 2132 CF 1000 Ho 2176 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 14
+      aquilo    waiting_at_station   nauvis                   hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  71 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  72 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   vulcanus                 hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  73 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  74 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  75 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  76 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  77 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  78 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  79 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  80 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   gleba                    hub SC 3366 CF 700 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  81 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  82 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  83 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  84 | Aquilo net SC 0 CF 468 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   nauvis                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  85 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  86 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  87 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  88 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  89 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 597 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  90 | Aquilo net SC 0 CF 0 Ho 0 LiPl 223 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  91 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  92 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  93 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  94 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   fulgora                  hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  95 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  96 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  97 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  98 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min  99 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 100 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 101 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 102 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 103 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 104 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 105 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   fulgora                  hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 106 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 107 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 18
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 108 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 109 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 110 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 111 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 112 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 113 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 114 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 115 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 116 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 117 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 118 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   nauvis                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 119 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 120 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 121 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 122 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 123 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 124 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   aquilo                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 125 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 126 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 127 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-fulgora            hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 128 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-fulgora           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 129 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    waiting_at_station   nauvis                   hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 130 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 131 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          nauvis-vulcanus          hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 132 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          vulcanus-gleba           hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0
+min 133 | Aquilo net SC 0 CF 0 Ho 0 LiPl 0 QP 0 rail 0 reac 0 gen 0 cells 0 | QP made 1908 | Nauvis net rail 4 reac 2 gen 8 cells 100 barrels 0
+      aquilo    on_the_path          gleba-aquilo             hub SC 3366 CF 1200 Ho 1000 rail 0 reac 0 gen 0 cells 120
+      Aquilo 2  paused               nauvis                   hub SC 0 CF 0 Ho 0 rail 0 reac 0 gen 0 cells 0

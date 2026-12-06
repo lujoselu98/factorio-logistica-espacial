@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}</style>
+<title>Ruta a la victoria</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of numbered steps, each tagged with the planet where it happens; a route strip on top; test evidence at the end. Same tokens as the logistics page, plus Aquilo and the edge. */
+:root{
+  --bg:#eef1f5; --surface:#ffffff; --fg:#141a24; --muted:#566074; --line:#d3d9e3; --accent:#1f5fbf;
+  --slot:#333a47; --slot-fg:#f2f5f9; --slot-line:#4a5262;
+  --nauvis:#2f7d4a; --vulcanus:#c25a12; --fulgora:#7a4fc4; --gleba:#b03a78; --aquilo:#1f7a99; --edge:#5b4a8a;
+  --warn:#8a5a00; --warn-bg:#fdf1d3; --bad:#b3261e; --bad-bg:#fbe4e2; --ok:#22703f; --ok-bg:#e1f2e6;
+  --display:"Space Grotesk","Segoe UI",system-ui,sans-serif;
+  --body:"Inter","Segoe UI",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e131b; --surface:#161d28; --fg:#e6ebf2; --muted:#98a3b6; --line:#2a3445; --accent:#7fb0ff;
+    --slot:#232b38; --slot-fg:#f2f5f9; --slot-line:#3a4557;
+    --nauvis:#6fcf8f; --vulcanus:#f59a55; --fulgora:#b596f5; --gleba:#ee86bd; --aquilo:#6cc8e8; --edge:#b3a3e8;
+    --warn:#f2c865; --warn-bg:#33290f; --bad:#ff8a80; --bad-bg:#3a1917; --ok:#7dd69a; --ok-bg:#14301d; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e131b; --surface:#161d28; --fg:#e6ebf2; --muted:#98a3b6; --line:#2a3445; --accent:#7fb0ff;
+  --slot:#232b38; --slot-fg:#f2f5f9; --slot-line:#3a4557;
+  --nauvis:#6fcf8f; --vulcanus:#f59a55; --fulgora:#b596f5; --gleba:#ee86bd; --aquilo:#6cc8e8; --edge:#b3a3e8;
+  --warn:#f2c865; --warn-bg:#33290f; --bad:#ff8a80; --bad-bg:#3a1917; --ok:#7dd69a; --ok-bg:#14301d; color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:940px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:2rem;font-weight:700}
+h2{font-size:1.3rem;font-weight:600}
+h3{font-size:1.02rem;font-weight:600}
+p{margin:0;max-width:70ch}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section{display:flex;flex-direction:column;gap:14px}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.lede{color:var(--muted);font-size:1.02rem}
+.lbl{font-family:var(--display);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+code{font-family:var(--mono);font-size:.82em;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:0 4px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.chip img{width:20px;height:20px}
+.chip.ok{color:var(--ok);background:var(--ok-bg);border-color:transparent}
+.chip.bad{color:var(--bad);background:var(--bad-bg);border-color:transparent}
+.route{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.stop{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:66px;text-align:center}
+.stop img{width:44px;height:44px}
+.stop b{font-family:var(--display);font-size:.84rem}
+.stop span{font-family:var(--mono);font-size:.68rem;color:var(--muted);line-height:1.25}
+.leg{flex:1 1 40px;min-width:28px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-family:var(--mono);font-size:.68rem}
+.leg i{display:block;width:100%;border-top:2px dashed var(--line)}
+.leg.hard i{border-top-color:var(--edge)}
+.stop.win b{color:var(--edge)}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slot{position:relative;width:46px;height:46px;background:var(--slot);border:1px solid var(--slot-line);border-radius:5px;display:grid;place-items:center;flex:none}
+.slot img{width:32px;height:32px}
+.slot b{position:absolute;right:2px;bottom:0;font-family:var(--mono);font-size:.66rem;font-weight:500;color:var(--slot-fg);text-shadow:0 0 3px #000,0 0 3px #000;line-height:1.3}
+.slot.x{border:2px solid var(--bad)}
+.have{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.box p,.box li{font-size:.9rem}
+.box .lbl.bad{color:var(--bad)}
+.box .lbl.ok{color:var(--ok)}
+.steps{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;counter-reset:st}
+.step{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--pc,var(--accent));border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.step>header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.step>header .n{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--pc,var(--accent));min-width:1.2em}
+.step>header img{width:30px;height:30px}
+.step>header h3{flex:1 1 220px;min-width:0}
+.when{font-family:var(--mono);font-size:.74rem;color:var(--muted);white-space:nowrap}
+.step ul{font-size:.92rem}
+.step .why{color:var(--muted);font-size:.86rem}
+.do{display:flex;flex-direction:column;gap:6px}
+.do>div{display:flex;gap:10px;align-items:flex-start}
+.do>div>img{width:28px;height:28px;flex:none;margin-top:1px}
+.do>div>p{font-size:.92rem;min-width:0}
+.warnbox{background:var(--warn-bg);color:var(--fg);border-radius:8px;padding:10px 12px;font-size:.88rem;display:flex;gap:8px}
+.warnbox b{color:var(--warn)}
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.tbl{width:100%;border-collapse:collapse;font-size:.88rem}
+.tbl th,.tbl td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-family:var(--display);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.n,.tbl th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl td img{width:22px;height:22px;vertical-align:middle;margin-right:6px}
+.res-ok{color:var(--ok);font-weight:600}
+.res-bad{color:var(--bad);font-weight:600}
+@media (max-width:640px){
+  .tbl thead{display:none}
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl tr{border-bottom:1px solid var(--line);padding:6px 0}
+  .tbl td{border:0;padding:3px 12px}
+  .tbl td.n{text-align:left}
+  .tbl td[data-l]::before{content:attr(data-l) ": ";font-family:var(--display);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+}
+.time{display:flex;flex-direction:column;gap:8px}
+.trow{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:.86rem}
+.trow .bar{height:12px;background:var(--line);border-radius:6px;position:relative;overflow:hidden}
+.trow .bar i{position:absolute;top:0;bottom:0;background:var(--pc,var(--accent));border-radius:6px}
+.trow .t{font-family:var(--mono);font-size:.78rem;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:560px){.trow{grid-template-columns:1fr 4.5em}.trow .bar{grid-column:1 / -1;grid-row:2}}
+.bpbox{display:flex;flex-direction:column;gap:8px}
+.bpbox textarea{width:100%;height:88px;font-family:var(--mono);font-size:.72rem;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:8px;resize:vertical}
+.bpbox .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bpbox button{font:inherit;font-size:.88rem;padding:6px 14px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);cursor:pointer}
+.bpbox small{color:var(--muted)}
+footer{color:var(--muted);font-size:.84rem;display:flex;flex-direction:column;gap:4px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:14px">
+  <span class="lbl">Factorio 2.1 Space Age · tu partida del 6 de diciembre de 2026</span>
+  <h1>Ruta a la victoria</h1>
+  <p class="lede">Ganas cuando una nave tuya hace parada en el borde del sistema solar. No hace falta que vayas en ella. Tu partida ya tiene toda la investigación que hace falta; falta una nave que aguante el viaje.</p>
+  <div class="chips">
+    <span class="chip ok">Investigación: hecha (quedan solo las infinitas)</span>
+    <span class="chip ok">Victoria activada en tu save</span>
+    <span class="chip bad">Ninguna nave tuya llega al borde</span>
+  </div>
+  <div class="route" aria-label="Ruta de la nave de la victoria">
+    <div class="stop"><img src="../icons/Nauvis.png" alt=""><b>Nauvis</b><span>se construye<br>y carga munición</span></div>
+    <div class="leg"><i></i>15 000 km</div>
+    <div class="stop"><img src="../icons/Gleba.png" alt=""><b>Gleba</b><span>pasa sin parar</span></div>
+    <div class="leg"><i></i>30 000 km</div>
+    <div class="stop"><img src="../icons/Aquilo.png" alt=""><b>Aquilo</b><span>parada corta</span></div>
+    <div class="leg hard"><i></i>100 000 km · asteroides enormes</div>
+    <div class="stop win"><img src="../icons/Solar_system_edge.png" alt=""><b>Borde</b><span>victoria</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>Qué cuenta como ganar</h2>
+  <p>El juego da la victoria cuando una nave cambia de estado y el último sitio que ha visitado es el borde del sistema solar. Lo hace el archivo <code>core/lualib/space-finish-script.lua</code> de Factorio 2.1.26. Por eso la nave tiene que tener el borde como parada en su horario: pasar de largo hacia el planeta destrozado no basta. Después de la pantalla de victoria puedes seguir jugando.</p>
+  <p>En tu save la victoria está activada (<code>no_victory = false</code>) y todavía no se ha dado. Ya tienes investigadas las 254 tecnologías que no son infinitas, incluido el viaje al borde y al planeta destrozado.</p>
+</section>
+
+<section>
+  <h2>Tus naves de Aquilo no sirven</h2>
+  <div class="have">
+    <div class="box">
+      <span class="lbl bad">Nave «aquilo», tal como está</span>
+      <p>La copié de tu save y la mandé de Aquilo al borde con tus mejoras de daño. En dos pruebas se destruyó a los 0,8 y a los 1,6 minutos de salir de Aquilo, en el 9 % y el 19 % del trayecto. Sus torretas de cohetes solo disparan a los asteroides grandes, y desde el 10 % del trayecto salen asteroides enormes.</p>
+    </div>
+    <div class="box">
+      <span class="lbl bad">La misma, disparando a todo</span>
+      <p>Con las torretas de cohetes disparando también a lo que no está en su lista, gastan los cohetes en asteroides pequeños y los grandes pasan. En una prueba se destruyó antes de llegar a Aquilo; en otra perdió los 8 recolectores y se destruyó esperando en la órbita de Aquilo.</p>
+    </div>
+    <div class="box">
+      <span class="lbl bad">Nave «Aquilo 2»: no le quites la pausa</span>
+      <p>Sus 48 torretas de balas están vacías; los 1206 cargadores están en el hub. En una prueba con tu save le quité la pausa y se destruyó en menos de 3 minutos, de camino a Aquilo.</p>
+    </div>
+  </div>
+  <p>Hace falta otra nave. Uso la <b>Victory Ship</b> del libro Spaceships de Nilaus, que ya tienes: 6 torretas railgun para los asteroides enormes, 18 de cohetes para los grandes, 81 de balas, y 2 reactores de fusión con 8 generadores.</p>
+</section>
+
+<section>
+  <h2>Qué hay que fabricar, y dónde</h2>
+  <p>Todas las piezas de la nave tienen máquinas que las fabrican en tu partida. Solo tres no las has hecho nunca, y salen de Aquilo. Las cuentas salen del blueprint y de tu save. En la prueba con tu save todas se fabricaron y llegaron a la nave, y tus fábricas de Nauvis repusieron lo que la nave se llevó: en los primeros 12 minutos hicieron 2080 baldosas, 63 torretas de balas, 14 de cohetes, 10 recolectores, 9 propulsores y 12 trituradoras.</p>
+  <div class="have">
+    <div class="box">
+      <span class="lbl bad">Nunca fabricado: Aquilo</span>
+      <div class="slots">
+        <div class="slot x"><img src="../icons/Railgun_turret.png" alt="Torreta railgun"><b>6</b></div>
+        <div class="slot x"><img src="../icons/Fusion_reactor.png" alt="Reactor de fusión"><b>2</b></div>
+        <div class="slot x"><img src="../icons/Fusion_generator.png" alt="Generador de fusión"><b>8</b></div>
+      </div>
+      <p>Las tres máquinas ya están en tu base de Aquilo, paradas. Llevan 1500 procesadores cuánticos, que hacen tus 4 plantas EM de Aquilo.</p>
+    </div>
+    <div class="box">
+      <span class="lbl">Hay que fabricar más: Nauvis</span>
+      <div class="slots">
+        <div class="slot"><img src="../icons/Space_platform_foundation.png" alt="Base de plataforma"><b>+1266</b></div>
+        <div class="slot"><img src="../icons/Gun_turret.png" alt="Torreta de balas"><b>+31</b></div>
+      </div>
+      <p>La nave lleva 3266 baldosas y tienes 2000; tus 24 ensambladoras de baldosas hacen el resto. Lleva 81 torretas de balas y tienes 50; tu ensambladora de torretas repone. No tienes que hacer nada: en la prueba, el casco quedó hecho en 13 minutos.</p>
+    </div>
+    <div class="box">
+      <span class="lbl ok">Ya fabricado: está en tus almacenes</span>
+      <div class="slots">
+        <div class="slot"><img src="../icons/Rocket_turret.png" alt="Torreta de cohetes"><b>18</b></div>
+        <div class="slot"><img src="../icons/Asteroid_collector.png" alt="Recolector de asteroides poco común"><b>10</b></div>
+        <div class="slot"><img src="../icons/Thruster.png" alt="Propulsor"><b>9</b></div>
+        <div class="slot"><img src="../icons/Crusher.png" alt="Trituradora"><b>12</b></div>
+        <div class="slot"><img src="../icons/Cryogenic_plant.png" alt="Planta criogénica"><b>3</b></div>
+        <div class="slot"><img src="../icons/Productivity_module_3.png" alt="Módulo de productividad 3"><b>68</b></div>
+      </div>
+      <p>Tienes 22 torretas de cohetes, 22 recolectores poco comunes, 483 propulsores, 486 trituradoras, 4 plantas criogénicas en Nauvis, 390 módulos de productividad 3, y de sobra de cintas, brazos, módulos de velocidad y eficiencia y paneles solares.</p>
+    </div>
+  </div>
+  <div class="tw"><table class="tbl">
+    <thead><tr><th>Para las piezas de Aquilo</th><th class="n">Hace falta</th><th>De dónde sale</th></tr></thead>
+    <tbody>
+      <tr><td><img src="../icons/Superconductor.png" alt="">Superconductor</td><td class="n">2250</td><td>Fulgora: tienes 42 400. Lo lleva la nave «aquilo» (paso 1).</td></tr>
+      <tr><td><img src="../icons/Carbon_fiber.png" alt="">Fibra de carbono</td><td class="n">870</td><td>Gleba: tienes 9600. Lo lleva la nave «aquilo» (paso 1).</td></tr>
+      <tr><td><img src="../icons/Tungsten_plate.png" alt="">Placa de wolframio</td><td class="n">1380</td><td>Aquilo tiene 1290; la nave «aquilo» ya trae 500 de Vulcanus en cada vuelta.</td></tr>
+      <tr><td><img src="../icons/Tungsten_carbide.png" alt="">Carburo de wolframio</td><td class="n">750</td><td>Aquilo tiene 880.</td></tr>
+      <tr><td><img src="../icons/Processing_unit.png" alt="">Circuito azul</td><td class="n">750</td><td>Aquilo tiene 3963.</td></tr>
+      <tr><td><img src="../icons/Lithium_plate.png" alt="">Placa de litio</td><td class="n">1500</td><td>Aquilo tiene 1097 y hace más con holmio de Fulgora, que ya trae la nave «aquilo».</td></tr>
+      <tr><td><img src="../icons/Fluoroketone_cold_barrel.png" alt="">Fluorocetona fría</td><td class="n">unos 4400</td><td>La hace Aquilo con litio, combustible sólido, flúor y amoníaco. Los procesadores devuelven la mitad caliente y tus plantas la enfrían.</td></tr>
+      <tr><td><img src="../icons/Fusion_power_cell.png" alt="">Celdas de fusión y barriles</td><td class="n">50 y 10</td><td>Para arrancar la nave. Aquilo tiene 619 celdas y 359 barriles.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="lede">La munición de la nave no sale de tus fábricas: la nave la hace con los asteroides mientras espera en Nauvis.</p>
+</section>
+
+<section>
+  <h2>Pasos, en orden</h2>
+  <p class="lede">Los pasos 1 a 5 se hacen a la vez, nada más empezar. Los tiempos son de una prueba con tu save en el juego: contados desde que haces los cambios.</p>
+  <ol class="steps">
+
+    <li class="step" style="--pc:var(--aquilo)">
+      <header><span class="n">1</span><img src="../icons/Carbon_fiber.png" alt=""><h3>Que lleguen a Aquilo fibra de carbono y más superconductor</h3><span class="when">llegan hacia el minuto 15</span></header>
+      <div class="do">
+        <div><img src="../icons/Space_platform_hub.png" alt=""><p>Abre el hub de la nave <b>«aquilo»</b>. En su último grupo de peticiones, el que está activo y no tiene nombre: añade <b>fibra de carbono 1000</b>, importar de <b>Gleba</b>, y sube el <b>superconductor de 1000 a 2500</b> (sigue importando de Fulgora).</p></div>
+      </div>
+      <p class="why">La nave ya pasa por Gleba y Fulgora en su vuelta. Los procesadores cuánticos de Aquilo esperan esas dos cosas; el holmio y el carburo de wolframio ya los trae.</p>
+    </li>
+
+    <li class="step" style="--pc:var(--aquilo)">
+      <header><span class="n">2</span><img src="../icons/Cryogenic_science_pack.png" alt=""><h3>Para la ciencia criogénica de Aquilo hasta que ganes</h3><span class="when">al empezar</span></header>
+      <div class="do">
+        <div><img src="../icons/Cryogenic_plant.png" alt=""><p>Las 4 plantas criogénicas de ciencia: <code>[gps=-41,46,aquilo]</code> <code>[gps=-41,54,aquilo]</code> <code>[gps=-33,46,aquilo]</code> <code>[gps=-33,54,aquilo]</code>. Cópialas en un blueprint, con sus módulos, y márcalas para deconstruir. Los robots guardan las plantas y los 32 módulos.</p></div>
+      </div>
+      <p class="why">Hoy están paradas porque no les llega fluorocetona. Con el paso 1 les llega, y Aquilo pasa de gastar unos 10 MW a unos 125 MW. Tu hielo no da agua para tanto vapor: en la prueba con tu save los 4 depósitos de agua se vaciaron y Aquilo se quedó sin electricidad hacia el minuto 60, sin terminar las torretas railgun, y no se recuperó. Sin esas 4 plantas gasta unos 78 MW y el agua aguanta.</p>
+    </li>
+
+    <li class="step" style="--pc:var(--aquilo)">
+      <header><span class="n">3</span><img src="../icons/Railgun_turret.png" alt=""><h3>Enciende las máquinas de las piezas en Aquilo</h3><span class="when">hechas en el minuto 61</span></header>
+      <div class="do">
+        <div><img src="../icons/Railgun_turret.png" alt=""><p>Torreta railgun <code>[gps=-49,61,aquilo]</code>: quítale los <b>8 módulos de calidad</b>.</p></div>
+        <div><img src="../icons/Fusion_reactor.png" alt=""><p>Reactor de fusión <code>[gps=-57,67,aquilo]</code></p></div>
+        <div><img src="../icons/Fusion_generator.png" alt=""><p>Generador de fusión <code>[gps=-49,67,aquilo]</code></p></div>
+      </div>
+      <p>En las tres, en la parte de circuito, quita la marca de <b>Activar/desactivar</b>. Están paradas porque su cable rojo no llega a ninguna señal. Cuando en la red de Aquilo haya <b>6 torretas, 2 reactores y 8 generadores</b>, vuelve a poner la marca para que paren.</p>
+      <p class="why">Con los módulos de calidad, parte de las torretas sale poco común o mejor, y la nave solo usa torretas normales: en la prueba con los módulos puestos, la nave se quedó esperando la sexta torreta normal. Las 4 plantas EM de procesadores cuánticos <code>[gps=-27,47,aquilo]</code> no tienen circuito: arrancan solas cuando llega lo del paso 1.</p>
+    </li>
+
+    <li class="step" style="--pc:var(--nauvis)">
+      <header><span class="n">4</span><img src="../icons/Cargo_landing_pad.png" alt=""><h3>Que las piezas viajen a Nauvis</h3><span class="when">todas en Nauvis hacia el minuto 73</span></header>
+      <div class="do">
+        <div><img src="../icons/Space_platform_hub.png" alt=""><p>En la nave <b>«aquilo»</b>, añade un grupo nuevo que importe de <b>Aquilo</b>: torreta railgun 6, reactor de fusión 2, generador de fusión 8, celda de fusión 100 y barril de fluorocetona fría 30.</p></div>
+        <div><img src="../icons/Cargo_landing_pad.png" alt=""><p>En la plataforma de aterrizaje de <b>Nauvis</b>, añade el mismo grupo, también importando de Aquilo.</p></div>
+      </div>
+      <p class="why">La nave las recoge en Aquilo y las baja en Nauvis en su vuelta normal. Las celdas y los barriles son para arrancar la nave nueva; Nauvis no tiene ninguno.</p>
+    </li>
+
+    <li class="step" style="--pc:var(--nauvis)">
+      <header><span class="n">5</span><img src="../icons/Space_platform_starter_pack.png" alt=""><h3>Empieza la nave en la órbita de Nauvis</h3><span class="when">completa en el minuto 73</span></header>
+      <div class="do">
+        <div><img src="../icons/Space_platform_starter_pack.png" alt=""><p>Crea una plataforma nueva en Nauvis con un paquete de inicio (tu ensambladora tiene uno listo).</p></div>
+        <div><img src="../icons/Space_platform_hub.png" alt=""><p>Pega encima el blueprint <b>Victory Ship con arranque</b> de más abajo, con el hub del blueprint sobre el hub de la plataforma.</p></div>
+        <div><img src="../icons/Fusion_power_cell.png" alt=""><p>Comprueba en el hub que está activo el grupo de <b>50 celdas de fusión</b> de Nauvis, y que el horario es el del blueprint: Nauvis (todas las peticiones satisfechas, señal verde y 30 s), Gleba (sin espera), Aquilo (todas las peticiones satisfechas y señal verde) y borde del sistema solar (30 s). Si no lo trae, ponlo así.</p></div>
+      </div>
+      <p class="why">La nave se construye con lo que hay en Nauvis; las 6 torretas railgun, los 2 reactores y los 8 generadores entran cuando llegan del paso 4. El blueprint ya trae lo necesario para que la fusión arranque sola (ver abajo).</p>
+    </li>
+
+    <li class="step" style="--pc:var(--edge)">
+      <header><span class="n">6</span><img src="../icons/Solar_system_edge.png" alt=""><h3>Espera: carga munición, sale y gana</h3><span class="when">sale en el 141, gana en el 156</span></header>
+      <ul>
+        <li>Con la fusión en marcha, la nave fabrica su propia munición con los asteroides. Sale de Nauvis cuando tiene combustible y munición: 600 cargadores perforantes, 400 cohetes explosivos y 300 balas de railgun en sus cintas. En la prueba con tu save tardó 68 minutos desde que quedó completa.</li>
+        <li>Pasa por Gleba sin parar, para un momento en Aquilo y tarda unos 11 minutos de Aquilo al borde.</li>
+        <li>Al parar en el borde sale la pantalla de victoria.</li>
+      </ul>
+    </li>
+  </ol>
+  <div class="warnbox"><b>!</b><span>No quites la pausa a «Aquilo 2» sin cargar antes sus torretas de balas. Si quieres usarla, lleva cargadores a cada torreta; si no, déjala parada.</span></div>
+  <div class="warnbox"><b>!</b><span>Después de ganar, no vuelvas a montar las 4 plantas de ciencia criogénica tal como están. En la prueba con tu save, al volver a ponerlas Aquilo pasó a gastar unos 120 MW, los depósitos de agua se vaciaron y una hora después se quedó sin electricidad (del minuto 61 al 121). Antes hace falta más agua, con más plantas que separen la solución amoniacal y fundan hielo; eso no lo he probado.</span></div>
+</section>
+
+<section>
+  <h2>El blueprint</h2>
+  <p>Es la Victory Ship de Nilaus con cuatro cambios, para que funcione sin que tengas que subir a la nave:</p>
+  <ul>
+    <li><b>8 paneles solares</b> en 72 baldosas a la izquierda, entre dos recolectores y lejos de los propulsores. Dan la electricidad para arrancar la fusión. Puedes quitarlos cuando los generadores funcionen.</li>
+    <li><b>10 barriles de fluorocetona fría</b> pedidos para la ensambladora que los vacía. Ningún brazo la alimenta, y sin fluorocetona los reactores no arrancan.</li>
+    <li>El grupo de <b>50 celdas de fusión</b> del hub, activado.</li>
+    <li>Objetivos de munición del combinador constante: 600 cargadores perforantes, 400 cohetes explosivos y 300 balas de railgun, la quinta parte de lo que pone Nilaus. Así sale unas 2,5 horas antes, y llegó sin perder nada en las 5 pruebas de vuelo.</li>
+  </ul>
+  <div class="bpbox">
+    <textarea id="bp" readonly aria-label="Blueprint Victory Ship con arranque">0eNrt3V1vIzua2PGv0vBVAtiTel7IqjqbLJCbXAYBEuRm96ChttV9lJEtj2T3zNnF+e4pyW9lW1SR/KtnunuFBXaO2zKrxKqH9ZBF/vjvZ5+W9/Pb9eLm7uyXfz9bXK5uNme//Mu/n20WX25my+2/3cyu52e/nG1uZ5fzi9vl7O7zan19sbmbre/m64vhX/989sf52eLmav63s1/kj/Px3979fvvyt8vV5exusbo5O38uc7WcrS82v2/u5tcX86sv81FJ+rqkx79YzxbLL/c3F3f36/X8bvRx2/vxz/eb4YAX6/ns8m61Hn3c//j1/Gx+c7e4W8wfvvDuh98/3txff5qvhy/yfJK3i+E7nJ/drjaL3dkPpQ8FXEj3p3B+9vvZL6H/U/hje/Q3JWh2CbHZX4JNltBOnIM/lzCqtH3l7Eq50DjU0HAzrNZDIRfLxeZuVzVP1/blul3PlsuL6/nd8D+Ly4vZcP3Wq8XV2fYMni7f84ev51eL++vDn7Y3RV/O1p9WN4kP+9uiD346vCl69bfF1XzvJ+Pbct9+dLhlhhtstZ5f3N881tJiM786++VufT/fU/svh34q4+JytVzOd/finqsQH6/mhdpwOc/Prhbr4bO7T8hQn0Ns3q1Xy4+f5r/Nvg5H3/7d5WJ9eb+4+7iZ3338vFgOR9k8nc7ZX+5ny+F0hsPf31yurq93kbeeb+6XdxeLm6/Dya7Ww29v7pfLPScfa09e/vHn3j6f+6f75Z+HP9jMt43VodPehtLr0/Y9BXeVlaLNP75S+spzd/3Hn7s0k01hnGgKRTLbwvgYg3JqC4/YFoqWVb/0p+o/ZvVbYfW3p+o/ZvV7YfWHU/Ufs/pDYfU3p+o/ZvXHsurvTrV/zNpvy2r/1Ac8au13ZbXvp9o/Zu33RbV/SvmPWfnaFFW+nSr/mJVf1t095ZtHrfyyzu6pr3XUyi/r6oqeav+YtV/W05VTvnPU2i/r6Mop1z9q7Zf1c/WU8Ry19sv6uXpKeY5a+2X9XD3lPEet/bJ+rp5erhyz9q2wo3vKeY5a+2U9XTvlPEet/bKurp3G9o9a+2V9XT+91zpq7Zf1df2UcR619sv6un7KOI9a+2V93XAaZTtq7Zf1dcMp4zxq7Zf1dcOp5Tlq7b/0de9+W99vUhN7H6bWa2Ji/EuX7c2Sgj1Fhed52d27qbCedWl/u/8yz72yu88erHx7/Vlaof5ynuvV5Z/ndzlVIQ+zgjO++6fFl9yvvv1o5jfffhR/cS3/4v1P8LVfihu+76fV8GdX8/WX9Wr434tP8+XB7/9+nvx2Zu/jOp/V/d3t/d3ZvmN6eVWb/AR1Hcq/t/8M91jMX4Lx9L1D2H3v1df5ej0c/ePmbnb554+bxb8NpcR9x2gnFwWEqfVRL0/y5ermy8Vvs6Eyrg6erT8/DELOihHv8yvipeg9Sy72rS9qaspuck47SEXR0mcVrTVFx6yiraborOsYvKLovPoIFSV3WSXHipLzaqOtKNmzSu5qLmFeuFSEouScc6yIQ80quCIKs65frIjBrAiMFREoeXVREYBiWSVXBGBeexQrAnDfUsF9RVdEoOZVR0UEalZsx4oA1Kx1mW1NBGa1oW1FCFpWbbQVMWhZ0d1WBKHl1UZFEFrWU7CtCELPS5Paiij0vIquCELPajnaiiAMWe1oWxGEIavh6KYX6T4X2O7PxzvJL6JLFKH5RSR6BV1B/NhzXv3uunb7ivY3fe+79exmc7ta3yV73lbW4egCOIInKiRWjBjYG81gcoyga8GZa1btd+AIWalg16OaasY1tbhJVFTf1H8NSdzzvYAyE6HYKygz0UL0BsqMiTJBUO56j/vKBGEoiTDsURhKZhj2bUXrl5fD9x36ApIXHT2o+YTEIw0IuRRI0YCQ61JlgpBrU2WCkHt4KB7CQtbz2dXH7bjbx+2nhmM/miHnz594+veHj16vruZbHWrvmYJADqlvDwLZU2XG+jItVWaLnjx5bYM04Ama9QCVBj1B8x6gIvXhnGohpD6aJVVkfTBrqsj6WE7deFIfdKn4kPqYS4Wx1IdcTBVZn6+mmlohD8guM4alL3/AZ/XhRRtw+pIZuwoCLRVpWh9pkgo1rQ81ScWa1sdaKqkUrQ+2VPIrWh9tqSRdtD7cUp0J0frHWarTI0oeYI+v0KaD2OqfYHlvAMUEfA/Ny9XFwCMuFXhWH3iaCjyrD7zUoIpYfeBpKvCsPvA0FXhWH3iaCjyrDzxNBZ7Vd/w01Udz8kSzJjOYXcqfyJaXTruSL6B5Uewgq0xFnNdHnKUizusjzlIR5/URZ6mI8/qIs1TEeX3EWSrivD7iLBVxof7B5qm+WSCPMpfMKA71zzLPGj6TYOR7WF4wB9CfSwVeqA88TwVeqA88TwVeIIMo3ubeKF15c+9d3h1Ckk/v8+6QWB+iIRWicfrNn028PJSYuxbRHt9qnublH1V5LM8CNP32dO/tHR0cItWQxAAKzWu4Y82bG33z6nG6YYktOYy0meHf1ddXsncfe1Bo6sq2DSg09SxrBRSaynZbBYWmOsItCMjkUFkLQjD5eq0FIZhKJNtYX2Yq4W3b+jJTT60WhNPf9/VaC2I0FaIdCNFUhHYgQlMB2oEATcVnR+IzVSYIz1R0dvXRmSyyPjiT37w+NpMXqD40k/dRfQylbve+PoRSUdnXR1DqAd/XB1Cq5ezr4yfVwPf14ZN6DvX10ZN8XvYgfFLx09fHTzID6esDKJkq9fURlMrptKkPoVTyqU19DKWyZG3qgyj1Dkyb+ihKvQPTpj6MUhMUtamPI21SZdbHkUqqTPAc0lSZ9XGUeqWlTX0cpV5pqdTHUap7rlIfR6lXWir1cZR6paVSH0epV1oq9XGUeqWlUh9HloojqY8jS8WR1MeRpeJIQEKXiiOpj6PUiyrV+jhKvahSrY+j1Isq1fo4Sr2oUq2Po9SLKtX6OEq9qFKtj6PUiyrV+jjyVBxpfRx5Ko60Po48FUcKekapOLL6OEq9d1Krj6PUeye1+jjyVBxZfRx5Ko6sPo48FUdWH0chb62sWsEKwOeyU/Fk0+yETryp0mxBSh9HpU582nG3iOjL6v8EJh95k4imsP5PgN1x61+yDDU9uD25esEKdnkeYH/XZncF5o+6VRzzPSLQ7S27/OkmZS+w1UPN6adSkYq5Z1L25lpHU9EmASt5AwH90IKVjibMpZ7zMrVaVUcz5KYLSWWHoSkoJHWvBCkoJJVPBy0oJJXoh4oQ7vISvRKlSZJLW87Pnncv33fPvrtfLy5/u7/589l4k/PhRhsa9bPtu9nr29l6tt1j/Zez/7b/zn53V9cV+FKtr+/9ktKGKLnfzN/u3r6noivasfcaT+Iixoqy/XQVK65iW1HTfeZV7MrL3rMy5XQVp69izZxPGQ9rlnueGvOfScmRqSjV6Ytn3oVRqw+RO7gwmvY4VRPJ8YCKeY1NYeZZopw1k5lnjOCE8zLPEuGseTVVcm9p09lcM5nNjSYpPvTZlrPr28NFNZMztOY3s0/Lp0T01bSsq+dCPy/Wm7uhW/TlZmgphp8f4/PrYn13v2s7ns5q94mLL+v5/Obs4bhDj+pmSL6bN+3LP5/9sfv98uFk1rtPfNk1rZ92/z3bboe8d5u1l8i/ml8Ojdv6Yij50+JmV/KhyugTNfFYzMtX3uzqZ/TTvySr4PPyfsju3/VmLz7fz5cPNTD60v96r0Oo7dqzwuK2rfjQKV2ninz61/nHx4JmN1d7j/N8D87Xl4ubLxe7VnpzcT37Mvu3xc38WOXP/3a7HK7D1/nFQ6/tWOU+Yemz6+tVWZnD0+zhcfJwOWvu5dvfh1vk/ubu4+f16vrjwwTlXz7Plpv5tvT58L8fXw7x6x/7796XZ85s6AL+NiQQw8M+8wZuEzfwS0lv7uHCuJ3PLn/bftXNfFtM+d+tbufDtdid+tnF2VOFl5czPu2PN/O7v67Wf959n/VLO/VwXR6r/80pv/+b3cee/2iXySSuzygVe2y8cq9O2JM87rtam4ffb17/96vs8pvlnNt/uN+2x7spR4vr7RNzdztv/2Z2/3WxOX5aWnbMI2SuZQeU8cBEolUsOmrMOupL3b5rK4uO5llHs/O9LWjRkSzrlpHzrEdj0ZFD0zTjY+h59vOy/Di//pFqul8qcbbZzK8/Lbe3yvXQZg23yIUdahseCcKhZVjcJi75w+8+7jnbxd38+rEpuBo9Cje38/nVxfXq6n65Pfofzx/c1tPwdPo6nP9q/ftjG/L809Ao7Qa5hyTroUr3/Ea2VXD+5njzz58Xl4v5zeXv5KCaPKhtD/rr3or36op/XKV+qvi6ig+vOi0Xd6uLh279oSr3PA1dR+tjLn+bXy8uhwTgdrntLBwq/E0gXa6Gv9r8fnP323wzNEQVV/M4tXvokp4nr0iy3iu6nu/F4G4ij3h4ph93LKhiMVFTOKRSsQqoKRxSyZCEm/GmIXvLkPwyUi9eMizhZmpop8vdorM5ver+JvuS+zjgvqwuPs1+P1T9+y9iKCkkUcaovR2ypN8SzcnodddzK7unx7EtYXgK17S4t+uhnR3i7+v2Bvt2j9G9LetokdZkJTy+03muhdnV19nN5fbR//NUR5dfHY8vR95Xx9t+2o9aF33+lnz9m9kk39sWfPsaysmpDiF/qkM87lSHPn/7jL5wTk35SsK+8MVG+cLCvvBNRG8V1ZN6ETFaYZjIKfrJ9xDlSwr78eq/jG/8coPt4jbnK78nwKcS4MV6dXMx3KbHTYFH6xjzzz1+y9c0bwZJrlfDN7i5uFzd3j69UEi9pflvu7c0/4hKrIBo+5wtIpOsiI7WdeZft27PPXfsq/g8HL29XruqfnXNwtuL9l8zLtrlca+XNeUt+PvtRLq9JUvp4E//euum54TlNOIzOeJjjZZfx8TCChst7L1c/776Mt9mE6kRnv71PlDvB+w2P8KFO1b+eujSpX7jyd+E5G9i8jdt+hbx4lvk/ZDg/lAP5SUXj3pt7pef79f1rV9isrjs/UI5Xe7nr9K+e3v4vq+15z3cj9ndsqYtv9hd3m3U1WanmUOQVrNHRH9gDDJjwpuNlrZvhlqeDb2+4fn/50NH0swX0sPF3r24v1/P89/V/5+zvW/JTCS3f5EaOrXy1fFdWZ/NytfKd2V9NpP8Dce7n2nZgkmYuv7dVP/SRsv5P99vhj+9GJKH+ToxA6NL76S8P3xHK/uLitfM4rvSjLVLbti8DYWXXOj6drgrht7car0a7qjVUNrlajm0OLPhzlrWPACSZeU+A/TlGfD8Fl2aZKMv4zG2q9nB6k68FDHN72p06dUb36yb9twfftVJ223gVdxL+xZdayt3GLqiwRtTLb5A75dPbK/Q4beXL93h41aPlZ99X372s+XlEGBHPnWvvbKaeWVDed7TjW2hnERHC8b+uuTO0vub5pFFsVwNjfIWphyy6pwjeF4NdbUHsCbvAH157VjejAyzpv7yWp7ublbd+qSwGhvhFYV17lm7tppVZ4uePGcvbmW+766uhfIv9PBYPq2vmmjWLdaHpfd1vc1pZKSbEPXNuuwiUh3BXCajO01d+QZTV2y8+VBaaegOboduXtzgt4Wd+QIGop1aWGblWwm1hSMDPvkCtp3sII8Yh8ksoH29v+E/+v2olaMRbVn/o3z3ojaZyO8/wNsBxs3tUDmHa18lp+C+9szfJ8B7M5lQkeG1yQy4y8j3ghQHp2ZtNWNBwXfp09/lwFMxVDcOe9SZvQfw6gPkvWIp3wipfb0X2+RVifVX5eBa8AO3WHW8m+d1jEaWQHZza3mvt0OfP8W+LZvGbNNr5NupDGy8LdL93rXG7YtWl/Ou4RuuOv6fr4fcbN+I297vqKPx2qc0frVcDt9k74BwfDP579DX3Mzv3j4RR8/S+5vhBK93c/DX86G3dncxGlq9uV8u955u/gDV85mmgF97t/A/I1zjgSl4GeFavt1RLEwIa3Y7ejmGVT0aYlv/rfJa1mlBIE7mjbHPLSNFq1v5nkaxLLsq398oFm0sbOV7HcXkMOneNr1836P4epB08gBefYC8PLEN9RFUlyeOVoN9ms8ud21i8ggPzcBx5/xIcjaDZMxmaFtQYV1Vi1O+1Cqms9+9B+hrD5CZ7XbVTYnlxUlX3ZRY5guFrrotyc09R+u3JnPPWJZ7jpYmTcbc41D59xRzo0VR06cfvr/TL2jxHofKv6vTBy3ewTlQ6WdEl50BhYT9aF12AhRSr276JruIVK+ql6zlfPHAkkDrtaCMRBHFeUoozMT7/NdcYXJotnzVSShMsUfLTqYmbYWfatJWP/m6J0z2Lfouv4zU3J7RGozP24Zk/fuBYtpk73u3k+Tr/SbHc8qfxrWHq7G8+46nzp4fb2K/jxdopJ424fU4+3f0tPHRKpDpG0NC5qqcifvkZYrRf6g7RfNHJENyHdTeZNab6idO3uCBl2/8FooGD7ypfgipZNZRrD5CVufem4rMLZDOvTddcRqguXdUD75M1VsgL99kLhT1i718x7lQ9BbIyyfYh2THe/9lkepAz3y54eK56UZqJx2fnqoexksp9hYRyxvLYJnfsM2b/RJOs1++wewXL9+rz8t6Ry4VbZcf6NJktMQFk+d9ihJwnVzq41MZv48mi2esxfCpzR1cLfecPFWC1173zBylfOM+L8tRynfx88IcRQuMA09mJ/tPvngGtSdzk8TJ97VHsMxnkzXl1WNZk5t8NH96elG1v15UnVxXdFpj/X2tsfbyKe1eNKXdy6e0+8SUdi+Y0u6HprRfL9brbff8YWLI9zLB3QsmuHvRemWvmd/tOfO702mAtbWXPzc9fzP7+2Bi7MkFy4my+7c5w3o+S0zW8Yd8odt7y+ZNcPaDSKOPJjhPumF2csOOOGztBTO/rcwN8/J54FaY/btXnHxmhBRs82dvXmS8aUqyd0Z0j1OZt032BrzNLSP1FPKu+JuXT4z/Fqs33St6g/Z6xH567Co05dWj08u0vkmFBAEV0mUtR/SgtWEuCfbIQ3XLkdm9K58kboXdu1DefORpXj6aHp5pI9hJ86p+lVOwv55NaF4eyhvWPPbJR1Pgs0v+gToOo1n4aQTKEgjUq376z6dAeZTya39aNpz1+IzVj7ZMBstj9ZMutxcZPb8XacnXK3ufoqNlCIe7bKe3K9/i7Ur5Bo5a2L8q2L9Rp+ae+fTiC53s3EwvvtCJzk3b5IeDJqdm7K2t8lUXWpa1thXLNfVA3prT2ynfsUlPGzYdIe8s37BJT/s1HaPeQ3n74HnvnUp2a9L/SJs1eVv+nKHdl2+wc5OXLyfSwnSxfD2RFqaL0/s26dScoOltm3RqTtD0rk06sUzBu+LMWgqzoy5/9Fkms6PRSpypefPyalbJDz5v3rtY/sUfE7If/ItPDtTLZD48Ws6TMfVHJqf+dH35Le1ZI1TTS35kInPvJbeE1MJrL99nRsoy9L660ckc/O29+gAx7wCh+gB5bwX7WH2AvG5Ynx1XlgqD6XU4MiEqet9nF5F4JIQmO2QsporIjhlrU0VodhFdqgjLLqJPFeHZzUeTKiJkFyGpIqrv3cwELzRt7REyE7zQFMwqkXGql1N2JjYojzM49DQgeMQBwTBaVZFT/dqfqv+o1S9l1X8aDj9u9efPZGrezCF7PYqQPV8niJUfMi9NClKc6DVl3dcwvXSnmep/BIm5ZXiqhDZjVWrzarny66v1MjQ23DvbMdLhDqrbyeEHW2UaRqtrpqvucUHvu9p6XKB7uaXk/kNUWgEW2JQtzQ3a1MasZq1qDFoxnatJw1vTk7uCavVXsryvZNUH8LwDVDekGjIvewBXJdasnw0awSHbqhuhra7GLu86ddUH6PMO0NceIG/NcbDq8M9buBQMhL9p1Y1mmvuATw2mBCtPkvJWfQSrDu39az4OKaQ752K7hmiEXXyeLTev4dXdLx4+OzwL59vH2t4TD7UnntvLHy2IeeJch0f99afFTWJsuEl29RMK7ebh95vX//2qA7P/BdwkQZvzTu5lp6zhMf/rH/trebTC8nZ2Od++bL37PBR48dv9p/dV0Oy+f3PIw7lefR1ypo+f16vrp5eM43+/W40AlL/czzcjuDZRSa87cQffWD4O8N+u/rrN1+bLZVlFbaetL66399jj+Q/l3n9dbM62FTg64eF3Hz/df/485naffnm92Gy2X3R3S63vd9/n4/VsOOfFEApPVTKkhF8XVw8V8nF199t8/fGp5p+CZu/l6qYneT5cI4+H+gFvpwX+mNM6w2iFVnphVXPQWQuevVThWD1il+IjZnaIvTQTLe0P+9Qo9XR3eHJfiqnecMGmFM3Ey65QvElEk1yDv/+CtJXla+YzLH8dUlO2OCN4X1zNeUvvQ2jKS/a8kosj6/19v782ghaX3GaWbOW10efVhheXnLc7XAjlvbkDaXxGz2q0niez+jMFoRDazOYombuPVqxMTVlrknDueBfuxeUPDMGlHtWj1TfZtXSYk3hepvL06N8Njw+P3fXPU2vjRT2ZteZyqrXix8BpsU/W7M0QaxPM3Hf779b65D9ZKne8D6PFP4deSZ7ex3+TN5KZ66NOr+O/Te3Hoto/vY0/bu2/5J5Xw5P3ajtmdWD8UcoGHx+LfNnravc8Hv/0L3TvK2ma7bd+aFwfCiwpavu38+Xw3HkpIDFMGUtffBTOUw8xe1Lv5DT1MFo+NzFb+6eapR5Ga/tyv/fPMEk9tFPvfybnqIfRCsLpOeqTU9RD68V3c96L4jZkftXU4N1ofdfUmISM3Zy9ZZUD05Lc4jXn/e67tUsFB6wyoEPxWqayufhhciXT1DTwULz3kbxetTd5hlp6K3vY1w84vAPx5XFNodBZ9Z1SuZV66PINg/R06P2XIGQ7eHqAwQtd6WB74VL80GUvkZxciR8mNwGaXIgfJjcBmliHH/qmssIyo3+0Wihv/bS+3j/wBUl6BAln19er09LpQ1Preq2t8nCq8soqt9oq705VXlnlXlnlb12GU5VnV3kopJx1vC4u41kRa8tv88pvMx+WyeVvfe4TO7n6rc+f96wTy+DiaGFiWX151h5ysZHK3CAv746N1pbvqRqx2hJDqsTpjUWfy2i/t73GYhPK77asWSexiZmREJpUzeZGY0qniE1uNKZwipi5UPIEp32Lsek4Wic5xY2ftPFjDidGyX57XYiNx+L9uAqt8Zi/1s/KtkyN4sUl79kmp2CWZpxc+jfJjMfJlX8TyngcLfxLPeDsu91MMxbvbFUGVEcZz1BcrWdD6N/NdjMeEuWmIIqopcmaFSW3cbQmraz8zGRQawM7MxnU4rj2fTPc/q5jsPHdorbpMVhD253EikVuhrYqj5q/L6Aldz/Zf8nbzLYrmb+NF6slJ+cf3vQkFq9HK9wbL75bjzZ9ybK2xksP1EfLfr5Pbo0XJ5eeTe6MF63k1ePkxnhxtN4sueDaS5aqb3fR/u6Gfo642jqOFrpN1tjhFer/AdamR8tv8byIJo7Fm1WVbZcYrSuN+7z1FNH64oKzllPE/KVRXrQyIXpxE5i3MCEWL4DyCR0sulU/IB6Tw+kngnv1MVyyNqCJHuoPoblfI9YfwzK/Rlt647h/D7suRS8O/rz13dFrM6TMGdkxNJUHyFyGHYMUt+ghywKIITc7So5iBsstIZUPhbzZ5afNtb/JKOZooVpyvXTIWC/9vGrm51g4HUPpVJxQ2K/K3xIqTE3FiaGrPtm8vu5obdrExNXwZnDxh564GuPU7L+Xr5uQT2OU7CJSGVbUzCJSq7hj8QZBoYiUitFry5e88kNt+ZpXfm205/lUMba15Xte+eXzbkOajM5IM8erARLj7uH1Mu/vady9beqrq2qacize1ScUqVGxYlOfUNoJG03Bn7rm1n9/19yrayi3C9nWtlKeyq7b2nbJU9l2W5x2nFb+5nVg29okLLefWbzUIRT2M7vcbCfZl+tebY3zZXXxabZnrDY+5p77i9D8IhIljLqk99e3qT8OUqq3zW+2vunVk1A1EtuunotnywW3L1te3X//9eyP/d9xPH/06Z5eLZfz/asO4psJKIe+5WZ+9/ZmH4XJ/c1wftePLxw298u7i1E7fHO/XO492+xtjJ9PVFOpbFc+hhYPzALJaNa70uQtFnYFuw58JavKR7q++jvl9Rgnd2qJkz2n0eKLqZVwcWIlXCzesyUm18Ht/7pWfq6pO7x4d5ZYRG7F4s1ZYhm5FftYGu7vuzmJktvSki33nLvMqTJxPFUm48boCye2xOSs870n3hZPo47JmTmJA0jlAVwzD1Abm+/n5iQOYLUH6DMP4NUNeKXJ0k7uQxMncrV2cg70cwmeKqHNLSGkSijNmduyR2vbZL/5badGWVtpqk8265nZytRQYTv1zGxHE1gv17+vvsy3faiEh/Vc2mFF7PPyfrVe/Xl+t7qZDznmanl4NH/vWVkR4/F0Yu8Tm6MpHhP91uHAm/m2iPd/kuqZ/vEmc//nXU0c77h7O7DvD/r0D/OPj23I0FpXnslIMemazAPVWidf1vP5zcNBb3//uMOGHxDhh7T80fvN1VDa0WTokhuu/eY3XOoqftO7rfSgB+8JdLelb+If91YLVbda/81vtQO3Dr/wB65xxXG/Udt2MHh+3BsuVqYheV3ZdrSkIi/fbws7FNJlpjmphayt9JklpBayttpkT6lpJxaytsVrF9rCDpKWv9xpD3SRcroX+esZ2uppZNt5yxer9XHnkbXqxWeeNY+s1VAZd7m9yIKlCm2y97j/1NvMeEl21EZLFQ5N0upOk7S+wSStdrTIIzlJq8uYpLXn+f5jTs9qx6tSkktnHqokJMZZWyt9J98VDj6YVh8gb8BgtDJlYlpW9zNNy2ptaoeMbnKgxELBop6X4kLedYlVhWde9LbyrsrM/6z8bVR3YOeM6Rds7Wh5Rh6G072effXcvt0u5uvL7d/uTnYzFPFl9m9DGScY58CCoTZ/EUuXnjO2t2Cpva7t6+s69O/ms/U1up7Hqd+/0yKu1rX4mqQ6S26VV+EtNXWKrqormfusSgGibcXKpC6n+5dukIs3feomaKM2f1lSd5p2VtTf9a72WmV2S9+tn8q//erW7Levtr869C6+e71if98I6hDgt9vM6349z5+V9X/2z7pqg2TGcrIfPVpwNYUG9Sc06Jh9hpA9otWXoUFtKJ2v0xf2I0OoPkBelyJ/87B+ClxoJ7cL6yf7ZiFjD89+/zvif8AUztHw/tM7hfdvFP744+AwzHp+O3Tg57t9Ub/P5DaV3oQ+/1q1P+C1evMA/3Ev1HijtKkL1f+AF+p96vYDXyupbPAzh3iKNynry7ZGbaNlPgSSnZ7RisKpff365J6R2xv3erFeb++Xp422f+ItJNvRMsnsSuv2EE2JOnu/M+Ln+/nyJ6q+WFx9Lqfqe66+trJV8axFtG3xFld98tV0otXqS9PgzFfHbVN75pl99Lb2gZG5NKyd3MGpn+r5jlaPHtxIrzm9Qv4Wr5BHy18PLKt7rv39lzAUlJEo4u3I4uZ2aPP271bUFAgE7WhdazK9fSzx8DvyPUOAP+g78uIFqdIUDky0+XsCNpPT67um/nTzhjk6qTjd1DhHN7mnXTM50NFZfhmpmWyjlaAPrcpytm/N60tJ/eQK0G/Qn/vv77bFfNOb+9d71Rh2XbrL1fLhfNa7Tt+XXXP/afffs+39vrcWQmEtdN9BLWzb06NWQiyshPY7qIRw7DuhLayE+B1Ugh77Tnhp+mdDavDbkPEMT7SDW+c+10eqNl4KejMdPTH7Ovm6+GUi+OuF76vdi5rdKZ39l7OnydZFdbr/tU3xYufnypAsnqjtqx9donkHkOoD5PWtitdHvxzA8w5g1QfIm2xSvGr65QAx7wCh+gB575H6WH2AvG5o31YfoM87QHXGqZmBVv4u+uUQWoE/dE2Tvx1vk0TB9naqu3c7VJV8G69xH7qmOs41a+pj11hxjp3X2ehGi6yzr0Tm6v9ucjX1S4mJAeuuqY5ez71d2uKqrbF9t93fo05R6Zqu/MRPs3/yqrY6tckcWuykOrfJHFvsJpe9v5SYGDvoJLszntpIo5PsvnhoU0Xkbyovbyb3vI7Q7D2YOgnlh8yb1tIVrzMcHSGvRZe24uSTt0BXf7qad7rZCO5L0T/DcotOpyyn0fdNxYZKfhmpEFXNLyN1m6jll+GpMjy/jFS6oCG/DE2VEfPLkFQZbX4ZTaqMLm/IRX7mIchutEgvrxZ+wiHIbrQuL68SfsIhyM6ksBJ+wiHIbrT4MXcIUo49BDn/2+1yOMbX+cXDA3vv0KN+w6HHzqw4xfF9s5hOHaGJjpCV5955AxpWnmHH0xWsuYKxuKLbvCtY3s3oTlew5gp2xRXd513BimFfSe/QkDHs601tbzJvbWznUn2AmHcABXXWVg0uu1V/p6wNCDv36gMkVsd2HmqLtFR3qGKXt5dCpWbH1M6ze3HJ8WvvsotI9Yu9zy4i1T0P2UMNqf0Iu5A90mCpwYqQPdBgXaqI7HGGlHLVhexhhhRz1YXquzt3eDhUjxLmDg+H7Hs7OTAb8vSi7UN+Nyarp7mnR5x72o3WiOVUv/an6j9m9Y9WfmVV/2nm9XGrXzKoqsfKj6mGvHjF1nbQOPUyZm++WLxF3OgIeT3p4k3iRkfQvO9QLmWMjiE1HYUYwSGlLs8uXmgzOmLmzdDVHyGv/xP7+iNkzTjrihfdjI5geUeQ+iPk3dBtfdjnTV3sWiP3b1MTMm3mjHX9qV8XtaGwFn7G10VtLKyEn/F1UdsWVsLP+LqoLZ+xrsd+XfQk8syur1d7XxVtZ9t8s1dFbQ9a4qpdwLqu/hGZ9/zqwBMy7wD1D8gm7wDVaXFm+dVJcWYFhdryM69wrC0/L8fqqnPdfVNfD7WZ6/ns6uPWbt8G/N1wHps9zefu3x8+er26mieWuXZddf6clz131dlzXv7fVzcMeXML++p2ocsrv7pZ6PPKr24VJK9Z6Oubhbx2oa9uFzK7Ln11w5DZ++qrW4bMDmRfHcSZfeC+OorzuvF9Ux3GeUuW+qY6jvOWLPVNdSDnLVnqm+pIzoMJ+qY6kvPWRPVN/RNe8w5QHclqeQeojmT1vANUR3Le2/y+qY7kvNHZ/t0qjILOQdWux71Uh3bey/xeFHylvqa/0wsY7LKmqhYLFq1pcg7A5OyjVz3XY87p6QUMqZvWXaX6LkVeeyPV7Y3ltTdS3d5YXnsj1e2N5bU3Wp05WF7moNXNi+VlDlqdOVhe5qDVmYPnZQ5anTl4Xuag1ZmD52UOWh3JeSRcr/WjA3mRrNWR7HmRrNWR7HmRbNWR7HmRbNWRnKfn9VYdyZmTmHqrDuXMSUx9wfT056ITS7b60Yz09exqdrCMkCpjcumYTkyq6kfTqg9OK7HHbchPs0qOOKukL5hrbWUzQXorbpIsPRNk7xHKZ1e/HCGv3fYKWuPlGDVTxnvX+i+V9zgtn19t6ckt+9updzOsi+qtqcr3y6dg25vl1ZMVF+uPkPeM8rb+CHmP2eJ9XkZHyIt7r4/7vAHPPtTHfd6YbR9I3EtV3Actb4klb+ffPhj5OlIVjsXbmYyOmNexCfUBnxfvoT7e88I91Id7XrSH+mjPC/ZQH+x5sR7rYz0v1Is3SXg5QF7nMip5FtY0JbH+AZ/5fI/k+V73eI/V0Z7XmsTqYM8bJYnVsZ6X1cXqUM+8jasjPS8O2+pAz2tI2uo4z2sJ2+q8Pa8pb8EzvKtpRVovTkgyx0naUP9VpK71aOujOy+82+rwzpsI0bfV8Z03EaJvqwM8M6nuqiM8s1/QVYd4Ztemq47xzN5ZV/3kzuxgduDBLX1NM9JVP7c1c1C0i/XfSes6N139wzwv2rvqaM+cLNFVR3vm0FlfHe2Zo399dbRnDmD21dGeRyP2fXW0a1609yDatSra+1CcNGTiun0PwtzqwryvDnPLC/O+PmnPC/O+Oszz5ihI01THed4kheEI1YGeN0thOEJ1pOdNUxiOUB3qefMUhiNUj7flTVQYjlD9JM+bqTAcAYS416y7HQ5ZHeKeN/g6HKID36pqRc5wzPreembcS3Xce2bcS3Xce2bcCxia87bqfhMrfkB6l3mjCXjce193o0l1o5A552E4xOQkA5uYZDCU8RLmy9XNl4vtAp351aHa9/TL6NR55r9L9zIzeii7ryg7t4JHs/SyC5c+t3CpKDzmFq4VhedeT7XywrNrxcvLzm0GNJSXnV0nsbxszy27rbiYE/vm7j9QeaBK7ncoj9PcNMLKozT3qlp5jOZGqJVHqGTXSHmAiuWWXR6g2a2WlQfo+/HDVNnlAfr+OZETRFYerZpd+eUBqrmtjFVEaG7le3mIam6r7uUxarl14uVBarlti5cHqWXXSXmQWu4T2suD9H2PMCeQvDxiPbvyy4PUc1sxLw/SkNuye3mQhtzGZdoG9cnuxDQO+lxGlyxDs8vok2XYu7VbyQnU4blf8C68NGtO9W/3X+a5U6p3n83cXGb3WTqTeagLz95XJ7yZQPdD76szfPNQ/M37n+J7x+Lv/fgi4Ef/4m3xF/ef44rnP3PCeO1KwV5ow0Em/ekw2TDnYqnxaV79aVnLEZe1DPUvRfUvJyv4yPWvZfXfnur/uPVvZfUfTvV/3Pr3svpvTvV/3PoPRfXfnar/uNUfi6o/nqr/uNXfFlX/Seo/cvV3JdV/Sv2PXPt9Se2fPIHj1n5b1PE9pZ1Hrv2ibu+p03Xk2i/q9Mppe6gjV39Rn1dOWc+Rq7+oyyunnP/I1V/U45VTj/fI1V/U49VT2nnk6i/q8eop7zxy9Rf1ePWUeB65+ou6vKeNMY9c/V1Rn9dOieeRq7+o02unxPPI1V/U67VT4nnk6i/q9frpReORq7+o1+unxPPI1V/U6/VT4nnk6i/q9YbTiOeRq7+o1xtOieeRq7+o1xtOjc+Rq39kHPy2vt/snwf8UPlRUzN1R07R08lcXK6Wy/nl/u1iY5r39sM7Q27md283yhltsXN/c7m6vh6KOT9bzzf3y7uLxc3X4WxX6+G3N/fL5f6zl8qzl+/h5LXu5PcuWPy7n7zVnfzeRWJ/95P3qSnucXKKe5+ZerVPuwacmr+jNn/9JIvRTl/DdqqMbrqMLreM2CTLeGnKN6vlbH1xO7uZL98XtduA4Hlp+76iZORRZRbVJYuS0qJEkmVpcVmeLMsyy3q5esmivLSodG2F0qIO1FYsLmtXW0MUbS5/m1/dL+cPW9wtV0PzuLpbfN39HKwdfWK3tfz8crW+evjs5u5pQ/ab2f3XxWY43F9n4+3uHz72iOIM8f5xPf/L/Xxzt/m4Gf5y83kxxOvTFnnzj0+fu3loCB5/fGzV939u9yC4ev6Cb/eXn9gS/st6Pr85e9jE/nGn+ebNjn3/fPbH6FzuFtfz1IncLS7/vNnGbtPknv0fv24/+VKLX5bzT7Pho0NNrf66+Xh/s1zNrhY3X85++TxbbuavPzz7y/1iufpJq/zXzEp4uNc3vw9PheuL+dWX+eH6yL1+vw7/tz2Hvw45x7aAfwnneu5yrr+e7/7Tou7+O27/efSfD5/otv/pL//58IH+5V+3nzvXVs59+GHbOOm5tN3uV7v/3f1u+5PG/nz4r7Y5t+1Pw//K7ndPP9n5EKDnsvtJdr/T55+Gs5T+oZThoTUca2ict78zaYbfBXs4ld1nzkP7+JNuj2DDw2X3ybgtM8R2d7zddz4P27/e1sJDKTE8/LQt7bwNj7+zuPtd+/DT9jPnsfPHn9rH3/njTzb8znbH253Feds91MTuL8533Y3tj61sq2m7Lf3LT6348082HL7bFbP71+F34fF3vvtd//i7sP0pNg8/bU/4fLuv1+6T3cPhn34Ku5/i409x99Pj0bf/uztR3/20vWSdPVzmTnc/af/4U7/73cN32P3v8NPjbbL9393f+e6nbfV2j7dBt6uKrg2PP4XdT/Hxp7j7qX38qX38u4ebKbyqtZef5ennsP9nffo57v95qO9ff91GydOD4t2DxR73eNjO1HgK+tvZ5fzidjm7+7xaX1983rpqD6G7DeN3JSguQXAJDS2hpwUEWoDTAvCV5BcSFkCvIj0+rQB6Begt0MG/p0GAwxC3BEdojJ4uouIGUXGDqLhBVNogKm0QlTaIShtEpQ2i0gZRYYOosEFU2CAqbBAVNogKG0SFDaLSBlFpg6i0Qay/hx8HNk2qS4i4BMMlKC5BcAkNLaGnBXS0AHwz4Hsh0AKcFoBvRn4vwgLojUiPTyuAXgF6C9B7kAYBjULaDNB2CLeEuDHGzwOh98ARnopPl7HBz/YGP9vrSwi4BMMlKC5BcAkNLaGnBeD7Cd9O+G7CN5PTAvDNyO9FWAC9EenxaQXQK0BvAXoP0iCgUUibAdoO4ZYQN8b4eSD0HsJPRfxgPkJu8Hgj7RbiofwElBBxCQGX4LgEwyUoLkFwCQ0toacF4DsS35D4fsS3I74b8c3I70VYAL0R6fFpBdArQG8Beg/SIKBRSJsB2g7hlhA3xvh5gB9J+KmIH8w4NzhCevJUQocTnA4nOB1OcDqc4HQ4welwgtPhBKejCU5HE5yOJjgdTXA6muB0NMHpaILT0QSnowlOBxOcDiY4HUxwOpjgdDDB6WCC08EEp4MJTgcTnA4mOB1NcDqa4HQ0welogtPRBKejCU5HE5wOD+G0OMNpcYbT4gynxRlOizOcFmc4Lc5wWpzhtDTDaWmG09IMp6UZTksznJZmOC3NcFqa4bQ0w2lhhtPCDKeFGU4LM5wWZjgtzHBamOG0MMNpYYbTwgynpRlOSzOclmY4Lc1wWprhtDTDaWmG09IhnBanSBGnSBGnSBGnSBGnSBGnSBGnSBGnSBGnSJGmSJGmSJGmSJGmSJGmSJGmSJGmSJGmSJGmSBGmSBGmSBGmSBGmSBGmSBGmSBGmSBGmSBGmSBGmSJGmSJGmSJGmSJGmSJGmSJGmSJGmSJGmSDzBCTjBCTjBCTjBCTjBCTjBCTjBCTjBCTTBCTTBCTTBCTTBCTTBCTTBCTTBCTTBCTTBCTDBCTDBCTDBCTDBCTDBCTDBCTDBCTDBCTDBCTDBCTTBCTTBCTTBCTTBCTTBCTTBCTTBCTg/cZyfOM5PHOcnjvMTx/mJ4/zEcX7iND9xmp84zU+c5idO8xOn+YnT/MRpfuI0P3GYnzjMTxzmJw7zE4f5icP8xGF+4jA/cZifOMxPnOYnTvMTp/mJ0/zEaX7iND9xmp84zk8M5yeG8xPD+Qm2uRRjhYqxQsVYoVKssL6AjhaAb0h8P+LbEd+N+Gbk9yIsgN6I9Pi0AugVoLcAvQdpENAopM0AbYdwS4gbY/w8wI8k/FTED+Yj5AZPN6Li/ERxfqI4P1Gcn2A7VLEdqtgOVWqH1hfQ0QLwDYnvR3w74rsR34z8XoQF0BuRHp9WAL0C9Bag9yANAhqFtBmg7RBuCXFjjJ8H+JGEn4r4wXyE3ODpRsSELSgh4BIcl2C4BMUlCC6hoSX0tICOFoBvSHw/4tsR3434ZuT3IiyA3oj0+LQC6BWgtwC9B2kQ0CikzQBth3BLiBtj/DzAjyT8VMQP5iPkBk83ImZ4FTO8oATHJRguQXEJgktoaAk9LaCjBeAbEt+P+HbEdyO+Gfm9CAugNyI9Pq0AegXoLUDvQRoENAppM0DbIdwS4sYYPw/wIwk/FfGD+Qi5weONKJjhFczwCmZ4BTO8ghlewQyvYIZXKMMrlOEVyvAKZXiFMrxCGV6hDK9QhlcowyuQ4RXI8ApkeAUyvAIZXoEMr0CGVyDDK5DhFcjwCmV4hTK8QhleoQyvUIZXKMMrlOEVrOgKVnQFK7qCFV3Biq5gRVewoitY0RWq6ApVdIUqukIVXaGKrlBFV6iiK1TRFaroClR0BSq6AhVdgYquQEVXoKIrUNEVqOgKVHQFKrpCFV2hiq5QRVeooitU0RWq6ApVdEE79HQjYgNXsIEr2MAVbOAKNnAFG7iCDVyhBq5QA1eogSvUwBVq4Ao1cIUauEINXKEGrkADV6CBK9DAFWjgCjRwBRq4Ag1cgQauQANXoIEr1MAVauAKNXCFGrhCDVyhBq5QA1ew0S8YoBUM0AoGaAUDtIIBWsEArWCAVihAKxSgFQrQCgVohQK0QgFaoQCtUIBWKEArEKAVCNAKBGgFArQCAVqBAK1AgFYgQCsQoBUI0AoFaIUCtEIBWqEArVCAVihAKxSgFezHCvZjBfuxgv1YwX6sYD9WsB8r2I8V6scK9WOF+rFC/VihfqxQP1aoHyvUjxXqxwr0YwX6sQL9WIF+rEA/VqAfK9CPFejHCvRjBfqxQv1YoX6sUD9WqB8r1I8V6scK9WMF+7GC/VjBfqxgP1awHyvYjxXsxwr2Y4X6sUL9WKF+rFA/VqgfK9SPFerHCvVjhfqxAv1YgX6sQD9WoB8r0I8V6McK9GMF+rEC/ViBfqxQP1aoHyvUjxXqxwr1Y4X6sUL9WMF+rGA/VrAfK9iPFezHCvZjBfuxgv1YoX6sUD9WqB8r1I8V6scK9WOF+rFC/VihfqxAP1agHyvQjxXoxwr0YwX6sQL9WIF+rEA/VqAfK9SPFerHCvVjhfqxQv1YoX6sUD9WsB8r2I8V7McK9mMF+7GC/VjBfqxgP1aoHyvUjxXqxwr1Y4X6sUL9WKF+rFA/VqgfK9CPFejHCvRjBfqxAv1YgX6sQD9WoB8r0I8V6McK9WOF+rFC/VihfqxQP1aoHyvUjxXsxwr2YwX7sYL9WMF+rGA/VrAfK9iPFerHCvVjhfqxQv1YoX6sUD9WqB8r1I8V6scK9GMF+rEC/ViBfqxAP1agHyvQjxXoxwr0YwX6sUL9WKF+rFA/VqgfK9SPFerHCvVjBfuxgv1YwX6sYD9WsB8r2I8V7McK9mOF+rFC/VihfqxQP1aoHyvUjxXqxwr1Y4X6sQL9WIF+rEA/VqAfK9CPFejHCvRjBfqxAv1YgX6sUD9WqB8r1I8V6scK9WOF+rFC/VjBfizmY7Eei/FYbMdiOhbLsRiOpW4sZWOpGkvRWGrGUjKWirEUjKVeLORioRYLsVhoxUIqFkqxEIqFTixkYqESS5FYasRSIpYKsRSIpT4s5WGxDotxWGzDYhoWy7AYhsUuLGZhqQpLUVhqwlISloqwFISlHizlYKkGCzFYaMFCChZKsBCChQ4sZGChAgsRWGjAUgKWCrAUgKX+K+Vfqf5K8Vdsv2L6FcuvGH7F7itmX7H6itFXar5S8pWKrxR8pd4r5V6p9kqxV2q9QuoVSq8QeoXOK2ReofIKkVdovELiFQqvFHilvivlXanuSnFXartS2hXLrhh2xa4rZl2x6opRV2y6YtKViq4UdKWeK+VcqeZKMVdquVLKlUquEHKFjitkXKHiChFXaLhCwhUKrhBwhX4r5Vup3krxVmq3UrqVyq0UbsVuK2ZbsdqK0VZstmKyFYutGGylXivlWqnWSrFWarVSqpVKrRRqpU4rZFqh0gqRVmi0QqIVCq0QaIU+K+RZoc5KcVZqs1KalcqsFGalLitlWbHKilFWbLJikhWLrBhkxR4r5lipxkoxVmqxUoqVSqwUYqUOK2VYqcIKEVZosEKCFQqsEGCF/irkV6G+CvFVaK9SepXKqxRepe4qZVepukrRVWyuYnIVi6sYXMXeKuZWsbaKsVVqrVJqlUqrFFqlziplVqmySpFVaqxCYhUKqxBYhb4q5FWhrgpxVWirQloVyqoUVqWuKmVVqapKUVVqqlJSFYuqGFTFnirmVLGmijFVbKliSpVKqhRSpY4qZVSpokoRVWqoUkKVCqoQUIV+KuRToZ4K8VRop0I6FcqpEE6FbiplU6maStFUaqZSMpWKqRRM5V4q5siwRoYxMmyRYYoMS2QYIqMOGWXIqEJGETJqkFGCjApkFCCj/hjkx6A+BvExaI9BegzKYxAeg+4YZMegOkbRMWqOUXKMimMUHKPeGOXGYPZBLVQqoVIHlSqo1EClAir1T6F+Cu1TKJ9C9xSqp9A8heIp9E6hdsqsUyadMueUKafMOGXCKfNNmW7KbFMmm0LXFKqm0DSFoin0TKFmCi1TKpnSgQ06rkGHNeioBh3UoGMadEgDjmjAAQ04ngGHM+BoBhzMgGMZcCgDjmSwgQw2jsGGMdgoBhvEYGMYbAiDjWCwAQw2fgGHL+DoBRy8gGMXcOgCjlzAgQs6bkGnbNAZG3TCBp2vQadr0NkadLIGnKsBp2rAmRpwogacpwGnacBZGnCSBpyjwaZosBkabIIGm5/Bpmew2Rlscgabm8GmZrCZGXBiBpyXAadlwFkZcFIGnJMBp2TQGRl0MQpdi0KXotCVKHQhCl2HQpehwFUocBEKXIMCl6DAFShwAQpcfwKXn8DVJ2zxCVt7wpaesJUnbOEJW3fClp2wVSds0QlbcwKXnMAVJ3DBCVxvApebwNUmcLEJXWtCmQ2qbFBkgxoblNigwgYFNqCvAXkNqGtAXAPaGpDWgLIGhDWgq8FYDaZqMFSDmRqM1GCiBgM1mKfBOA2maUBMA1oakNKAkgaENKCjARkNqmhQQJT6oZQPpXooxUOpHUrpUCiHQjgUuqGQDYVqKERDoRkKyVAohjIwlHmhjAtlWijDQpkVyqhQJoUyKJQ5oZAJhUooREKhEQqJUCiEQiCU+qB0axS6MwrdGIXui0K3RaG7otBNUeCeKHBLFLgjCtwQBe6HArdDgbuhwM1Q4F4obCsUthMK2wiF7YPCtkFhu6CwTVDYHihsCxS2AwrcAAXufwK3P4G7n8DNT+DeJ3DrE7rzCd30le75Srd8pTu+0g1f6X6vdLtXuNsr3OwV7vUKt3qFO73CjV7hPq9wm1e4yyvb5JXt8cq2eGU7vLINXtn+rmx7V7a7K9vcle3tCrd2hTu7wo1d4b6ucFtXuKsr3NSV7unawdyig7lFB3OLDuYWHcwtOphbdDC36Fhu0bHcomO5Rcdyi47lFh3LLTqWW3Qst+hYbtGh3KJDuUWHcosO5RYdyi06lFt0KLfoUG7RodyiQ7lFx3KLjuUWHcstOpZbdCy36Fhu0bHcooO5RQ9zix7mFj3MLXqYW/Qwt+hhbtHD3KJnuUXPcoue5RY9yy16llv0LLfoWW7Rs9yiZ7lFj3KLHuUWPcotepRb9Ci36FFu0aPcoke5RY9yix7lFj3LLXqWW/Qst+hZbtGz3KJnuUXPcoue2lkU5hQqcwqlOYXanEJxTqE6p1CeU6DPKRDoFCh0CiQ6BRqdApFOgUqnQKZToNMpDOoUJnUKozqFWZ3CsE5hWqcwrlOY1ykM7BQmdgokOwWanQLRToFqp0C2U6DbKRDuFCx3YroT250Y78R6J+Y7sd+JAU8qeFLCkxqeFPGkiidlPKnjSSFPKnlCyhNanhDzhJon5Dyh5wlBTyh6QtITmp4U9aSqJ2U9qetJYU8qe1Lak9qeQnFPobqnUN5TqO8pFPgUKnwKJT4FGp8CkU+ByqdA5lOg8ykQ+hQofQqkPgVan8KwT2HapzDuU5j3KQz8FCZ+CiM/hZmfwtBPYeqnQPZToPspEP4UKH8KpD8F2p8C8U+h+qdQ/lOo/ykUABUqgAolQIUaoEIRUIEKqEAGVKADKhACFSiBCqRABVqgAjFQgRqoMA5UmAcqDAQVJoIKI0GFmaDCUFBhKqgwFlSYCyoQBhUogwqkQQXaoAJxUIE6qEAeVKgPKhQIFSqECiVChRqhQpFQoUqoUCZUoBMqEAoVKIUKpEIFWqECsVCBWqhALlSgFyoMDBUmhgojQ4WZocLQUGFqqDA2VJgbKgwOFSaHCqRDBdqhAvFQgXqoQD5UoB8qEBAVKogKJUSFGqJCEVGhiqhQRlSoIyoUEhUoiQqkRAVaogIxUYGaqEBOVKAnKhAUFSiKCiNFhZmiwlBRYaqoMFZUmCsqDBYVJosKo0WF2aICcVGBuqhAXlSgLyoQGBUojAokRoUao0KRUaHKqFBmVKgzKhQaFSqNCqVGBVqjArFRgdqoQG5UoDcqEBwVKI4KJEcFmqPC0FFh6qgwdlSYOyoMHhUmjwqjR4XZo8LwUWH6qEB+VKA/KhAgFSiQCiRIBRqkAhFSoQqpUIZUqEMqFCIVKpEKpUiFWqRCMVKBGqlAjlSgRyoQJBUokgokSQWapAJRUoEqqTCWVJhLKgwmFSaTCqNJhdmkwnBSYTqpMJ5UmE8qECgVKJQKJEoFGqUCkVKBSqlAplSoUyoUKhUqlQqlSoVapUKxUqFaqVCuVKBXKhAsFSiWCiRLBZqlAtFSgWqpQLZUoFsqDC4VJpcKo0uF2aXC8FJheqkwvlSYXyoMMBUmmAokTAUapgIRU4GKqUDGVKBjKhAyFSqZCqVMhVqmQjFToZqpUM5UqGcqFDQVKJoKJE0FmqYCUVOBqqlA1lSgayoQNhUomwqjTYXZpsJwU2G6qTDeVJhvKgw4FSacCiNOhRmnApFTgcqpQOZUoHMqEDoVKJ0KpE6FWqdKrVOl1qlS61SpdarUOlVqnSq1ThVapwqtU4XWqULrVKF1qtA6VWidKrROFVqnyqxTZdapMutUmXWqzDpVZp0qs06VWafKrFNl1qlC61ShdarQOlVonSq0ThVapwqtU6XWqVLrVKl1qtQ6VWqdKrVOlVqnSq1ThdapQutUoXWq0DpVaJ0qtE4VWqcKrVOF1qky61SZdarMOlVmnSqzTpVZp8qsU2XWqTLrVJl1qtA6VWidKrROFVqnCq1ThdapQutUqXWq1DpVap0qtU6VWqdKrVOl1qlS61ShdarQOlVonSq0ThVapwqtU4XWqULrVKF1qsw6VWadKrNOlVmnyqxTZdapMutUmXWqzDpVZp0qtE4VWqcKrVOF1qlC61ShdarQOlVqnSq1TpVap0qtU6XWqVLrVKl1qtQ6VWidKrROFVqnCq1ThdapQutUoXWq0DpVaJ0qs06VWafKrFNl1qky61SZdarMOlVmnSqzTpVZpwqtU4XWqULrVKF1qtA6VWidKrROlVqnSq1TpdapUutUqXWq1DpVap0qtU4VWqcKrVOF1qlC61ShdarQOlVonSq0ThVap8qsU2XWqTLrVJl1qsw6VWadKrNOlVmnyqxTZdapQutUoXWq0DpVaJ0qtE4VWqcKrVOl1qlS61SpdarUOlVqnSq1TpVap0qtU4XWqULrVKF1qtA6VWidKrROFVqnCq1ThdapMutUmXWqzDpVZp0qs06VWafKrFNl1qky61SZdarQOlVonSq0ThVapwqtU4XWqULrVKl1qtQ6VWqdKrVOlVqnSq1TpdapUutUoXWq0DpVaJ0qtE4VWqcKrVOF1qlC61ShdarMOlVmnSqzTpVZp8qsU2XWqTLrVJl1qsw6VWadKrROFVqnCq1ThdapQutUoXWq0DpVap0qtU6VWqdKrVOl1qlS61SpdarUOlVonSq0ThVapwqtU4XWqULrVKF1qtA6VWidKrNOlVmnyqxTZdapMutUmXWqzDpVZp0qs06VWacKrVOF1qlC61ShdarQOlVonSq0TpVap0qtU6XWqVLrVKl1qtQ6VWqdKrVOFVqnCq1ThdapQutUoXWq0DpVaJ0qtE4VWqfKrFNl1qky61SZdarMOlVmnSqzTpVZp8qsU2XWqULrVKF1qtA6VWidKrROFVqnCq1TpdapUutUqXWq1DpVap0qtU6VWqdKrVOF1qlC61ShdarQOlVonSq0ThVapwqtU4XWqTLrVJl1qsw6VWadKrNOlVmnyqxTZdapMutUmXWq0DpVaJ0qtE4VWqcKrVOF1qlC61SpdWrUOjVqnRq1To1ap0atU6PWqVHr1KB1atA6NWidGrRODVqnBq1Tg9apQevUoHVqzDo1Zp0as06NWafGrFNj1qkx69SYdWrMOjVmnRq0Tg1apwatU4PWqUHr1KB1atA6NWqdGrVOjVqnRq1To9apUevUqHVq1Do1aJ0atE4NWqcGrVOD1qlB69SgdWrQOjVonRqzTo1Zp8asU2PWqTHr1Jh1asw6NWadGrNOjVmnBq1Tg9apQevUoHVq0Do1aJ0atE6NWqdGrVOj1qlR69SodWrUOjVqnRq1Tg1apwatU4PWqUHr1KB1atA6NWidGrRODVqnxqxTY9apMevUmHVqzDo1Zp0as06NWafGrFNj1qlB69SgdWrQOjVonRq0Tg1apwatU6PWqVHr1Kh1atQ6NWqdGrVOjVqnRq1Tg9apQevUoHVq0Do1aJ0atE4NWqcGrVOD1qkx69SYdWrMOjVmnRqzTo1Zp8asU2PWqTHr1Jh1atA6NWidGrRODVqnBq1Tg9apQevUqHVq1Do1ap0atU6NWqdGrVOj1qlR69SgdWrQOjVonRq0Tg1apwatU4PWqUHr1KB1asw6NWadGrNOjVmnxqxTY9apMevUmHVqzDo1Zp0atE4NWqcGrVOD1qlB69SgdWrQOjVqnRq1To1ap0atU6PWqVHr1Kh1atQ6NWidGrRODVqnBq1Tg9apQevUoHVq0Do1aJ0as06NWafGrFNj1qkx69SYdWrMOjVmnRqzTo1ZpwatU4PWqUHr1KB1atA6NWidGrROjVqnRq1To9apUevUqHVq1Do1ap0atU4NWqcGrVOD1qlB69SgdWrQOjVonRq0Tg1ap8asU2PWqTHr1Jh1asw6NWadGrNOjVmnxqxTY9apQevUoHVq0Do1aJ0atE4NWqcGrVOj1qlR69SodWrUOjVqnRq1To1ap0atU4PWqUHr1KB1atA6NWidGrRODVqnBq1Tg9apMevUmHVqzDo1Zp0as06NWafGrFNj1qkx69SYdWrQOjVonRq0Tg1apwatU4PWqUHr1Kh1atQ6NWqdGrVOjVqnRq1To9apUevUoHVq0Do1aJ0atE4NWqcGrVOD1qlB69SgdWrMOjVmnRqzTo1Zp8asU2PWqTHr1Jh1asw6NWadGrRODVqnBq1Tg9apQevUoHVq0Do1ap0atU6NWqdGrVOj1qlR69SodWrUOjVonRq0Tg1apwatU4PWqUHr1KB1atA6NWidGrNOjVmnxqxTY9apMevUmHVqzDo1Zp0as06NWacGrVOD1qlB69SgdWrQOjVonRq0To1ap06tU6fWqVPr1Kl16tQ6dWqdOrVOHVqnDq1Th9apQ+vUoXXq0Dp1aJ06tE4dWqfOrFNn1qkz69SZderMOnVmnTqzTp1Zp86sU2fWqUPr1KF16tA6dWidOrROHVqnDq1Tp9apU+vUqXXq1Dp1ap06tU6dWqdOrVOH1qlD69ShderQOnVonTq0Th1apw6tU4fWqTPr1Jl16sw6dWadOrNOnVmnzqxTZ9apM+vUmXXq0Dp1aJ06tE4dWqcOrVOH1qlD69SpderUOnVqnTq1Tp1ap06tU6fWqVPr1KF16tA6dWidOrROHVqnDq1Th9apQ+vUoXXqzDp1Zp06s06dWafOrFNn1qkz69SZderMOnVmnTq0Th1apw6tU4fWqUPr1KF16tA6dWqdOrVOnVqnTq1Tp9apU+vUqXXq1Dp1aJ06tE4dWqcOrVOH1qlD69ShderQOnVonTqzTp1Zp86sU2fWqTPr1Jl16sw6dWadOrNOnVmnDq1Th9apQ+vUoXXq0Dp1aJ06tE6dWqdOrVOn1qlT69SpderUOnVqnTq1Th1apw6tU4fWqUPr1KF16tA6dWidOrROHVqnzqxTZ9apM+vUmXXqzDp1Zp06s06dWafOrFNn1qlD69ShderQOnVonTq0Th1apw6tU6fWqVPr1Kl16tQ6dWqdOrVOnVqnTq1Th9apQ+vUoXXq0Dp1aJ06tE4dWqcOrVOH1qkz69SZderMOnVmnTqzTp1Zp86sU2fWqTPr1Jl16tA6dWidOrROHVqnDq1Th9apQ+vUqXXq1Dp1ap06tU6dWqdOrVOn1qlT69ShderQOnVonTq0Th1apw6tU4fWqUPr1KF16sw6dWadOrNOnVmnzqxTZ9apM+vUmXXqzDp1Zp06tE4dWqcOrVOH1qlD69ShderQOnVqnTq1Tp1ap06tU6fWqVPr1Kl16tQ6dWidOrROHVqnDq1Th9apQ+vUoXXq0Dp1aJ06s06dWafOrFNn1qkz69SZderMOnVmnTqzTp1Zpw6tU4fWqUPr1KF16tA6dWidOrROnVqnTq1Tp9apU+vUqXXq1Dp1ap06tU4dWqcOrVOH1qlD69ShderQOnVonTq0Th1ap86sU2fWqTPr1Jl16sw6dWadOrNOnVmnzqxTZ9apQ+vUoXXq0Dp1aJ06tE4dWqcOrVOn1qlT69SpderUOnVqnTq1Tp1ap06tU4fWqUPr1KF16tA6dWidOrROHVqnDq1Th9apM+vUmXXqzDp1Zp06s06dWafOrFNn1qkz69SZderQOnVonTq0Th1apw6tU4fWqUPr1Kl1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1Gph1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1Gqh1GqB1GqB1GqB1GqB1GqB1GqB1GqB1Gpj2GZj2GZj2GZj2GZj2GZj2GZj2GZj2GaD2GaD2GaD2GaD2GaD2GaD2GaD2Gaj2Gaj2Gaj2Gaj2Gaj2Gaj2Gaj2Gaj2GaD2GaD2GaD2GaD2GaD2GaD2GaD2GZh3GZh3GZh3GZh3GZh3GZh3GZh3GZh3GaB3GaB3GaB3GaB3GaB3GaB3GaB3CRruxxugnqzqaAEtLSDSAgItwGkBRgtQWoDQAhpYAL0R6X0Ib0N4E8Kjwy8P655ee3rz0bufhh+Nf9oA0RaQNsH8GfBwA8YGPoUitY8ilRcjlRcjlRcjlRcjlRcjlRcjlRcjlBcjlBcjlBcj8+ci8+ci8+ci8+ci9Oci9Oci9Oci9Oci9Oci9Oci9Ofq/x7effwZ8FgAJWwiBfQiBfQiBfQiBfQiBfQiBfQilKQilKQilKQilKQilKQilKQilKTq/x5H4WM7QDGJSCmrSCmrSCmrSCmrSCmrSCmrCE2XCE2XCE2XCE2XCE2XCE2XCE2X+r/HUfjYDtBl3ZGiMpGiMhGurI9wZX2EK+vr/x5fgcd7gC6ui3Rpf6RL+yNc3xjh+sYI1zfW/z29Avq4LQn8+wD/PsK/b+Hfd/Dve/j30tAChBagtACjBdCbUOrvQoVRoDAKFEaBwihQGAUKo0BpFCiNAqVRoDQKlEaB0igQGAUCo0BgFAiMAoFRIDAKhEaB0CgQGgVCo0BoFAiNggZGQQOjoIFR0MAoaGAUNDAKGhoFDY2ChkZBQ6OgoVHQwCh4fGvtdO4VfWsO/76Ff0/nntFZA/VR8FSA0AKUFmC0AHoTgijoYBR0MAo6GAUdjIIORkEHo6CjUdDRKOhoFHQ0CjoaBV1JFPx6fra4m18PH/q0vJ/frhc3d2fnZ8vZp/ly+Lf/u7i8W61///C/f1vcfvhP/3OxnN1v/vOHy9XNh9l6Pbv5y/18+PDX+XqzO36I2gdX7/so3g6d9Kv55nK9uH04u9eFXc2XH5aLT+vVh/+9PbnN8G+b4R8/PBzjw3/6H7PthxerD/oneTji5f3sbvj45ez602K1+eVD9+F2djNfzjcfNqvlbD387/zmQ6sfPs2WV6vNbPNh9mE5+7D4t7/cL+brq9nw6fXs4bQvZ+vtrz7fbxb/et80n+3mnz5IM/zher3Yljecxufl/Wq9upzfrW6GD663H5tvy5hfLYbCH8oaipjfbIbTWc6uVsPPQ218WA6//Dq7fPz8P30YvuWX9f3taltmaD5czpdXs4cDvBx8Vxe/3X/6MHzlxdehrH/68PuH1af/Nx9+Wu0+fH1/s7h8/nhshoJm6y/bow5neztfD1d1dnM335x/8O3vVr/N77bV8bfb4XR2Zfz+wZrtF1w+HHw9Wyy/3N88XdFftr9tzj/o8P+Hj0pomv/8pw//a736NBxid1Fm918XQ4UuP3xarYeftye8WWyG+2b2UPnbqh9fsT9p/NNwc54tbq7mu2HTP/4/ivt9sg==</textarea>
+    <div class="row"><button type="button" id="copy">Copiar blueprint</button><small id="copied" aria-live="polite"></small></div>
+  </div>
+</section>
+
+<section>
+  <h2>Cuánto tarda</h2>
+  <p>Prueba con una copia de tu save en Factorio 2.1.26: el juego aplica los pasos 1 a 5 al empezar y sigue solo. El save nunca se guarda.</p>
+  <div class="time" id="timeline"><div class="trow" style="--pc:var(--aquilo)"><span>Fibra y superconductor llegan a Aquilo</span><span class="bar"><i style="left:0.0%;width:9.6%"></i></span><span class="t">min 15</span></div>
+    <div class="trow" style="--pc:var(--aquilo)"><span>Aquilo hace procesadores y piezas</span><span class="bar"><i style="left:9.6%;width:29.5%"></i></span><span class="t">min 61</span></div>
+    <div class="trow" style="--pc:var(--nauvis)"><span>Casco de la nave en Nauvis</span><span class="bar"><i style="left:0.0%;width:8.3%"></i></span><span class="t">min 13</span></div>
+    <div class="trow" style="--pc:var(--nauvis)"><span>Llegan las piezas; nave completa</span><span class="bar"><i style="left:27.6%;width:19.2%"></i></span><span class="t">min 73</span></div>
+    <div class="trow" style="--pc:var(--nauvis)"><span>Carga munición en Nauvis</span><span class="bar"><i style="left:46.8%;width:43.6%"></i></span><span class="t">min 141</span></div>
+    <div class="trow" style="--pc:var(--edge)"><span>Vuelo hasta el borde: victoria</span><span class="bar"><i style="left:90.4%;width:9.6%"></i></span><span class="t">min 156</span></div></div>
+</section>
+
+<section>
+  <h2>Cómo se probó</h2>
+  <div class="tw"><table class="tbl">
+    <thead><tr><th>Nave</th><th>Objetivo de munición</th><th class="n">Espera en Nauvis</th><th>Resultado</th></tr></thead>
+    <tbody><tr><td>Tu nave «aquilo», tal como está</td><td class="n">la suya</td><td class="n">—</td><td><span class="res-bad">Destruida</span> a los 0,8 min de salir de Aquilo (9 % del trayecto); en otra prueba, a los 1,6 min (19 %)</td></tr>
+      <tr><td>Tu nave «aquilo», cohetes a todo</td><td class="n">la suya</td><td class="n">—</td><td><span class="res-bad">Destruida</span> una vez antes de llegar a Aquilo; otra, esperando en Aquilo tras perder los recolectores</td></tr>
+      <tr><td>Victory Ship de Nilaus</td><td class="n">3000 / 2000 / 1500</td><td class="n">204 min</td><td><span class="res-ok">Llega sin pérdidas</span></td></tr>
+      <tr><td>Victory Ship</td><td class="n">1500 / 1000 / 750</td><td class="n">100 min</td><td><span class="res-ok">Llega sin pérdidas</span></td></tr>
+      <tr><td>Victory Ship</td><td class="n">1000 / 666 / 500</td><td class="n">71 y 74 min</td><td><span class="res-ok">Llega sin pérdidas</span> (2 pruebas)</td></tr>
+      <tr><td>Victory Ship de la página</td><td class="n">600 / 400 / 300</td><td class="n">49 a 52 min</td><td><span class="res-ok">Llega sin pérdidas</span> (5 pruebas)</td></tr>
+      <tr><td>Victory Ship</td><td class="n">300 / 200 / 150</td><td class="n">27 a 34 min</td><td><span class="res-ok">Llega</span> (3 pruebas); en una pierde 2 torretas railgun y 7 de balas</td></tr>
+      <tr><td>Victory Ship</td><td class="n">30 / 20 / 15</td><td class="n">10 min</td><td><span class="res-bad">Destruida</span> en el 88 % del último tramo</td></tr>
+      <tr><td>Tu save con los pasos de esta página</td><td class="n">600 / 400 / 300</td><td class="n">68 min</td><td><span class="res-ok">Victoria</span> en el minuto 156; el juego marca la partida como ganada y Aquilo sigue con electricidad</td></tr>
+      <tr><td>Tu save, sin parar la ciencia criogénica</td><td class="n">600 / 400 / 300</td><td class="n">—</td><td><span class="res-bad">No sale</span> Aquilo sin electricidad en el minuto 60, sin terminar las torretas railgun</td></tr>
+      <tr><td>Tu save, con módulos de calidad en la máquina de torretas</td><td class="n">1000 / 666 / 500</td><td class="n">—</td><td><span class="res-bad">No sale</span> la nave espera la sexta torreta railgun normal</td></tr>
+      <tr><td>Tu save, quitando la pausa a «Aquilo 2»</td><td class="n">—</td><td class="n">—</td><td><span class="res-bad">Destruida</span> «Aquilo 2» en menos de 3 minutos</td></tr></tbody>
+  </table></div>
+  <ul>
+    <li>Las pruebas de vuelo usan tu nivel de investigación de armas: daño de balas +180 %, de cohetes +380 % y de railgun +120 %, y velocidad de disparo +150 %, +340 % y +45 %. Los asteroides son los del juego.</li>
+    <li>En las pruebas de vuelo la nave aparece ya construida en Nauvis, con 10 cargadores perforantes por torreta de balas, 10 cohetes explosivos por torreta de cohetes y 5 balas por railgun. El resto lo fabrica ella.</li>
+    <li>Con los objetivos de munición de la página o más altos, ninguna nave perdió una sola pieza. Con la décima parte de los de Nilaus, una de tres perdió torretas; con la centésima parte, la nave se quedó sin munición y se destruyó en el 88 % del último tramo.</li>
+    <li>Las pruebas con tu save cargan una copia con <code>--benchmark</code> y un mod que hace los cambios de los pasos 1 a 5 al empezar; el save nunca se guarda. En el paso 2 el mod para las 4 plantas en vez de deconstruirlas, y en el paso 3 vuelve a poner la marca de circuito cuando hay 6, 2 y 8 piezas normales.</li>
+    <li>Escenario <code>t9</code> del mod de pruebas y mods de lectura del save, en el <a href="https://github.com/lujoselu98/factorio-logistica-espacial" target="_blank" rel="noopener">repositorio</a>.</li>
+  </ul>
+</section>
+
+<footer>
+  <span>Victory Ship y Aquilo Corvette: <a href="https://www.patreon.com/Nilaus" target="_blank" rel="noopener">Nilaus</a>, blueprints de Factorio 2.1 para sus mecenas. Iconos: <a href="https://wiki.factorio.com" target="_blank" rel="noopener">wiki de Factorio</a>, © Wube Software.</span>
+  <span>La logística de las cuatro bases está en la otra página: <a href="https://lujoselu98.github.io/factorio-logistica-espacial/" target="_blank" rel="noopener">Logística espacial Factorio 2.1</a>.</span>
+</footer>
+
+</div>
+
+<script>
+document.getElementById('copy').addEventListener('click', async () => {
+  const t = document.getElementById('bp'), out = document.getElementById('copied');
+  try { await navigator.clipboard.writeText(t.value); out.textContent = 'Copiado'; }
+  catch (e) { t.focus(); t.select(); out.textContent = 'Selecciona el texto y cópialo con Ctrl+C'; }
+});
+document.querySelectorAll('.tbl').forEach(tb => {
+  const hs = [...tb.querySelectorAll('thead th')].map(h => h.textContent);
+  tb.querySelectorAll('tbody tr').forEach(r => [...r.children].forEach((c, i) => { if (hs[i]) c.setAttribute('data-l', hs[i]); }));
+});
+</script>
+</body>
+</html>
